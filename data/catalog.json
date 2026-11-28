@@ -28,6 +28,18 @@
   ],
   "episodes": [
     {
+      "id": "1622",
+      "title": "#1622「お風呂について！」",
+      "category_id": "podcast",
+      "category_title": "Podcast",
+      "media_type": "audio",
+      "source_url": "https://nihongoconteppei.com/2026/11/28/1622%e3%80%8c%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+      "series_id": "nihongo-con-teppei",
+      "series_title": "Nihongo con Teppei",
+      "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/11/Beginners-con-Teppei1622.mp3",
+      "data_path": "library/podcast/nihongo-con-teppei/episodes/1622.json"
+    },
+    {
       "id": "1621",
       "title": "#1621「ジムをサボってやったぜぇ〜！」",
       "category_id": "podcast",

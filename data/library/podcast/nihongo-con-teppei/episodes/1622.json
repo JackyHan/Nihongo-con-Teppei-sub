@@ -1,0 +1,1274 @@
+{
+  "id": "1622",
+  "title": "#1622「お風呂について！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/11/Beginners-con-Teppei1622.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/11/Beginners-con-Teppei1622.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/11/28/1622%e3%80%8c%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.38,
+      "ts": "00:00.000 -> 00:06.380",
+      "jp": "今日はお風呂について",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>お<ruby>風呂<rt>ふろ</rt></ruby>について",
+      "zh": "今天关于洗澡的话题",
+      "en": "Today, I will talk about baths."
+    },
+    {
+      "id": 1,
+      "start": 6.38,
+      "end": 9.3,
+      "ts": "00:06.380 -> 00:09.300",
+      "jp": "はいみなさんこんにちは",
+      "jp_html": "はいみなさんこんにちは",
+      "zh": "大家好，你好。",
+      "en": "Hello everyone hello"
+    },
+    {
+      "id": 2,
+      "start": 9.3,
+      "end": 11.96,
+      "ts": "00:09.300 -> 00:11.960",
+      "jp": "日本語コンテッペの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "日语 Conteppe 的时间呢",
+      "en": "It's time for Japanese conversation, huh?"
+    },
+    {
+      "id": 3,
+      "start": 11.96,
+      "end": 12.88,
+      "ts": "00:11.960 -> 00:12.880",
+      "jp": "元気ですか",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "你精神好吗？",
+      "en": "Are you energetic?"
+    },
+    {
+      "id": 4,
+      "start": 12.88,
+      "end": 14.46,
+      "ts": "00:12.880 -> 00:14.460",
+      "jp": "あの",
+      "jp_html": "あの",
+      "zh": "那个",
+      "en": "That"
+    },
+    {
+      "id": 5,
+      "start": 14.46,
+      "end": 16.72,
+      "ts": "00:14.460 -> 00:16.720",
+      "jp": "昨日かな",
+      "jp_html": "<ruby>昨日<rt>きのう</rt></ruby>かな",
+      "zh": "昨日呢",
+      "en": "Yesterday maybe"
+    },
+    {
+      "id": 6,
+      "start": 16.72,
+      "end": 17.96,
+      "ts": "00:16.720 -> 00:17.960",
+      "jp": "この前かな",
+      "jp_html": "この<ruby>前か<rt>ぜんか</rt></ruby>な",
+      "zh": "上次吧",
+      "en": "Was it the one before last?"
+    },
+    {
+      "id": 7,
+      "start": 17.96,
+      "end": 22.08,
+      "ts": "00:17.960 -> 00:22.080",
+      "jp": "あの僕がジムをサボって",
+      "jp_html": "あの<ruby>僕<rt>ぼく</rt></ruby>がジムをサボって",
+      "zh": "那个我因为去健身房偷懒",
+      "en": "That me skipping gym"
+    },
+    {
+      "id": 8,
+      "start": 22.08,
+      "end": 24.38,
+      "ts": "00:22.080 -> 00:24.380",
+      "jp": "ジムに行かずに",
+      "jp_html": "ジムに<ruby>行か<rt>いか</rt></ruby>ずに",
+      "zh": "不去健身房",
+      "en": "Going to the gym without"
+    },
+    {
+      "id": 9,
+      "start": 25.16,
+      "end": 26.98,
+      "ts": "00:25.160 -> 00:26.980",
+      "jp": "まあまあその理由は",
+      "jp_html": "まあまあその<ruby>理由<rt>りゆう</rt></ruby>は",
+      "zh": "好吧，那个理由是",
+      "en": "Well, that reason is"
+    },
+    {
+      "id": 10,
+      "start": 26.98,
+      "end": 28.62,
+      "ts": "00:26.980 -> 00:28.620",
+      "jp": "雨だったからね",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>だったからね",
+      "zh": "因为下雨了呢",
+      "en": "It was rainy, you know."
+    },
+    {
+      "id": 11,
+      "start": 28.62,
+      "end": 30.38,
+      "ts": "00:28.620 -> 00:30.380",
+      "jp": "寒かったし",
+      "jp_html": "<ruby>寒か<rt>さむか</rt></ruby>ったし",
+      "zh": "冷得很",
+      "en": "It was cold."
+    },
+    {
+      "id": 12,
+      "start": 30.38,
+      "end": 34.14,
+      "ts": "00:30.380 -> 00:34.140",
+      "jp": "雨だったのでジムをサボって",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>だったのでジムをサボって",
+      "zh": "因为下雨所以去健身房偷懒了",
+      "en": "It was raining, so I skipped the gym."
+    },
+    {
+      "id": 13,
+      "start": 34.14,
+      "end": 39.98,
+      "ts": "00:34.140 -> 00:39.980",
+      "jp": "そして家でお風呂に入ったという話をしました",
+      "jp_html": "そして<ruby>家<rt>いえ</rt></ruby>でお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入っ<rt>いっっ</rt></ruby>たという<ruby>話<rt>はなし</rt></ruby>をしました",
+      "zh": "然后我讲述了在家里洗澡的事情",
+      "en": "I told them I took a bath at home."
+    },
+    {
+      "id": 14,
+      "start": 39.98,
+      "end": 43.42,
+      "ts": "00:39.980 -> 00:43.420",
+      "jp": "お風呂に入るという話をしました",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>という<ruby>話<rt>はなし</rt></ruby>をしました",
+      "zh": "我讲述了关于洗澡的事情",
+      "en": "I told the story about taking a bath."
+    },
+    {
+      "id": 15,
+      "start": 43.42,
+      "end": 47.1,
+      "ts": "00:43.420 -> 00:47.100",
+      "jp": "そしてお風呂に入りましたけど",
+      "jp_html": "そしてお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入り<rt>いり</rt></ruby>ましたけど",
+      "zh": "然后我泡了澡。",
+      "en": "And I took a bath but"
+    },
+    {
+      "id": 16,
+      "start": 47.1,
+      "end": 52.42,
+      "ts": "00:47.100 -> 00:52.420",
+      "jp": "今日はそのお風呂についてちょっと話してみたいと思います",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>そのお<ruby>風呂<rt>ふろ</rt></ruby>についてちょっと<ruby>話し<rt>はなし</rt></ruby>てみたいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "今天我想稍微谈谈那个浴缸的事情",
+      "en": "Today, I would like to talk a little about that bathtub."
+    },
+    {
+      "id": 17,
+      "start": 55.06,
+      "end": 59.56,
+      "ts": "00:55.060 -> 00:59.560",
+      "jp": "まああのたくさんの国ではシャワーですよね",
+      "jp_html": "まああのたくさんの<ruby>国<rt>くに</rt></ruby>ではシャワーですよね",
+      "zh": "在那些很多国家里，应该是淋浴吧",
+      "en": "Well, in those many countries, it's the shower, right?"
+    },
+    {
+      "id": 18,
+      "start": 59.56,
+      "end": 64.44,
+      "ts": "00:59.560 -> 01:04.440",
+      "jp": "シャワーだけをシャワーを浴びる",
+      "jp_html": "シャワーだけをシャワーを<ruby>浴び<rt>あび</rt></ruby>る",
+      "zh": "只淋浴",
+      "en": "Taking a shower just for the shower"
+    },
+    {
+      "id": 19,
+      "start": 64.44,
+      "end": 68.64,
+      "ts": "01:04.440 -> 01:08.640",
+      "jp": "お風呂に入るお風呂の中ですね",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>お<ruby>風呂<rt>ふろ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ですね",
+      "zh": "沐浴在浴缸中的样子",
+      "en": "It's in the bathtub while taking a bath."
+    },
+    {
+      "id": 20,
+      "start": 68.64,
+      "end": 73.66,
+      "ts": "01:08.640 -> 01:13.660",
+      "jp": "バスタブにお湯をためてお風呂に入ることは",
+      "jp_html": "バスタブにお<ruby>湯<rt>ゆ</rt></ruby>をためてお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>ことは",
+      "zh": "把热水倒入浴缸中，然后泡澡。",
+      "en": "Filling the bathtub with water and taking a bath is"
+    },
+    {
+      "id": 21,
+      "start": 73.66,
+      "end": 76.34,
+      "ts": "01:13.660 -> 01:16.340",
+      "jp": "あまりしないでしょ",
+      "jp_html": "あまりしないでしょ",
+      "zh": "不是经常做吧",
+      "en": "Don't do it too much, right?"
+    },
+    {
+      "id": 22,
+      "start": 76.34,
+      "end": 78.86,
+      "ts": "01:16.340 -> 01:18.860",
+      "jp": "珍しいでしょ",
+      "jp_html": "<ruby>珍しい<rt>めずらしい</rt></ruby>でしょ",
+      "zh": "不是挺稀奇的吗",
+      "en": "Isn't it rare?"
+    },
+    {
+      "id": 23,
+      "start": 78.86,
+      "end": 81.64,
+      "ts": "01:18.860 -> 01:21.640",
+      "jp": "たくさんの国ではね",
+      "jp_html": "たくさんの<ruby>国<rt>くに</rt></ruby>ではね",
+      "zh": "在很多国家里",
+      "en": "In many countries,"
+    },
+    {
+      "id": 24,
+      "start": 81.64,
+      "end": 88.7,
+      "ts": "01:21.640 -> 01:28.700",
+      "jp": "でも日本人は結構お湯をためてお湯の中に入る",
+      "jp_html": "でも<ruby>日本人<rt>にほんじん</rt></ruby>は<ruby>結構<rt>けっこう</rt></ruby>お<ruby>湯<rt>ゆ</rt></ruby>をためてお<ruby>湯<rt>ゆ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby><ruby>入る<rt>いる</rt></ruby>",
+      "zh": "但是日本人其实会留一些热水在水中洗澡",
+      "en": "But surprisingly, many Japanese people keep hot water and take a bath in it."
+    },
+    {
+      "id": 25,
+      "start": 88.7,
+      "end": 91.62,
+      "ts": "01:28.700 -> 01:31.620",
+      "jp": "いわゆるお風呂に浸かると言いますね",
+      "jp_html": "いわゆるお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>浸<rt>しん</rt></ruby>かると<ruby>言い<rt>いい</rt></ruby>ますね",
+      "zh": "人们常说泡澡吧",
+      "en": "They say to soak in the bathtub, I guess."
+    },
+    {
+      "id": 26,
+      "start": 91.62,
+      "end": 93.26,
+      "ts": "01:31.620 -> 01:33.260",
+      "jp": "お風呂に浸かる",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>浸<rt>しん</rt></ruby>かる",
+      "zh": "泡浴",
+      "en": "To soak in the bathtub"
+    },
+    {
+      "id": 27,
+      "start": 93.26,
+      "end": 97.42,
+      "ts": "01:33.260 -> 01:37.420",
+      "jp": "お風呂に入ることが結構普通ですね",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>ことが<ruby>結構<rt>けっこう</rt></ruby><ruby>普通<rt>ふつう</rt></ruby>ですね",
+      "zh": "泡浴相当普遍呢",
+      "en": "Taking a bath is quite common here."
+    },
+    {
+      "id": 28,
+      "start": 97.42,
+      "end": 100.94,
+      "ts": "01:37.420 -> 01:40.940",
+      "jp": "僕が子供の時は毎日",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>子供<rt>こども</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>",
+      "zh": "我小时候每天",
+      "en": "When I was a child, I went to school every day."
+    },
+    {
+      "id": 29,
+      "start": 100.94,
+      "end": 105.08,
+      "ts": "01:40.940 -> 01:45.080",
+      "jp": "僕の家族は毎日お風呂を沸かして",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>お<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>して",
+      "zh": "我的家人每天都要烧水洗澡",
+      "en": "My family boils water for a bath every day."
+    },
+    {
+      "id": 30,
+      "start": 105.08,
+      "end": 107.22,
+      "ts": "01:45.080 -> 01:47.220",
+      "jp": "お風呂を沸かすと言いますね",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>すと<ruby>言い<rt>いい</rt></ruby>ますね",
+      "zh": "说是要烧水洗澡吧",
+      "en": "They say to boil the bath."
+    },
+    {
+      "id": 31,
+      "start": 107.22,
+      "end": 110.56,
+      "ts": "01:47.220 -> 01:50.560",
+      "jp": "お風呂を沸かしてお風呂に入る",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>してお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>",
+      "zh": "把浴缸放满热水然后泡澡",
+      "en": "Boil the bath and take a bath"
+    },
+    {
+      "id": 32,
+      "start": 110.56,
+      "end": 112.02,
+      "ts": "01:50.560 -> 01:52.020",
+      "jp": "全ての家族が",
+      "jp_html": "<ruby>全て<rt>すべて</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>が",
+      "zh": "所有的家庭都",
+      "en": "All families"
+    },
+    {
+      "id": 33,
+      "start": 112.02,
+      "end": 115.4,
+      "ts": "01:52.020 -> 01:55.400",
+      "jp": "それが普通でした",
+      "jp_html": "それが<ruby>普通<rt>ふつう</rt></ruby>でした",
+      "zh": "那才是常态",
+      "en": "That was normal."
+    },
+    {
+      "id": 34,
+      "start": 115.4,
+      "end": 117.48,
+      "ts": "01:55.400 -> 01:57.480",
+      "jp": "高校生まで",
+      "jp_html": "<ruby>高校生<rt>こうこうせい</rt></ruby>まで",
+      "zh": "直到高中为止",
+      "en": "Until high school"
+    },
+    {
+      "id": 35,
+      "start": 117.48,
+      "end": 122.64,
+      "ts": "01:57.480 -> 02:02.640",
+      "jp": "僕は大学に行くために東京に来たんですけど",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>大学<rt>だいがく</rt></ruby>に<ruby>行く<rt>いく</rt></ruby>ために<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>来た<rt>きた</rt></ruby>んですけど",
+      "zh": "我来东京是为了上大学。",
+      "en": "I came to Tokyo to go to university."
+    },
+    {
+      "id": 36,
+      "start": 122.64,
+      "end": 126.72,
+      "ts": "02:02.640 -> 02:06.720",
+      "jp": "それから一人暮らしを始めましたね",
+      "jp_html": "それから<ruby>一人暮らし<rt>ひとりぐらし</rt></ruby>を<ruby>始め<rt>はじめ</rt></ruby>ましたね",
+      "zh": "然后你开始独住了吧",
+      "en": "I started living on my own, huh?"
+    },
+    {
+      "id": 37,
+      "start": 126.72,
+      "end": 132.46,
+      "ts": "02:06.720 -> 02:12.460",
+      "jp": "一人暮らしになるとちょっとお風呂を沸かして",
+      "jp_html": "<ruby>一人暮らし<rt>ひとりぐらし</rt></ruby>になるとちょっとお<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>して",
+      "zh": "独自生活后，我会稍微烧点热水洗澡",
+      "en": "When living alone, I'll boil water for a bath a little bit."
+    },
+    {
+      "id": 38,
+      "start": 132.46,
+      "end": 135.8,
+      "ts": "02:12.460 -> 02:15.800",
+      "jp": "お風呂に入るのはちょっとめんどくさいんですよね",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>のはちょっとめんどくさいんですよね",
+      "zh": "泡浴真是有点麻烦呢",
+      "en": "Taking a bath is a bit of a hassle, you know?"
+    },
+    {
+      "id": 39,
+      "start": 135.8,
+      "end": 142.7,
+      "ts": "02:15.800 -> 02:22.700",
+      "jp": "18歳だしシャワーでいいかなと",
+      "jp_html": "18<ruby>歳<rt>とし</rt></ruby>だしシャワーでいいかなと",
+      "zh": "18岁了，用淋浴应该可以吧",
+      "en": "I'm 18, so maybe I can take a shower now?"
+    },
+    {
+      "id": 40,
+      "start": 142.7,
+      "end": 148.62,
+      "ts": "02:22.700 -> 02:28.620",
+      "jp": "それから僕はほとんど毎日シャワーだけですよね",
+      "jp_html": "それから<ruby>僕は<rt>ぼくは</rt></ruby>ほとんど<ruby>毎日<rt>まいにち</rt></ruby>シャワーだけですよね",
+      "zh": "然后我几乎每天就只是洗个澡吧",
+      "en": "Then I almost shower every day just the shower."
+    },
+    {
+      "id": 41,
+      "start": 148.62,
+      "end": 155.42,
+      "ts": "02:28.620 -> 02:35.420",
+      "jp": "ロンドンに行った時もスペインに行った時ももちろんシャワーだけでした",
+      "jp_html": "ロンドンに<ruby>行った<rt>いった</rt></ruby><ruby>時<rt>とき</rt></ruby>もスペインに<ruby>行った<rt>いった</rt></ruby><ruby>時<rt>とき</rt></ruby>ももちろんシャワーだけでした",
+      "zh": "去伦敦的时候也去西班牙的时候当然只是洗个澡",
+      "en": "When I went to London and when I went to Spain, of course it was just taking a shower."
+    },
+    {
+      "id": 42,
+      "start": 155.42,
+      "end": 159.68,
+      "ts": "02:35.420 -> 02:39.680",
+      "jp": "今でもほとんどシャワーだけですね",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>でもほとんどシャワーだけですね",
+      "zh": "现在还是基本上只用淋浴呢",
+      "en": "Now it's almost just the shower."
+    },
+    {
+      "id": 43,
+      "start": 159.68,
+      "end": 164.5,
+      "ts": "02:39.680 -> 02:44.500",
+      "jp": "夏はもちろん春とか秋もシャワーだけです",
+      "jp_html": "<ruby>夏<rt>なつ</rt></ruby>はもちろん<ruby>春<rt>はる</rt></ruby>とか<ruby>秋<rt>あき</rt></ruby>もシャワーだけです",
+      "zh": "夏天当然春天和秋天也只下阵雨",
+      "en": "Summer of course has showers only, just like spring and autumn."
+    },
+    {
+      "id": 44,
+      "start": 165.16,
+      "end": 171.36,
+      "ts": "02:45.160 -> 02:51.360",
+      "jp": "ただ冬はたまにお風呂を沸かしてお風呂に入ります",
+      "jp_html": "ただ<ruby>冬<rt>ふゆ</rt></ruby>はたまにお<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>してお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入り<rt>いり</rt></ruby>ます",
+      "zh": "只是在冬天有时我会烧水泡澡",
+      "en": "I only occasionally boil water and take a bath in winter."
+    },
+    {
+      "id": 45,
+      "start": 171.36,
+      "end": 175.26,
+      "ts": "02:51.360 -> 02:55.260",
+      "jp": "特に寒い日ですよね",
+      "jp_html": "<ruby>特に<rt>とくに</rt></ruby><ruby>寒い<rt>さむい</rt></ruby><ruby>日<rt>にち</rt></ruby>ですよね",
+      "zh": "特别是寒冷的一天吧？",
+      "en": "Isn't it especially cold today?"
+    },
+    {
+      "id": 46,
+      "start": 175.26,
+      "end": 180.88,
+      "ts": "02:55.260 -> 03:00.880",
+      "jp": "寒い日はお風呂を沸かしてお風呂に入る",
+      "jp_html": "<ruby>寒い<rt>さむい</rt></ruby><ruby>日<rt>にち</rt></ruby>はお<ruby>風呂<rt>ふろ</rt></ruby>を<ruby>沸か<rt>わか</rt></ruby>してお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>",
+      "zh": "冷天的时候烧水泡澡",
+      "en": "On cold days, boil water and take a bath."
+    },
+    {
+      "id": 47,
+      "start": 180.88,
+      "end": 183.18,
+      "ts": "03:00.880 -> 03:03.180",
+      "jp": "これはね気持ちがいいですよ",
+      "jp_html": "これはね<ruby>気持ち<rt>きもち</rt></ruby>がいいですよ",
+      "zh": "这感觉很好啊",
+      "en": "This is really nice, you know?"
+    },
+    {
+      "id": 48,
+      "start": 183.18,
+      "end": 188.19,
+      "ts": "03:03.180 -> 03:08.190",
+      "jp": "はぁーいいなぁ最高",
+      "jp_html": "はぁーいいなぁ<ruby>最高<rt>さいこう</rt></ruby>",
+      "zh": "啊好呢真棒",
+      "en": "Ah, that's nice! Awesome!"
+    },
+    {
+      "id": 49,
+      "start": 188.19,
+      "end": 197.1,
+      "ts": "03:08.190 -> 03:17.100",
+      "jp": "であのーまあ僕の家のお風呂は",
+      "jp_html": "であのーまあ<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のお<ruby>風呂<rt>ふろ</rt></ruby>は",
+      "zh": "嗯那个啊，我家的浴室是",
+      "en": "Well, ummy bath at my house is"
+    },
+    {
+      "id": 50,
+      "start": 197.1,
+      "end": 200.22,
+      "ts": "03:17.100 -> 03:20.220",
+      "jp": "追いだき機能がついてます",
+      "jp_html": "<ruby>追い<rt>おい</rt></ruby>だき<ruby>機能<rt>きのう</rt></ruby>がついてます",
+      "zh": "配备了追打功能",
+      "en": "It has an exhaust function."
+    },
+    {
+      "id": 51,
+      "start": 200.22,
+      "end": 201.42,
+      "ts": "03:20.220 -> 03:21.420",
+      "jp": "追いだき",
+      "jp_html": "<ruby>追い<rt>おい</rt></ruby>だき",
+      "zh": "追打",
+      "en": "bohidaki"
+    },
+    {
+      "id": 52,
+      "start": 201.42,
+      "end": 207.54,
+      "ts": "03:21.420 -> 03:27.540",
+      "jp": "お湯炊きというのはお風呂の中にお湯を入れるでしょ",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby><ruby>炊き<rt>たき</rt></ruby>というのはお<ruby>風呂<rt>ふろ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>お<ruby>湯<rt>ゆ</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>るでしょ",
+      "zh": "お湯炊きとは風呂の中にお湯を入れるの吧",
+      "en": "O汤炊き is when you put water in the bathtub, right?"
+    },
+    {
+      "id": 53,
+      "start": 207.54,
+      "end": 211.14,
+      "ts": "03:27.540 -> 03:31.140",
+      "jp": "バスタブにお湯を入れて入るんですけど",
+      "jp_html": "バスタブにお<ruby>湯<rt>ゆ</rt></ruby>を<ruby>入れ<rt>いれ</rt></ruby>て<ruby>入る<rt>いる</rt></ruby>んですけど",
+      "zh": "我把热水倒进浴缸里然后泡进去。",
+      "en": "I fill the bathtub with water and get in."
+    },
+    {
+      "id": 54,
+      "start": 211.14,
+      "end": 217.42,
+      "ts": "03:31.140 -> 03:37.420",
+      "jp": "しばらくするとお風呂のお湯は少しずつ冷たくなりますよね",
+      "jp_html": "しばらくするとお<ruby>風呂<rt>ふろ</rt></ruby>のお<ruby>湯<rt>ゆ</rt></ruby>は<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>冷たく<rt>つめたく</rt></ruby>なりますよね",
+      "zh": "过一段时间，浴缸里的水会逐渐变凉对吧？",
+      "en": "After some time, the bath water gradually becomes cooler, doesn't it?"
+    },
+    {
+      "id": 55,
+      "start": 217.42,
+      "end": 221.14,
+      "ts": "03:37.420 -> 03:41.140",
+      "jp": "最初は普通は40度ぐらいかな",
+      "jp_html": "<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>普通<rt>ふつう</rt></ruby>は40<ruby>度<rt>ど</rt></ruby>ぐらいかな",
+      "zh": "最初一般是40度左右吧",
+      "en": "At first, it's usually around 40 degrees or so."
+    },
+    {
+      "id": 56,
+      "start": 221.14,
+      "end": 223.14,
+      "ts": "03:41.140 -> 03:43.140",
+      "jp": "40度41度ぐらい",
+      "jp_html": "40<ruby>度<rt>ど</rt></ruby>41<ruby>度<rt>ど</rt></ruby>ぐらい",
+      "zh": "40度41度左右",
+      "en": "Around 40 degrees to 41 degrees."
+    },
+    {
+      "id": 57,
+      "start": 223.14,
+      "end": 228.6,
+      "ts": "03:43.140 -> 03:48.600",
+      "jp": "でも10分後とか20分後には",
+      "jp_html": "でも10<ruby>分後<rt>ふんご</rt></ruby>とか20<ruby>分後<rt>ふんご</rt></ruby>には",
+      "zh": "但是10分钟后或20分钟后",
+      "en": "But 10 minutes later or 20 minutes later,"
+    },
+    {
+      "id": 58,
+      "start": 228.6,
+      "end": 235.34,
+      "ts": "03:48.600 -> 03:55.340",
+      "jp": "少しずつ39、38、37、35と",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby>ずつ39、38、37、35と",
+      "zh": "一点点39、38、37、35和",
+      "en": "Step by step 39, 38, 37, 35 and"
+    },
+    {
+      "id": 59,
+      "start": 235.34,
+      "end": 238.5,
+      "ts": "03:55.340 -> 03:58.500",
+      "jp": "少しずつ冷たくなっていきますよね",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>冷たく<rt>つめたく</rt></ruby>なっていきますよね",
+      "zh": "它慢慢变凉了吧",
+      "en": "It's getting gradually colder, isn't it?"
+    },
+    {
+      "id": 60,
+      "start": 238.5,
+      "end": 239.58,
+      "ts": "03:58.500 -> 03:59.580",
+      "jp": "お湯が",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>が",
+      "zh": "热水",
+      "en": "The water is"
+    },
+    {
+      "id": 61,
+      "start": 239.58,
+      "end": 242.84,
+      "ts": "03:59.580 -> 04:02.840",
+      "jp": "で、その時に",
+      "jp_html": "で、その<ruby>時に<rt>ときに</rt></ruby>",
+      "zh": "当时、那一刻",
+      "en": "And at that time"
+    },
+    {
+      "id": 62,
+      "start": 242.84,
+      "end": 243.48,
+      "ts": "04:02.840 -> 04:03.480",
+      "jp": "お湯だき",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>だき",
+      "zh": "热水浴",
+      "en": "Water浸浴"
+    },
+    {
+      "id": 63,
+      "start": 243.48,
+      "end": 246.78,
+      "ts": "04:03.480 -> 04:06.780",
+      "jp": "お湯だきっていうボタンをね",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>だきっていうボタンをね",
+      "zh": "按下那个叫做“加水”的按钮吧",
+      "en": "I pressed the button for hot water."
+    },
+    {
+      "id": 64,
+      "start": 246.78,
+      "end": 247.86,
+      "ts": "04:06.780 -> 04:07.860",
+      "jp": "ポンって押すと",
+      "jp_html": "ポンって<ruby>押す<rt>おす</rt></ruby>と",
+      "zh": "按一下会发出砰的声音",
+      "en": "Press and it makes a popping sound"
+    },
+    {
+      "id": 65,
+      "start": 247.86,
+      "end": 249.5,
+      "ts": "04:07.860 -> 04:09.500",
+      "jp": "お湯だきします",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>だきします",
+      "zh": "我把水倒出来了",
+      "en": "I'll pour some water."
+    },
+    {
+      "id": 66,
+      "start": 249.5,
+      "end": 251.64,
+      "ts": "04:09.500 -> 04:11.640",
+      "jp": "と、まあ",
+      "jp_html": "と、まあ",
+      "zh": "而且，嗯",
+      "en": "And, well"
+    },
+    {
+      "id": 67,
+      "start": 251.64,
+      "end": 256.26,
+      "ts": "04:11.640 -> 04:16.260",
+      "jp": "なんかちょっとロボットっぽい声で",
+      "jp_html": "なんかちょっとロボットっぽい<ruby>声<rt>こえ</rt></ruby>で",
+      "zh": "有点像机器人声音",
+      "en": "It sounded a bit robotic"
+    },
+    {
+      "id": 68,
+      "start": 256.26,
+      "end": 257.42,
+      "ts": "04:16.260 -> 04:17.420",
+      "jp": "お湯だきします",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>だきします",
+      "zh": "我把水倒出来了",
+      "en": "I'll pour some water."
+    },
+    {
+      "id": 69,
+      "start": 257.42,
+      "end": 260.58,
+      "ts": "04:17.420 -> 04:20.580",
+      "jp": "ぴょんって言って",
+      "jp_html": "ぴょんって<ruby>言って<rt>いって</rt></ruby>",
+      "zh": "跳一下说",
+      "en": "Jump and say"
+    },
+    {
+      "id": 70,
+      "start": 260.58,
+      "end": 264.7,
+      "ts": "04:20.580 -> 04:24.700",
+      "jp": "お湯がもう一度温かくなるんですよね",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>がもう<ruby>一度<rt>いちど</rt></ruby><ruby>温かく<rt>あたたかく</rt></ruby>なるんですよね",
+      "zh": "水再次变热了呢",
+      "en": "It gets warm again with hot water, right?"
+    },
+    {
+      "id": 71,
+      "start": 264.7,
+      "end": 266.42,
+      "ts": "04:24.700 -> 04:26.420",
+      "jp": "お湯が温かくなる",
+      "jp_html": "お<ruby>湯<rt>ゆ</rt></ruby>が<ruby>温かく<rt>あたたかく</rt></ruby>なる",
+      "zh": "水变暖了",
+      "en": "The water gets warmer."
+    },
+    {
+      "id": 72,
+      "start": 266.42,
+      "end": 268.66,
+      "ts": "04:26.420 -> 04:28.660",
+      "jp": "ゴボゴボゴボゴボと",
+      "jp_html": "ゴボゴボゴボゴボと",
+      "zh": "咕噜咕噜咕噜咕噜",
+      "en": "Clunk clunk clunk clunk"
+    },
+    {
+      "id": 73,
+      "start": 268.66,
+      "end": 271.8,
+      "ts": "04:28.660 -> 04:31.800",
+      "jp": "なんか温まるんですよ",
+      "jp_html": "なんか<ruby>温ま<rt>あたたま</rt></ruby>るんですよ",
+      "zh": "有种温暖的感觉呢",
+      "en": "It warms me up somehow"
+    },
+    {
+      "id": 74,
+      "start": 271.8,
+      "end": 273.48,
+      "ts": "04:31.800 -> 04:33.480",
+      "jp": "であー気持ちいいなまた",
+      "jp_html": "であー<ruby>気持ちい<rt>きもちい</rt></ruby>いなまた",
+      "zh": "啊好舒服呢下次",
+      "en": "Ah, that feels nice. Again."
+    },
+    {
+      "id": 75,
+      "start": 273.48,
+      "end": 279.02,
+      "ts": "04:33.480 -> 04:39.020",
+      "jp": "僕がお風呂に入るのはだいたい",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>がお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>のはだいたい",
+      "zh": "我大概会在洗澡时",
+      "en": "I take a bath roughly"
+    },
+    {
+      "id": 76,
+      "start": 279.02,
+      "end": 281.28,
+      "ts": "04:39.020 -> 04:41.280",
+      "jp": "15分",
+      "jp_html": "15<ruby>分<rt>ふん</rt></ruby>",
+      "zh": "15分钟",
+      "en": "15 minutes"
+    },
+    {
+      "id": 77,
+      "start": 281.28,
+      "end": 285.82,
+      "ts": "04:41.280 -> 04:45.820",
+      "jp": "20分ぐらいかな",
+      "jp_html": "20<ruby>分<rt>ふん</rt></ruby>ぐらいかな",
+      "zh": "大约20分钟吧",
+      "en": "About 20 minutes, I guess."
+    },
+    {
+      "id": 78,
+      "start": 285.82,
+      "end": 287.02,
+      "ts": "04:45.820 -> 04:47.020",
+      "jp": "15分ぐらいかな",
+      "jp_html": "15<ruby>分<rt>ふん</rt></ruby>ぐらいかな",
+      "zh": "大约15分钟吧",
+      "en": "About 15 minutes, I guess."
+    },
+    {
+      "id": 79,
+      "start": 287.02,
+      "end": 296.36,
+      "ts": "04:47.020 -> 04:56.360",
+      "jp": "もちろんお風呂からお湯から出てシャンプーしたり体を洗ったりしてね",
+      "jp_html": "もちろんお<ruby>風呂<rt>ふろ</rt></ruby>からお<ruby>湯<rt>ゆ</rt></ruby>から<ruby>出て<rt>でて</rt></ruby>シャンプーしたり<ruby>体<rt>からだ</rt></ruby>を<ruby>洗っ<rt>あらっ</rt></ruby>たりしてね",
+      "zh": "当然从浴缸里出来后，你可以洗头或擦身体哦",
+      "en": "Of course, get out of the bathtub, and shampoo your hair or wash your body."
+    },
+    {
+      "id": 80,
+      "start": 296.36,
+      "end": 299.22,
+      "ts": "04:56.360 -> 04:59.220",
+      "jp": "でまた入るんですけど",
+      "jp_html": "でまた<ruby>入る<rt>いる</rt></ruby>んですけど",
+      "zh": "然后又进去了吗？",
+      "en": "And then I go in again."
+    },
+    {
+      "id": 81,
+      "start": 300.53,
+      "end": 303.71,
+      "ts": "05:00.530 -> 05:03.710",
+      "jp": "まあ20分ぐらいかな",
+      "jp_html": "まあ20<ruby>分<rt>ふん</rt></ruby>ぐらいかな",
+      "zh": "大概二十分钟左右吧",
+      "en": "About 20 minutes, I guess."
+    },
+    {
+      "id": 82,
+      "start": 303.71,
+      "end": 307.33,
+      "ts": "05:03.710 -> 05:07.330",
+      "jp": "30分はちょっと長いかな",
+      "jp_html": "30<ruby>分<rt>ふん</rt></ruby>はちょっと<ruby>長い<rt>ながい</rt></ruby>かな",
+      "zh": "30分钟有点长吧",
+      "en": "30 minutes might be a bit long, huh?"
+    },
+    {
+      "id": 83,
+      "start": 307.33,
+      "end": 312.25,
+      "ts": "05:07.330 -> 05:12.250",
+      "jp": "温泉に泊まるとき旅館ですね",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>に<ruby>泊ま<rt>とま</rt></ruby>るとき<ruby>旅館<rt>りょかん</rt></ruby>ですね",
+      "zh": "泡汤的时候是住在旅馆吧",
+      "en": "When staying at a hot spring, it's a hotel, right?"
+    },
+    {
+      "id": 84,
+      "start": 312.25,
+      "end": 315.55,
+      "ts": "05:12.250 -> 05:15.550",
+      "jp": "旅館に行くと温泉に入ります",
+      "jp_html": "<ruby>旅館<rt>りょかん</rt></ruby>に<ruby>行く<rt>いく</rt></ruby>と<ruby>温泉<rt>おんせん</rt></ruby>に<ruby>入り<rt>いり</rt></ruby>ます",
+      "zh": "旅馆去到了就可以泡温泉",
+      "en": "When I go to the inn, I can enjoy the hot spring."
+    },
+    {
+      "id": 85,
+      "start": 315.55,
+      "end": 319.31,
+      "ts": "05:15.550 -> 05:19.310",
+      "jp": "その時はもう少し長いかな30分",
+      "jp_html": "その<ruby>時<rt>とき</rt></ruby>はもう<ruby>少し<rt>すこし</rt></ruby><ruby>長い<rt>ながい</rt></ruby>かな30<ruby>分<rt>ふん</rt></ruby>",
+      "zh": "那时可能会长一点，30分钟吧",
+      "en": "At that time, maybe a bit longer, around 30 minutes."
+    },
+    {
+      "id": 86,
+      "start": 319.31,
+      "end": 322.31,
+      "ts": "05:19.310 -> 05:22.310",
+      "jp": "30分ぐらいかな",
+      "jp_html": "30<ruby>分<rt>ふん</rt></ruby>ぐらいかな",
+      "zh": "大概30分钟吧",
+      "en": "About 30 minutes."
+    },
+    {
+      "id": 87,
+      "start": 322.31,
+      "end": 327.27,
+      "ts": "05:22.310 -> 05:27.270",
+      "jp": "でも40分ぐらいになるとちょっと気持ちが悪くなりますね",
+      "jp_html": "でも40<ruby>分<rt>ふん</rt></ruby>ぐらいになるとちょっと<ruby>気持ち<rt>きもち</rt></ruby>が<ruby>悪く<rt>わるく</rt></ruby>なりますね",
+      "zh": "但大约40分钟后就会觉得有点不舒服了。",
+      "en": "But after about 40 minutes, I start to feel a bit queasy, though."
+    },
+    {
+      "id": 88,
+      "start": 327.27,
+      "end": 331.31,
+      "ts": "05:27.270 -> 05:31.310",
+      "jp": "暑すぎて頭が痛くなってくる",
+      "jp_html": "<ruby>暑す<rt>あつす</rt></ruby>ぎて<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛く<rt>いたく</rt></ruby>なってくる",
+      "zh": "热得头开始疼了",
+      "en": "It's so hot that my head starts hurting."
+    },
+    {
+      "id": 89,
+      "start": 331.31,
+      "end": 338.31,
+      "ts": "05:31.310 -> 05:38.310",
+      "jp": "なのであんまり長い時間はお風呂に入るのはちょっと良くないです",
+      "jp_html": "なのであんまり<ruby>長い<rt>ながい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>はお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入る<rt>いる</rt></ruby>のはちょっと<ruby>良く<rt>よく</rt></ruby>ないです",
+      "zh": "所以泡太久的澡也不是很好",
+      "en": "So taking a bath for too long isn't really good."
+    },
+    {
+      "id": 90,
+      "start": 341.05,
+      "end": 342.83,
+      "ts": "05:41.050 -> 05:42.830",
+      "jp": "温泉もいろいろあります",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>もいろいろあります",
+      "zh": "也有各种温泉",
+      "en": "There are various hot springs as well."
+    },
+    {
+      "id": 91,
+      "start": 342.83,
+      "end": 345.41,
+      "ts": "05:42.830 -> 05:45.410",
+      "jp": "とても暑い温泉もあるし",
+      "jp_html": "とても<ruby>暑い<rt>あつい</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>もあるし",
+      "zh": "也很热的温泉也有",
+      "en": "There is also a hot spring that is very hot."
+    },
+    {
+      "id": 92,
+      "start": 345.41,
+      "end": 348.39,
+      "ts": "05:45.410 -> 05:48.390",
+      "jp": "そんなに暑くない温泉もあるので",
+      "jp_html": "そんなに<ruby>暑く<rt>あつく</rt></ruby>ない<ruby>温泉<rt>おんせん</rt></ruby>もあるので",
+      "zh": "也有一些不是很热的温泉",
+      "en": "There are hot springs that aren't that hot either."
+    },
+    {
+      "id": 93,
+      "start": 348.39,
+      "end": 352.75,
+      "ts": "05:48.390 -> 05:52.750",
+      "jp": "そんなに暑くない温泉だったら",
+      "jp_html": "そんなに<ruby>暑く<rt>あつく</rt></ruby>ない<ruby>温泉<rt>おんせん</rt></ruby>だったら",
+      "zh": "如果那个温泉不是很热的话",
+      "en": "If the hot spring wasn't that warm,"
+    },
+    {
+      "id": 94,
+      "start": 352.75,
+      "end": 355.89,
+      "ts": "05:52.750 -> 05:55.890",
+      "jp": "30分とか40分とか問題ないですけど",
+      "jp_html": "30<ruby>分と<rt>ふんと</rt></ruby>か40<ruby>分と<rt>ふんと</rt></ruby>か<ruby>問題<rt>もんだい</rt></ruby>ないですけど",
+      "zh": "三十分钟或者四十分钟没问题的但是",
+      "en": "It's okay for it to be 30 minutes or 40 minutes."
+    },
+    {
+      "id": 95,
+      "start": 355.89,
+      "end": 359.13,
+      "ts": "05:55.890 -> 05:59.130",
+      "jp": "とてもとても暑い温泉は",
+      "jp_html": "とてもとても<ruby>暑い<rt>あつい</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>は",
+      "zh": "非常非常热的温泉是",
+      "en": "The hot spring is extremely hot."
+    },
+    {
+      "id": 96,
+      "start": 359.13,
+      "end": 362.33,
+      "ts": "05:59.130 -> 06:02.330",
+      "jp": "ちょっと5分とかね",
+      "jp_html": "ちょっと5<ruby>分と<rt>ふんと</rt></ruby>かね",
+      "zh": "稍微等五分钟左右吧",
+      "en": "Just five minutes or so."
+    },
+    {
+      "id": 97,
+      "start": 362.33,
+      "end": 364.45,
+      "ts": "06:02.330 -> 06:04.450",
+      "jp": "あーもう十分だ",
+      "jp_html": "あーもう<ruby>十分<rt>じゅうぶん</rt></ruby>だ",
+      "zh": "啊——已经够了",
+      "en": "Ah, already enough."
+    },
+    {
+      "id": 98,
+      "start": 364.45,
+      "end": 365.99,
+      "ts": "06:04.450 -> 06:05.990",
+      "jp": "でちょっと休んで",
+      "jp_html": "でちょっと<ruby>休ん<rt>やすん</rt></ruby>で",
+      "zh": "然后稍微休息一下",
+      "en": "And I'll take a little break."
+    },
+    {
+      "id": 99,
+      "start": 365.99,
+      "end": 367.75,
+      "ts": "06:05.990 -> 06:07.750",
+      "jp": "でまた入って",
+      "jp_html": "でまた<ruby>入っ<rt>いっっ</rt></ruby>て",
+      "zh": "然后又进去了",
+      "en": "And then enter again"
+    },
+    {
+      "id": 100,
+      "start": 367.75,
+      "end": 368.75,
+      "ts": "06:07.750 -> 06:08.750",
+      "jp": "暑い暑い暑い暑い",
+      "jp_html": "<ruby>暑い<rt>あつい</rt></ruby><ruby>暑い<rt>あつい</rt></ruby><ruby>暑い<rt>あつい</rt></ruby><ruby>暑い<rt>あつい</rt></ruby>",
+      "zh": "热热热热",
+      "en": "Hot hot hot hot"
+    },
+    {
+      "id": 101,
+      "start": 368.75,
+      "end": 371.57,
+      "ts": "06:08.750 -> 06:11.570",
+      "jp": "まあほとんどの温泉",
+      "jp_html": "まあほとんどの<ruby>温泉<rt>おんせん</rt></ruby>",
+      "zh": "大多数的温泉",
+      "en": "Well, most hot springs"
+    },
+    {
+      "id": 102,
+      "start": 371.57,
+      "end": 372.77,
+      "ts": "06:11.570 -> 06:12.770",
+      "jp": "まあまあそうだな",
+      "jp_html": "まあまあそうだな",
+      "zh": "嗯嗯，说得不错。",
+      "en": "Well, that's true."
+    },
+    {
+      "id": 103,
+      "start": 372.77,
+      "end": 377.71,
+      "ts": "06:12.770 -> 06:17.710",
+      "jp": "温泉はプライベートの温泉と",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>はプライベートの<ruby>温泉<rt>おんせん</rt></ruby>と",
+      "zh": "温泉是私人的温泉和",
+      "en": "hot springs are private hot springs and"
+    },
+    {
+      "id": 104,
+      "start": 377.71,
+      "end": 379.69,
+      "ts": "06:17.710 -> 06:19.690",
+      "jp": "あとはパブリックっていうか",
+      "jp_html": "あとはパブリックっていうか",
+      "zh": "剩下的就是公共的吧",
+      "en": "It's public, I guess."
+    },
+    {
+      "id": 105,
+      "start": 379.69,
+      "end": 382.83,
+      "ts": "06:19.690 -> 06:22.830",
+      "jp": "みんなと入る温泉がありますね",
+      "jp_html": "みんなと<ruby>入る<rt>いる</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>がありますね",
+      "zh": "大家都可以去的温泉吧？",
+      "en": "There is a hot spring that everyone can use."
+    },
+    {
+      "id": 106,
+      "start": 382.83,
+      "end": 387.79,
+      "ts": "06:22.830 -> 06:27.790",
+      "jp": "プライベートな貸切温泉とか",
+      "jp_html": "プライベートな<ruby>貸切<rt>かしきり</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>とか",
+      "zh": "私人包厢温泉",
+      "en": "Private on-demand hot springs or baths"
+    },
+    {
+      "id": 107,
+      "start": 387.79,
+      "end": 391.75,
+      "ts": "06:27.790 -> 06:31.750",
+      "jp": "自分の部屋の中にある温泉は",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>ある<ruby>温泉<rt>おんせん</rt></ruby>は",
+      "zh": "自己的房间中有温泉",
+      "en": "The hot spring in my room is"
+    },
+    {
+      "id": 108,
+      "start": 391.75,
+      "end": 398.35,
+      "ts": "06:31.750 -> 06:38.350",
+      "jp": "少し水を足して少しぬるくして入ることもできるけど",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby><ruby>水<rt>みず</rt></ruby>を<ruby>足し<rt>たし</rt></ruby>て<ruby>少し<rt>すこし</rt></ruby>ぬるくして<ruby>入る<rt>いる</rt></ruby>こともできるけど",
+      "zh": "可以加一点水让温度低一些再入口也行",
+      "en": "You can also add some water to make it cooler before drinking."
+    },
+    {
+      "id": 109,
+      "start": 398.35,
+      "end": 403.05,
+      "ts": "06:38.350 -> 06:43.050",
+      "jp": "たくさんの人がいる温泉は",
+      "jp_html": "たくさんの<ruby>人<rt>にん</rt></ruby>がいる<ruby>温泉<rt>おんせん</rt></ruby>は",
+      "zh": "有很多人的温泉是",
+      "en": "A hot spring with many people"
+    },
+    {
+      "id": 110,
+      "start": 403.05,
+      "end": 406.99,
+      "ts": "06:43.050 -> 06:46.990",
+      "jp": "自分では何もできません",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>では<ruby>何も<rt>なにも</rt></ruby>できません",
+      "zh": "自己什么也做不了",
+      "en": "I cannot do anything myself."
+    },
+    {
+      "id": 111,
+      "start": 406.99,
+      "end": 409.07,
+      "ts": "06:46.990 -> 06:49.070",
+      "jp": "だから熱い温泉は熱い",
+      "jp_html": "だから<ruby>熱い<rt>あつい</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>は<ruby>熱い<rt>あつい</rt></ruby>",
+      "zh": "所以热泉是热的",
+      "en": "So hot springs are hot."
+    },
+    {
+      "id": 112,
+      "start": 409.07,
+      "end": 412.29,
+      "ts": "06:49.070 -> 06:52.290",
+      "jp": "熱いんですよね",
+      "jp_html": "<ruby>熱い<rt>あつい</rt></ruby>んですよね",
+      "zh": "确实挺热的呢",
+      "en": "It's hot, isn't it?"
+    },
+    {
+      "id": 113,
+      "start": 412.29,
+      "end": 414.19,
+      "ts": "06:52.290 -> 06:54.190",
+      "jp": "本当に熱い",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>熱い<rt>あつい</rt></ruby>",
+      "zh": "真的好热",
+      "en": "It's really hot."
+    },
+    {
+      "id": 114,
+      "start": 414.19,
+      "end": 416.31,
+      "ts": "06:54.190 -> 06:56.310",
+      "jp": "でもおじいさんとかね",
+      "jp_html": "でもおじいさんとかね",
+      "zh": "但是爷爷呢",
+      "en": "But with grandfathers and nephews"
+    },
+    {
+      "id": 115,
+      "start": 416.31,
+      "end": 420.93,
+      "ts": "06:56.310 -> 07:00.930",
+      "jp": "全然問題がないよ気持ちがいいみたいな感じですけど",
+      "jp_html": "<ruby>全然問題<rt>ぜんぜんもんだい</rt></ruby>がないよ<ruby>気持ち<rt>きもち</rt></ruby>がいいみたいな<ruby>感じ<rt>かんじ</rt></ruby>ですけど",
+      "zh": "完全没有问题啊感觉很好之类的感覺",
+      "en": "There's nothing wrong, it feels nice like that."
+    },
+    {
+      "id": 116,
+      "start": 420.93,
+      "end": 425.47,
+      "ts": "07:00.930 -> 07:05.470",
+      "jp": "僕とか子供は熱い熱いと",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>とか<ruby>子供<rt>こども</rt></ruby>は<ruby>熱い<rt>あつい</rt></ruby><ruby>熱い<rt>あつい</rt></ruby>と",
+      "zh": "我和孩子们热乎热乎地",
+      "en": "I and the children are very hot very hot and"
+    },
+    {
+      "id": 117,
+      "start": 425.47,
+      "end": 427.43,
+      "ts": "07:05.470 -> 07:07.430",
+      "jp": "そんな感じですね",
+      "jp_html": "そんな<ruby>感じ<rt>かんじ</rt></ruby>ですね",
+      "zh": "就是那种感觉呢",
+      "en": "It feels like that, doesn't it?"
+    },
+    {
+      "id": 118,
+      "start": 427.43,
+      "end": 430.77,
+      "ts": "07:07.430 -> 07:10.770",
+      "jp": "皆さんはお風呂が好きですか",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>はお<ruby>風呂<rt>ふろ</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>ですか",
+      "zh": "您喜欢洗澡吗",
+      "en": "Do you like taking baths?"
+    },
+    {
+      "id": 119,
+      "start": 430.77,
+      "end": 433.09,
+      "ts": "07:10.770 -> 07:13.090",
+      "jp": "温泉が好きですか",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>ですか",
+      "zh": "你喜欢温泉吗？",
+      "en": "Do you like hot springs?"
+    },
+    {
+      "id": 120,
+      "start": 433.09,
+      "end": 437.17,
+      "ts": "07:13.090 -> 07:17.170",
+      "jp": "いい季節になってきましたね",
+      "jp_html": "いい<ruby>季節<rt>きせつ</rt></ruby>になってきましたね",
+      "zh": "季节变好了呢",
+      "en": "The season is getting nice, isn't it?"
+    },
+    {
+      "id": 121,
+      "start": 437.17,
+      "end": 439.47,
+      "ts": "07:17.170 -> 07:19.470",
+      "jp": "日本に旅行で来る人は",
+      "jp_html": "<ruby>日本<rt>にっぽん</rt></ruby>に<ruby>旅行<rt>りょこう</rt></ruby>で<ruby>来る<rt>くる</rt></ruby><ruby>人<rt>にん</rt></ruby>は",
+      "zh": "来日本旅游的人",
+      "en": "People who come to Japan for travel"
+    },
+    {
+      "id": 122,
+      "start": 439.47,
+      "end": 442.61,
+      "ts": "07:19.470 -> 07:22.610",
+      "jp": "ぜひぜひお風呂に入ってみてください",
+      "jp_html": "ぜひぜひお<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入っ<rt>いっっ</rt></ruby>てみてください",
+      "zh": "请务必试试泡个澡",
+      "en": "Please try taking a bath."
+    },
+    {
+      "id": 123,
+      "start": 442.61,
+      "end": 444.23,
+      "ts": "07:22.610 -> 07:24.230",
+      "jp": "温泉に入ってみてください",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>に<ruby>入っ<rt>いっっ</rt></ruby>てみてください",
+      "zh": "请试试温泉",
+      "en": "Try taking a hot spring bath."
+    },
+    {
+      "id": 124,
+      "start": 444.23,
+      "end": 445.95,
+      "ts": "07:24.230 -> 07:25.950",
+      "jp": "めっちゃ気持ちいいですよ",
+      "jp_html": "めっちゃ<ruby>気持ちい<rt>きもちい</rt></ruby>いですよ",
+      "zh": "真的超级舒服啊",
+      "en": "It's really amazing!"
+    },
+    {
+      "id": 125,
+      "start": 445.95,
+      "end": 447.87,
+      "ts": "07:25.950 -> 07:27.870",
+      "jp": "というわけでまたね",
+      "jp_html": "というわけでまたね",
+      "zh": "所以下次见吧",
+      "en": "So anyway, see you later."
+    }
+  ]
+}
