@@ -1,0 +1,1694 @@
+{
+  "id": "1623",
+  "title": "#1623「美術館、そして博物館について！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/11/Beginners-con-Teppei1623.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/11/Beginners-con-Teppei1623.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/11/30/1623%e3%80%8c%e7%be%8e%e8%a1%93%e9%a4%a8%e3%80%81%e3%81%9d%e3%81%97%e3%81%a6%e5%8d%9a%e7%89%a9%e9%a4%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.36,
+      "end": 2.72,
+      "ts": "00:01.360 -> 00:02.720",
+      "jp": "借金",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>",
+      "zh": "借钱",
+      "en": "Debt"
+    },
+    {
+      "id": 1,
+      "start": 2.72,
+      "end": 5.58,
+      "ts": "00:02.720 -> 00:05.580",
+      "jp": "今日は美術館",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>",
+      "zh": "今天是美术馆",
+      "en": "Today is at the museum"
+    },
+    {
+      "id": 2,
+      "start": 5.58,
+      "end": 10.02,
+      "ts": "00:05.580 -> 00:10.020",
+      "jp": "そして博物館について",
+      "jp_html": "そして<ruby>博物館<rt>はくぶつかん</rt></ruby>について",
+      "zh": "然后关于博物馆",
+      "en": "And about the museum"
+    },
+    {
+      "id": 3,
+      "start": 10.02,
+      "end": 13.74,
+      "ts": "00:10.020 -> 00:13.740",
+      "jp": "はい皆さんおはようございます",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby>おはようございます",
+      "zh": "大家早上好",
+      "en": "Good morning everyone"
+    },
+    {
+      "id": 4,
+      "start": 13.74,
+      "end": 16.0,
+      "ts": "00:13.740 -> 00:16.000",
+      "jp": "日本語コンテッペの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "日语播音的时间吧",
+      "en": "It's time for Japanese conversation, huh?"
+    },
+    {
+      "id": 5,
+      "start": 16.0,
+      "end": 17.12,
+      "ts": "00:16.000 -> 00:17.120",
+      "jp": "元気ですか",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "你元气吗？",
+      "en": "Are you energetic?"
+    },
+    {
+      "id": 6,
+      "start": 17.12,
+      "end": 21.12,
+      "ts": "00:17.120 -> 00:21.120",
+      "jp": "午前9時ぐらいですけど",
+      "jp_html": "<ruby>午前<rt>ごぜん</rt></ruby>9<ruby>時<rt>とき</rt></ruby>ぐらいですけど",
+      "zh": "大概九点了",
+      "en": "It's around 9 in the morning."
+    },
+    {
+      "id": 7,
+      "start": 21.12,
+      "end": 23.74,
+      "ts": "00:21.120 -> 00:23.740",
+      "jp": "今日は天気が悪い",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>天気<rt>てんき</rt></ruby>が<ruby>悪い<rt>わるい</rt></ruby>",
+      "zh": "今天天气不好",
+      "en": "Today the weather is bad."
+    },
+    {
+      "id": 8,
+      "start": 23.74,
+      "end": 26.58,
+      "ts": "00:23.740 -> 00:26.580",
+      "jp": "最近ちょっと悪いですね",
+      "jp_html": "<ruby>最近<rt>さいきん</rt></ruby>ちょっと<ruby>悪い<rt>わるい</rt></ruby>ですね",
+      "zh": "最近有点对不起你呢",
+      "en": "Lately, things haven't been great."
+    },
+    {
+      "id": 9,
+      "start": 26.58,
+      "end": 28.56,
+      "ts": "00:26.580 -> 00:28.560",
+      "jp": "あのー",
+      "jp_html": "あのー",
+      "zh": "嗯——",
+      "en": "Um-"
+    },
+    {
+      "id": 10,
+      "start": 28.56,
+      "end": 29.72,
+      "ts": "00:28.560 -> 00:29.720",
+      "jp": "前回",
+      "jp_html": "<ruby>前回<rt>ぜんかい</rt></ruby>",
+      "zh": "上次",
+      "en": "Last time"
+    },
+    {
+      "id": 11,
+      "start": 29.72,
+      "end": 33.42,
+      "ts": "00:29.720 -> 00:33.420",
+      "jp": "映画館について話しましたね",
+      "jp_html": "<ruby>映画館<rt>えいがかん</rt></ruby>について<ruby>話し<rt>はなし</rt></ruby>ましたね",
+      "zh": "我们谈到了电影院呢",
+      "en": "We talked about the movie theater, didn't we?"
+    },
+    {
+      "id": 12,
+      "start": 33.42,
+      "end": 35.28,
+      "ts": "00:33.420 -> 00:35.280",
+      "jp": "前回かな前々回かな",
+      "jp_html": "<ruby>前回<rt>ぜんかい</rt></ruby>かな<ruby>前々回<rt>ぜんぜんかい</rt></ruby>かな",
+      "zh": "上次还是上次再上次呢",
+      "en": "Was it last time or the time before that?"
+    },
+    {
+      "id": 13,
+      "start": 35.28,
+      "end": 37.08,
+      "ts": "00:35.280 -> 00:37.080",
+      "jp": "映画館ね",
+      "jp_html": "<ruby>映画館<rt>えいがかん</rt></ruby>ね",
+      "zh": "电影院呢",
+      "en": "Movie theater"
+    },
+    {
+      "id": 14,
+      "start": 37.08,
+      "end": 42.16,
+      "ts": "00:37.080 -> 00:42.160",
+      "jp": "僕は結構映画が好きで",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby><ruby>映画<rt>えいが</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>で",
+      "zh": "我挺喜欢看电影的",
+      "en": "I am quite fond of movies."
+    },
+    {
+      "id": 15,
+      "start": 42.16,
+      "end": 45.74,
+      "ts": "00:42.160 -> 00:45.740",
+      "jp": "でも子供と一緒に見るので",
+      "jp_html": "でも<ruby>子供<rt>こども</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>見る<rt>みる</rt></ruby>ので",
+      "zh": "但也和孩子一起看",
+      "en": "But I watch it with my children so"
+    },
+    {
+      "id": 16,
+      "start": 45.74,
+      "end": 48.5,
+      "ts": "00:45.740 -> 00:48.500",
+      "jp": "ちょっと子供向けの映画とかね",
+      "jp_html": "ちょっと<ruby>子供向け<rt>こどもむけ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>とかね",
+      "zh": "稍微一些面向孩子的电影吧",
+      "en": "Just something a little kid-friendly, you know?"
+    },
+    {
+      "id": 17,
+      "start": 48.5,
+      "end": 50.36,
+      "ts": "00:48.500 -> 00:50.360",
+      "jp": "ストリートファイターとか",
+      "jp_html": "ストリートファイターとか",
+      "zh": "街头霸王之类的",
+      "en": "Street Fighter"
+    },
+    {
+      "id": 18,
+      "start": 50.36,
+      "end": 51.98,
+      "ts": "00:50.360 -> 00:51.980",
+      "jp": "子供向けなのかな",
+      "jp_html": "<ruby>子供向け<rt>こどもむけ</rt></ruby>なのかな",
+      "zh": "这是给孩子的吗？",
+      "en": "Is it for children?"
+    },
+    {
+      "id": 19,
+      "start": 51.98,
+      "end": 54.28,
+      "ts": "00:51.980 -> 00:54.280",
+      "jp": "ちょっとわかんないですけど",
+      "jp_html": "ちょっとわかんないですけど",
+      "zh": "有点不明白",
+      "en": "I kind of don't understand but"
+    },
+    {
+      "id": 20,
+      "start": 54.28,
+      "end": 59.7,
+      "ts": "00:54.280 -> 00:59.700",
+      "jp": "そういう映画を見たり",
+      "jp_html": "そういう<ruby>映画<rt>えいが</rt></ruby>を<ruby>見た<rt>みた</rt></ruby>り",
+      "zh": "看这样的电影",
+      "en": "To see such a movie"
+    },
+    {
+      "id": 21,
+      "start": 59.7,
+      "end": 65.0,
+      "ts": "00:59.700 -> 01:05.000",
+      "jp": "映画は大体大人は2000円ぐらいで",
+      "jp_html": "<ruby>映画<rt>えいが</rt></ruby>は<ruby>大体大<rt>だいたいだい</rt></ruby><ruby>人<rt>にん</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>ぐらいで",
+      "zh": "电影大概大人是2000日元左右",
+      "en": "The movie is generally around 2000 yen for adults."
+    },
+    {
+      "id": 22,
+      "start": 65.0,
+      "end": 68.62,
+      "ts": "01:05.000 -> 01:08.620",
+      "jp": "子供は1000円ぐらいかなという話をしました",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>は1000<ruby>円<rt>えん</rt></ruby>ぐらいかなという<ruby>話<rt>はなし</rt></ruby>をしました",
+      "zh": "我说孩子们大概花了1000日元左右",
+      "en": "I talked about it being around 1000 yen for the kids."
+    },
+    {
+      "id": 23,
+      "start": 68.62,
+      "end": 71.3,
+      "ts": "01:08.620 -> 01:11.300",
+      "jp": "前売りとかね",
+      "jp_html": "<ruby>前売り<rt>まえうり</rt></ruby>とかね",
+      "zh": "预售或者套票",
+      "en": "预售或者套票"
+    },
+    {
+      "id": 24,
+      "start": 71.3,
+      "end": 75.56,
+      "ts": "01:11.300 -> 01:15.560",
+      "jp": "特別なディスカウントの日とか色々あって",
+      "jp_html": "<ruby>特別<rt>とくべつ</rt></ruby>なディスカウントの<ruby>日<rt>にち</rt></ruby>とか<ruby>色々<rt>いろいろ</rt></ruby>あって",
+      "zh": "有些特别折扣日之类的活动",
+      "en": "There are various days with special discounts too."
+    },
+    {
+      "id": 25,
+      "start": 75.56,
+      "end": 78.14,
+      "ts": "01:15.560 -> 01:18.140",
+      "jp": "安い時もあると",
+      "jp_html": "<ruby>安い<rt>やすい</rt></ruby><ruby>時<rt>とき</rt></ruby>もあると",
+      "zh": "有时也会便宜一些",
+      "en": "There are times when it is cheap."
+    },
+    {
+      "id": 26,
+      "start": 78.14,
+      "end": 84.6,
+      "ts": "01:18.140 -> 01:24.600",
+      "jp": "今回は美術館そして博物館について話したいと思います",
+      "jp_html": "<ruby>今回<rt>こんかい</rt></ruby>は<ruby>美術館<rt>びじゅつかん</rt></ruby>そして<ruby>博物館<rt>はくぶつかん</rt></ruby>について<ruby>話し<rt>はなし</rt></ruby>たいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "这次我想谈谈美术馆和博物馆",
+      "en": "This time, I want to talk about museums and galleries."
+    },
+    {
+      "id": 27,
+      "start": 84.6,
+      "end": 88.04,
+      "ts": "01:24.600 -> 01:28.040",
+      "jp": "美術館はアートミュージアムですよね",
+      "jp_html": "<ruby>美術館<rt>びじゅつかん</rt></ruby>はアートミュージアムですよね",
+      "zh": "美术馆是艺术博物馆吧？",
+      "en": "Is the museum an art museum?"
+    },
+    {
+      "id": 28,
+      "start": 88.04,
+      "end": 91.46,
+      "ts": "01:28.040 -> 01:31.460",
+      "jp": "博物館はいろいろな",
+      "jp_html": "<ruby>博物館<rt>はくぶつかん</rt></ruby>はいろいろな",
+      "zh": "博物馆有各种各样的",
+      "en": "The museum has various"
+    },
+    {
+      "id": 29,
+      "start": 91.46,
+      "end": 96.66,
+      "ts": "01:31.460 -> 01:36.660",
+      "jp": "例えばサイエンスミュージアムとかね",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby>サイエンスミュージアムとかね",
+      "zh": "比如科学博物馆之类的",
+      "en": "For example, science museums, you know?"
+    },
+    {
+      "id": 30,
+      "start": 96.66,
+      "end": 98.42,
+      "ts": "01:36.660 -> 01:38.420",
+      "jp": "いろいろあるでしょ",
+      "jp_html": "いろいろあるでしょ",
+      "zh": "有的吧",
+      "en": "There are various things, right?"
+    },
+    {
+      "id": 31,
+      "start": 98.42,
+      "end": 99.92,
+      "ts": "01:38.420 -> 01:39.920",
+      "jp": "そういうの博物館ですね",
+      "jp_html": "そういうの<ruby>博物館<rt>はくぶつかん</rt></ruby>ですね",
+      "zh": "这就是博物馆吧",
+      "en": "That's a museum, right?"
+    },
+    {
+      "id": 32,
+      "start": 99.92,
+      "end": 102.08,
+      "ts": "01:39.920 -> 01:42.080",
+      "jp": "ブリティッシュミュージアムとか",
+      "jp_html": "ブリティッシュミュージアムとか",
+      "zh": "大英博物馆等等",
+      "en": "British Museum or something like that"
+    },
+    {
+      "id": 33,
+      "start": 102.08,
+      "end": 103.96,
+      "ts": "01:42.080 -> 01:43.960",
+      "jp": "あれも博物館ですよね",
+      "jp_html": "あれも<ruby>博物館<rt>はくぶつかん</rt></ruby>ですよね",
+      "zh": "那也是博物馆吧？",
+      "en": "That's also a museum, right?"
+    },
+    {
+      "id": 34,
+      "start": 103.96,
+      "end": 104.94,
+      "ts": "01:43.960 -> 01:44.940",
+      "jp": "アートじゃない",
+      "jp_html": "アートじゃない",
+      "zh": "不是艺术",
+      "en": "It's not art."
+    },
+    {
+      "id": 35,
+      "start": 104.94,
+      "end": 108.34,
+      "ts": "01:44.940 -> 01:48.340",
+      "jp": "アートもあるけどね",
+      "jp_html": "アートもあるけどね",
+      "zh": "那里也有一些艺术作品呢",
+      "en": "But there's art too."
+    },
+    {
+      "id": 36,
+      "start": 108.34,
+      "end": 112.7,
+      "ts": "01:48.340 -> 01:52.700",
+      "jp": "いろいろな昔の人のアートとかね",
+      "jp_html": "いろいろな<ruby>昔<rt>むかし</rt></ruby>の<ruby>人<rt>にん</rt></ruby>のアートとかね",
+      "zh": "各种过去人的艺术之类的",
+      "en": "Various art from different people of the past, though."
+    },
+    {
+      "id": 37,
+      "start": 112.7,
+      "end": 114.8,
+      "ts": "01:52.700 -> 01:54.800",
+      "jp": "日本で言えば",
+      "jp_html": "<ruby>日本<rt>にっぽん</rt></ruby>で<ruby>言え<rt>いえ</rt></ruby>ば",
+      "zh": "在日本就说",
+      "en": "In Japan,"
+    },
+    {
+      "id": 38,
+      "start": 114.8,
+      "end": 116.86,
+      "ts": "01:54.800 -> 01:56.860",
+      "jp": "縄文時代",
+      "jp_html": "<ruby>縄文時代<rt>じょうもんじだい</rt></ruby>",
+      "zh": "绳文时代",
+      "en": "Jōmon period"
+    },
+    {
+      "id": 39,
+      "start": 116.86,
+      "end": 122.1,
+      "ts": "01:56.860 -> 02:02.100",
+      "jp": "弥生時代知ってますか縄文時代弥生時代",
+      "jp_html": "<ruby>弥生時代<rt>やよいじだい</rt></ruby><ruby>知って<rt>しって</rt></ruby>ますか<ruby>縄文時代<rt>じょうもんじだい</rt></ruby><ruby>弥生時代<rt>やよいじだい</rt></ruby>",
+      "zh": "你知道绳纹时代和弥生时代吗",
+      "en": "Do you know about the Jomon period and the Yayoi period?"
+    },
+    {
+      "id": 40,
+      "start": 122.1,
+      "end": 127.82,
+      "ts": "02:02.100 -> 02:07.820",
+      "jp": "縄文時代というのは昔々です本当に昔です",
+      "jp_html": "<ruby>縄文時代<rt>じょうもんじだい</rt></ruby>というのは<ruby>昔々<rt>むかしむかし</rt></ruby>です<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>昔<rt>むかし</rt></ruby>です",
+      "zh": "绳文时代那是很久很久以前真的非常久远",
+      "en": "The Jomon period was long ago, really ancient times."
+    },
+    {
+      "id": 41,
+      "start": 127.82,
+      "end": 131.76,
+      "ts": "02:07.820 -> 02:11.760",
+      "jp": "弥生時代は昔ですそれも",
+      "jp_html": "<ruby>弥生時代<rt>やよいじだい</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>ですそれも",
+      "zh": "弥生时代很早很早以前也是",
+      "en": "The Jomon period was long ago, that is."
+    },
+    {
+      "id": 42,
+      "start": 131.76,
+      "end": 136.62,
+      "ts": "02:11.760 -> 02:16.620",
+      "jp": "でも弥生時代は米を作り始めた時ですね",
+      "jp_html": "でも<ruby>弥生時代<rt>やよいじだい</rt></ruby>は<ruby>米<rt>こめ</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>た<ruby>時<rt>とき</rt></ruby>ですね",
+      "zh": "但弥生时代是开始种植稻米的时候",
+      "en": "But the Jomon period ended around when rice cultivation began in the Yayoi era."
+    },
+    {
+      "id": 43,
+      "start": 136.62,
+      "end": 140.64,
+      "ts": "02:16.620 -> 02:20.640",
+      "jp": "縄文時代はまだ米を作っていなかった",
+      "jp_html": "<ruby>縄文時代<rt>じょうもんじだい</rt></ruby>はまだ<ruby>米<rt>こめ</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>ていなかった",
+      "zh": "绳文时代还没有开始种稻谷",
+      "en": "The Jomon period did not yet have rice cultivation."
+    },
+    {
+      "id": 44,
+      "start": 140.64,
+      "end": 143.54,
+      "ts": "02:20.640 -> 02:23.540",
+      "jp": "そういう歴史ですよね",
+      "jp_html": "そういう<ruby>歴史<rt>れきし</rt></ruby>ですよね",
+      "zh": "这就是它的历史吧",
+      "en": "Isn't that kind of history, though?"
+    },
+    {
+      "id": 45,
+      "start": 143.54,
+      "end": 146.78,
+      "ts": "02:23.540 -> 02:26.780",
+      "jp": "歴史が学べる博物館",
+      "jp_html": "<ruby>歴史<rt>れきし</rt></ruby>が<ruby>学べ<rt>まなべ</rt></ruby>る<ruby>博物館<rt>はくぶつかん</rt></ruby>",
+      "zh": "可了解历史的博物馆",
+      "en": "Museum where history can be learned"
+    },
+    {
+      "id": 46,
+      "start": 146.78,
+      "end": 150.78,
+      "ts": "02:26.780 -> 02:30.780",
+      "jp": "そういうのもたくさんあります",
+      "jp_html": "そういうのもたくさんあります",
+      "zh": "也有很多这样的事情",
+      "en": "There are many like that too."
+    },
+    {
+      "id": 47,
+      "start": 150.78,
+      "end": 157.08,
+      "ts": "02:30.780 -> 02:37.080",
+      "jp": "東京で一番美術館と博物館が多いのが",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>と<ruby>博物館<rt>はくぶつかん</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>のが",
+      "zh": "东京拥有最多的美术馆和博物馆的是",
+      "en": "The Tokyo area has the most museums and art museums."
+    },
+    {
+      "id": 48,
+      "start": 157.08,
+      "end": 157.9,
+      "ts": "02:37.080 -> 02:37.900",
+      "jp": "上野ですね",
+      "jp_html": "<ruby>上野<rt>うえの</rt></ruby>ですね",
+      "zh": "上野啊",
+      "en": "It's Ueno, right?"
+    },
+    {
+      "id": 49,
+      "start": 157.9,
+      "end": 158.78,
+      "ts": "02:37.900 -> 02:38.780",
+      "jp": "上野",
+      "jp_html": "<ruby>上野<rt>うえの</rt></ruby>",
+      "zh": "上野",
+      "en": "Ueno"
+    },
+    {
+      "id": 50,
+      "start": 158.78,
+      "end": 164.42,
+      "ts": "02:38.780 -> 02:44.420",
+      "jp": "僕はそんなに好きじゃないです",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>そんなに<ruby>好き<rt>すき</rt></ruby>じゃないです",
+      "zh": "我不太喜欢",
+      "en": "I don't like it that much."
+    },
+    {
+      "id": 51,
+      "start": 164.42,
+      "end": 165.16,
+      "ts": "02:44.420 -> 02:45.160",
+      "jp": "上野は",
+      "jp_html": "<ruby>上野<rt>うえの</rt></ruby>は",
+      "zh": "上野是",
+      "en": "Ueno is"
+    },
+    {
+      "id": 52,
+      "start": 165.16,
+      "end": 168.32,
+      "ts": "02:45.160 -> 02:48.320",
+      "jp": "なんていうかな",
+      "jp_html": "なんていうかな",
+      "zh": "怎么说呢",
+      "en": "How would you say it?"
+    },
+    {
+      "id": 53,
+      "start": 168.32,
+      "end": 169.9,
+      "ts": "02:48.320 -> 02:49.900",
+      "jp": "あんまり行かない",
+      "jp_html": "あんまり<ruby>行か<rt>いか</rt></ruby>ない",
+      "zh": "不去太频繁",
+      "en": "Don't go too often"
+    },
+    {
+      "id": 54,
+      "start": 169.9,
+      "end": 170.64,
+      "ts": "02:49.900 -> 02:50.640",
+      "jp": "上野は",
+      "jp_html": "<ruby>上野<rt>うえの</rt></ruby>は",
+      "zh": "上野是",
+      "en": "Ueno is"
+    },
+    {
+      "id": 55,
+      "start": 170.64,
+      "end": 173.32,
+      "ts": "02:50.640 -> 02:53.320",
+      "jp": "だけど上野の博物館ですね",
+      "jp_html": "だけど<ruby>上野<rt>うえの</rt></ruby>の<ruby>博物館<rt>はくぶつかん</rt></ruby>ですね",
+      "zh": "但是是上野的博物馆呢",
+      "en": "But it's the museum in Ueno, right?"
+    },
+    {
+      "id": 56,
+      "start": 173.32,
+      "end": 176.96,
+      "ts": "02:53.320 -> 02:56.960",
+      "jp": "博物館はすごいです",
+      "jp_html": "<ruby>博物館<rt>はくぶつかん</rt></ruby>はすごいです",
+      "zh": "博物馆真棒",
+      "en": "The museum is amazing."
+    },
+    {
+      "id": 57,
+      "start": 176.96,
+      "end": 179.48,
+      "ts": "02:56.960 -> 02:59.480",
+      "jp": "博物館そして美術館",
+      "jp_html": "<ruby>博物館<rt>はくぶつかん</rt></ruby>そして<ruby>美術館<rt>びじゅつかん</rt></ruby>",
+      "zh": "博物馆和美术馆",
+      "en": "Museums and art galleries"
+    },
+    {
+      "id": 58,
+      "start": 179.48,
+      "end": 184.9,
+      "ts": "02:59.480 -> 03:04.900",
+      "jp": "国立美術館そして国立博物館があります",
+      "jp_html": "<ruby>国立美術館<rt>こくりつびじゅつかん</rt></ruby>そして<ruby>国立<rt>こくりつ</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>があります",
+      "zh": "有国家美术馆和国家博物馆",
+      "en": "There are the National Museum and the National Museum of History."
+    },
+    {
+      "id": 59,
+      "start": 184.9,
+      "end": 187.48,
+      "ts": "03:04.900 -> 03:07.480",
+      "jp": "国立というのはナショナルの意味ですね",
+      "jp_html": "<ruby>国立<rt>こくりつ</rt></ruby>というのはナショナルの<ruby>意味<rt>いみ</rt></ruby>ですね",
+      "zh": "国立的意思是国家级的对吧？",
+      "en": "\"National\" means 国立 in this context."
+    },
+    {
+      "id": 60,
+      "start": 187.48,
+      "end": 194.26,
+      "ts": "03:07.480 -> 03:14.260",
+      "jp": "だから大きい美術館大きい博物館がたくさんあります",
+      "jp_html": "だから<ruby>大きい<rt>おおきい</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby><ruby>大きい<rt>おおきい</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>がたくさんあります",
+      "zh": "因此，有很多大的美术馆和博物馆。",
+      "en": "That's why there are many large museums and galleries."
+    },
+    {
+      "id": 61,
+      "start": 194.26,
+      "end": 195.16,
+      "ts": "03:14.260 -> 03:15.160",
+      "jp": "上野に",
+      "jp_html": "<ruby>上野<rt>うえの</rt></ruby>に",
+      "zh": "上野に",
+      "en": "Ueno ni"
+    },
+    {
+      "id": 62,
+      "start": 195.16,
+      "end": 200.44,
+      "ts": "03:15.160 -> 03:20.440",
+      "jp": "週末はちょっと人が多いかな",
+      "jp_html": "<ruby>週末<rt>しゅうまつ</rt></ruby>はちょっと<ruby>人<rt>にん</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>かな",
+      "zh": "周末人多一点吧",
+      "en": "The weekend is probably a bit crowded, huh?"
+    },
+    {
+      "id": 63,
+      "start": 200.44,
+      "end": 203.52,
+      "ts": "03:20.440 -> 03:23.520",
+      "jp": "普通の日も人が多いかな",
+      "jp_html": "<ruby>普通<rt>ふつう</rt></ruby>の<ruby>日<rt>にち</rt></ruby>も<ruby>人<rt>にん</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>かな",
+      "zh": "普通的日子也会有很多人吧",
+      "en": "Would there be many people on an ordinary day?"
+    },
+    {
+      "id": 64,
+      "start": 203.52,
+      "end": 210.47,
+      "ts": "03:23.520 -> 03:30.470",
+      "jp": "まあとにかく上野にはたくさんの美術館と博物館があります",
+      "jp_html": "まあとにかく<ruby>上野<rt>うえの</rt></ruby>にはたくさんの<ruby>美術館<rt>びじゅつかん</rt></ruby>と<ruby>博物館<rt>はくぶつかん</rt></ruby>があります",
+      "zh": "总之，上野有很多美术馆和博物馆。",
+      "en": "By the way, there are many museums and art museums in Ueno."
+    },
+    {
+      "id": 65,
+      "start": 210.47,
+      "end": 214.23,
+      "ts": "03:30.470 -> 03:34.230",
+      "jp": "あと東京にはたくさん美術館がありますね",
+      "jp_html": "あと<ruby>東京<rt>とうきょう</rt></ruby>にはたくさん<ruby>美術館<rt>びじゅつかん</rt></ruby>がありますね",
+      "zh": "东京还有很多美术馆呢",
+      "en": "There are many museums in Tokyo as well."
+    },
+    {
+      "id": 66,
+      "start": 214.23,
+      "end": 216.11,
+      "ts": "03:34.230 -> 03:36.110",
+      "jp": "たくさんある本当にたくさんある",
+      "jp_html": "たくさんある<ruby>本当<rt>ほんとう</rt></ruby>にたくさんある",
+      "zh": "真的很多真的很多",
+      "en": "There are many, really many."
+    },
+    {
+      "id": 67,
+      "start": 216.11,
+      "end": 219.71,
+      "ts": "03:36.110 -> 03:39.710",
+      "jp": "まあ皆さん調べてみてください",
+      "jp_html": "まあ<ruby>皆さん<rt>みなさん</rt></ruby><ruby>調べ<rt>しらべ</rt></ruby>てみてください",
+      "zh": "大家试试看",
+      "en": "Well, everyone, please investigate and see for yourselves."
+    },
+    {
+      "id": 68,
+      "start": 219.71,
+      "end": 223.33,
+      "ts": "03:39.710 -> 03:43.330",
+      "jp": "いろいろあるいろいろありますね本当に多分",
+      "jp_html": "いろいろあるいろいろありますね<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>多分<rt>たぶん</rt></ruby>",
+      "zh": "确实有很多确实有很多种",
+      "en": "There are many things, indeed there really are various ones, I think."
+    },
+    {
+      "id": 69,
+      "start": 223.33,
+      "end": 230.23,
+      "ts": "03:43.330 -> 03:50.230",
+      "jp": "何個あるかな美術館は10とか20とかもっとあるのかな",
+      "jp_html": "<ruby>何個<rt>なんこ</rt></ruby>あるかな<ruby>美術館<rt>びじゅつかん</rt></ruby>は10とか20とかもっとあるのかな",
+      "zh": "有多少美术馆呢，除了十多个或者二十多个之外还有更多吗？",
+      "en": "How many museums are there? Maybe ten or twenty or more?"
+    },
+    {
+      "id": 70,
+      "start": 230.23,
+      "end": 233.85,
+      "ts": "03:50.230 -> 03:53.850",
+      "jp": "小さい美術館もあります",
+      "jp_html": "<ruby>小さい<rt>ちーさい</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>もあります",
+      "zh": "也有小型美术馆",
+      "en": "There is also a small museum."
+    },
+    {
+      "id": 71,
+      "start": 233.85,
+      "end": 237.17,
+      "ts": "03:53.850 -> 03:57.170",
+      "jp": "結構小さい美術館も",
+      "jp_html": "<ruby>結構<rt>けっこう</rt></ruby><ruby>小さい<rt>ちーさい</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>も",
+      "zh": "结构小的美术馆也",
+      "en": "A small museum also"
+    },
+    {
+      "id": 72,
+      "start": 237.17,
+      "end": 242.28,
+      "ts": "03:57.170 -> 04:02.280",
+      "jp": "銀座京橋",
+      "jp_html": "<ruby>銀座<rt>ぎんざ</rt></ruby><ruby>京橋<rt>きょうばし</rt></ruby>",
+      "zh": "银座京桥",
+      "en": "Ginza Kyobashi"
+    },
+    {
+      "id": 73,
+      "start": 242.28,
+      "end": 243.24,
+      "ts": "04:02.280 -> 04:03.240",
+      "jp": "あの辺かな",
+      "jp_html": "あの<ruby>辺<rt>へん</rt></ruby>かな",
+      "zh": "那边吧？",
+      "en": "Probably around there."
+    },
+    {
+      "id": 74,
+      "start": 243.24,
+      "end": 245.18,
+      "ts": "04:03.240 -> 04:05.180",
+      "jp": "アーティゾンとか",
+      "jp_html": "アーティゾンとか",
+      "zh": "阿特森或何か",
+      "en": "Artizone or Artizon"
+    },
+    {
+      "id": 75,
+      "start": 245.18,
+      "end": 250.2,
+      "ts": "04:05.180 -> 04:10.200",
+      "jp": "丸の内ですね",
+      "jp_html": "<ruby>丸の内<rt>まるのうち</rt></ruby>ですね",
+      "zh": "新宿 neh",
+      "en": "It's in Marunouchi, right?"
+    },
+    {
+      "id": 76,
+      "start": 250.2,
+      "end": 253.16,
+      "ts": "04:10.200 -> 04:13.160",
+      "jp": "東京ステーションミュージアム",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>ステーションミュージアム",
+      "zh": "东京车站博物馆",
+      "en": "Tokyo Station Museum"
+    },
+    {
+      "id": 77,
+      "start": 253.16,
+      "end": 254.32,
+      "ts": "04:13.160 -> 04:14.320",
+      "jp": "すごい小さいけど",
+      "jp_html": "すごい<ruby>小さい<rt>ちーさい</rt></ruby>けど",
+      "zh": "好小却很厉害",
+      "en": "So small but"
+    },
+    {
+      "id": 78,
+      "start": 254.32,
+      "end": 255.92,
+      "ts": "04:14.320 -> 04:15.920",
+      "jp": "僕は結構好き",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby><ruby>好き<rt>すき</rt></ruby>",
+      "zh": "我挺喜欢的",
+      "en": "I am quite fond of it."
+    },
+    {
+      "id": 79,
+      "start": 255.92,
+      "end": 257.58,
+      "ts": "04:15.920 -> 04:17.580",
+      "jp": "東京駅ね",
+      "jp_html": "<ruby>東京駅<rt>とうきょうえき</rt></ruby>ね",
+      "zh": "东京站呢",
+      "en": "Tokyo Station"
+    },
+    {
+      "id": 80,
+      "start": 257.58,
+      "end": 259.64,
+      "ts": "04:17.580 -> 04:19.640",
+      "jp": "あとは",
+      "jp_html": "あとは",
+      "zh": "剩下的",
+      "en": "The rest is"
+    },
+    {
+      "id": 81,
+      "start": 259.64,
+      "end": 261.48,
+      "ts": "04:19.640 -> 04:21.480",
+      "jp": "そうですね",
+      "jp_html": "そうですね",
+      "zh": "是啊",
+      "en": "Yes, that's right."
+    },
+    {
+      "id": 82,
+      "start": 261.48,
+      "end": 264.36,
+      "ts": "04:21.480 -> 04:24.360",
+      "jp": "丸の内にいくつかあって",
+      "jp_html": "<ruby>丸の内<rt>まるのうち</rt></ruby>にいくつかあって",
+      "zh": "在丸之内有几家",
+      "en": "There are several in Marunouchi."
+    },
+    {
+      "id": 83,
+      "start": 264.36,
+      "end": 267.52,
+      "ts": "04:24.360 -> 04:27.520",
+      "jp": "あと乃木坂か",
+      "jp_html": "あと<ruby>乃木坂<rt>のぎざか</rt></ruby>か",
+      "zh": "还有乃木坂吗？",
+      "en": "Then it's Nabiki then?"
+    },
+    {
+      "id": 84,
+      "start": 267.52,
+      "end": 268.94,
+      "ts": "04:27.520 -> 04:28.940",
+      "jp": "乃木坂は大きいな",
+      "jp_html": "<ruby>乃木坂<rt>のぎざか</rt></ruby>は<ruby>大きい<rt>おおきい</rt></ruby>な",
+      "zh": "乃木坂真大啊",
+      "en": "Nagasaki is big, huh?"
+    },
+    {
+      "id": 85,
+      "start": 268.94,
+      "end": 270.76,
+      "ts": "04:28.940 -> 04:30.760",
+      "jp": "六本木乃木坂",
+      "jp_html": "<ruby>六本木<rt>ろっぽんぎ</rt></ruby><ruby>乃木坂<rt>のぎざか</rt></ruby>",
+      "zh": "六本木乃木坂町",
+      "en": "Six Hills is Harukasaki"
+    },
+    {
+      "id": 86,
+      "start": 270.76,
+      "end": 272.08,
+      "ts": "04:30.760 -> 04:32.080",
+      "jp": "まあ六本木にもありますね",
+      "jp_html": "まあ<ruby>六本木<rt>ろっぽんぎ</rt></ruby>にもありますね",
+      "zh": "对了，六本木也有呢",
+      "en": "By the way, it also exists in Roppongi."
+    },
+    {
+      "id": 87,
+      "start": 272.08,
+      "end": 274.98,
+      "ts": "04:32.080 -> 04:34.980",
+      "jp": "六本木は森アートミュージアムとか",
+      "jp_html": "<ruby>六本木<rt>ろっぽんぎ</rt></ruby>は<ruby>森<rt>もり</rt></ruby>アートミュージアムとか",
+      "zh": "六本木有森美术馆等艺术博物馆",
+      "en": "Roppongi has the Mori Art Museum, etc."
+    },
+    {
+      "id": 88,
+      "start": 274.98,
+      "end": 277.44,
+      "ts": "04:34.980 -> 04:37.440",
+      "jp": "乃木坂は",
+      "jp_html": "<ruby>乃木坂<rt>のぎざか</rt></ruby>は",
+      "zh": "乃木坂是",
+      "en": "Nagasaki is"
+    },
+    {
+      "id": 89,
+      "start": 277.44,
+      "end": 281.48,
+      "ts": "04:37.440 -> 04:41.480",
+      "jp": "あれは新国立美術館か",
+      "jp_html": "あれは<ruby>新国<rt>にっくに</rt></ruby><ruby>立美<rt>たちび</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>館<rt>かん</rt></ruby>か",
+      "zh": "那是新的国家美术馆吗？",
+      "en": "Was it the new National Art Museum?"
+    },
+    {
+      "id": 90,
+      "start": 281.48,
+      "end": 284.98,
+      "ts": "04:41.480 -> 04:44.980",
+      "jp": "結構大きいです",
+      "jp_html": "<ruby>結構大き<rt>けっこうおおき</rt></ruby>いです",
+      "zh": "结构很大",
+      "en": "It's quite large."
+    },
+    {
+      "id": 91,
+      "start": 284.98,
+      "end": 287.9,
+      "ts": "04:44.980 -> 04:47.900",
+      "jp": "新宿にも少しあるかな",
+      "jp_html": "<ruby>新宿<rt>しんじゅく</rt></ruby>にも<ruby>少し<rt>すこし</rt></ruby>あるかな",
+      "zh": "新宿也有一些吧？",
+      "en": "Maybe there's a little in Shinjuku too."
+    },
+    {
+      "id": 92,
+      "start": 287.9,
+      "end": 289.1,
+      "ts": "04:47.900 -> 04:49.100",
+      "jp": "いくつかあって",
+      "jp_html": "いくつかあって",
+      "zh": "有一些",
+      "en": "I have some."
+    },
+    {
+      "id": 93,
+      "start": 289.1,
+      "end": 292.3,
+      "ts": "04:49.100 -> 04:52.300",
+      "jp": "渋谷にも",
+      "jp_html": "<ruby>渋谷<rt>しぶや</rt></ruby>にも",
+      "zh": "涩谷也有",
+      "en": "Shibuya also"
+    },
+    {
+      "id": 94,
+      "start": 292.3,
+      "end": 294.94,
+      "ts": "04:52.300 -> 04:54.940",
+      "jp": "渋谷はどうだったかな",
+      "jp_html": "<ruby>渋谷<rt>しぶや</rt></ruby>はどうだったかな",
+      "zh": "涩谷怎么样呢？",
+      "en": "How was Shibuya?"
+    },
+    {
+      "id": 95,
+      "start": 294.94,
+      "end": 297.31,
+      "ts": "04:54.940 -> 04:57.310",
+      "jp": "まあ",
+      "jp_html": "まあ",
+      "zh": "嘛",
+      "en": "Well"
+    },
+    {
+      "id": 96,
+      "start": 297.31,
+      "end": 300.89,
+      "ts": "04:57.310 -> 05:00.890",
+      "jp": "まあとにかく渋谷恵比寿",
+      "jp_html": "まあとにかく<ruby>渋谷<rt>しぶや</rt></ruby><ruby>恵比寿<rt>えびす</rt></ruby>",
+      "zh": "果然涉谷惠比寿",
+      "en": "Basically, Shibuya and Ebisu"
+    },
+    {
+      "id": 97,
+      "start": 300.89,
+      "end": 301.85,
+      "ts": "05:00.890 -> 05:01.850",
+      "jp": "あの辺も",
+      "jp_html": "あの<ruby>辺<rt>へん</rt></ruby>も",
+      "zh": "那边也",
+      "en": "That area also"
+    },
+    {
+      "id": 98,
+      "start": 301.85,
+      "end": 305.39,
+      "ts": "05:01.850 -> 05:05.390",
+      "jp": "美術館だけじゃなくて",
+      "jp_html": "<ruby>美術館<rt>びじゅつかん</rt></ruby>だけじゃなくて",
+      "zh": "不只是美术馆",
+      "en": "Not just the museum"
+    },
+    {
+      "id": 99,
+      "start": 305.39,
+      "end": 306.69,
+      "ts": "05:05.390 -> 05:06.690",
+      "jp": "ギャラリーとかね",
+      "jp_html": "ギャラリーとかね",
+      "zh": "画廊或者",
+      "en": "Galleries, I guess."
+    },
+    {
+      "id": 100,
+      "start": 306.69,
+      "end": 307.79,
+      "ts": "05:06.690 -> 05:07.790",
+      "jp": "そういうのもありますよね",
+      "jp_html": "そういうのもありますよね",
+      "zh": "也有这样的事情吧",
+      "en": "There are also cases like that, right?"
+    },
+    {
+      "id": 101,
+      "start": 307.79,
+      "end": 311.35,
+      "ts": "05:07.790 -> 05:11.350",
+      "jp": "写真のギャラリーとかね",
+      "jp_html": "<ruby>写真<rt>しゃしん</rt></ruby>のギャラリーとかね",
+      "zh": "照片画廊之类的",
+      "en": "Gallery of photos, you know"
+    },
+    {
+      "id": 102,
+      "start": 311.35,
+      "end": 312.79,
+      "ts": "05:11.350 -> 05:12.790",
+      "jp": "そういうのはたくさんありますね",
+      "jp_html": "そういうのはたくさんありますね",
+      "zh": "确实有很多这样的事情吧",
+      "en": "There are plenty of those, aren't there?"
+    },
+    {
+      "id": 103,
+      "start": 312.79,
+      "end": 313.89,
+      "ts": "05:12.790 -> 05:13.890",
+      "jp": "フォトギャラリーみたいな",
+      "jp_html": "フォトギャラリーみたいな",
+      "zh": "像照片画廊一样",
+      "en": "like a photo gallery"
+    },
+    {
+      "id": 104,
+      "start": 313.89,
+      "end": 315.43,
+      "ts": "05:13.890 -> 05:15.430",
+      "jp": "そういうのもたくさんあるし",
+      "jp_html": "そういうのもたくさんあるし",
+      "zh": "确实有很多这样的事情",
+      "en": "There are many like that as well."
+    },
+    {
+      "id": 105,
+      "start": 315.43,
+      "end": 318.05,
+      "ts": "05:15.430 -> 05:18.050",
+      "jp": "コンテンポラリーのね",
+      "jp_html": "コンテンポラリーのね",
+      "zh": "Contemporary的呢",
+      "en": "Contemporary ne"
+    },
+    {
+      "id": 106,
+      "start": 318.05,
+      "end": 320.53,
+      "ts": "05:18.050 -> 05:20.530",
+      "jp": "小さいギャラリー",
+      "jp_html": "<ruby>小さい<rt>ちーさい</rt></ruby>ギャラリー",
+      "zh": "小画廊",
+      "en": "Small gallery"
+    },
+    {
+      "id": 107,
+      "start": 320.53,
+      "end": 321.81,
+      "ts": "05:20.530 -> 05:21.810",
+      "jp": "ミュージアムじゃない",
+      "jp_html": "ミュージアムじゃない",
+      "zh": "不是博物馆",
+      "en": "It's not a museum"
+    },
+    {
+      "id": 108,
+      "start": 321.81,
+      "end": 322.77,
+      "ts": "05:21.810 -> 05:22.770",
+      "jp": "ギャラリーですね",
+      "jp_html": "ギャラリーですね",
+      "zh": "画廊吧",
+      "en": "It's a gallery, right?"
+    },
+    {
+      "id": 109,
+      "start": 322.77,
+      "end": 326.19,
+      "ts": "05:22.770 -> 05:26.190",
+      "jp": "いろいろな場所にたくさんあります",
+      "jp_html": "いろいろな<ruby>場所<rt>ばしょ</rt></ruby>にたくさんあります",
+      "zh": "它们在很多地方都有",
+      "en": "There are many places in various locations."
+    },
+    {
+      "id": 110,
+      "start": 326.19,
+      "end": 328.11,
+      "ts": "05:26.190 -> 05:28.110",
+      "jp": "東京の真ん中の方かな",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>真ん中<rt>まんなか</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>かな",
+      "zh": "东京的中间附近吧",
+      "en": "Somewhere in the middle of Tokyo."
+    },
+    {
+      "id": 111,
+      "start": 328.11,
+      "end": 334.35,
+      "ts": "05:28.110 -> 05:34.350",
+      "jp": "とにかく調べてみてください",
+      "jp_html": "とにかく<ruby>調べ<rt>しらべ</rt></ruby>てみてください",
+      "zh": "请试着调查一下",
+      "en": "Please check it out."
+    },
+    {
+      "id": 112,
+      "start": 334.35,
+      "end": 339.85,
+      "ts": "05:34.350 -> 05:39.850",
+      "jp": "好きな人は東京に来て",
+      "jp_html": "<ruby>好き<rt>すき</rt></ruby>な<ruby>人<rt>にん</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>",
+      "zh": "你喜欢的人来了东京",
+      "en": "The person I like has come to Tokyo."
+    },
+    {
+      "id": 113,
+      "start": 339.85,
+      "end": 344.03,
+      "ts": "05:39.850 -> 05:44.030",
+      "jp": "東京のアーティストとか日本のアーティスト",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>のアーティストとか<ruby>日本<rt>にっぽん</rt></ruby>のアーティスト",
+      "zh": "东京的艺术家或者日本的艺术家",
+      "en": "Artists from Tokyo or Japanese artists"
+    },
+    {
+      "id": 114,
+      "start": 344.03,
+      "end": 348.07,
+      "ts": "05:44.030 -> 05:48.070",
+      "jp": "そういう作品を見るのも面白いと思います",
+      "jp_html": "そういう<ruby>作品<rt>さくひん</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>のも<ruby>面白い<rt>おもしろい</rt></ruby>と<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我觉得看这样的作品也很有趣",
+      "en": "I think it's also interesting to see such works."
+    },
+    {
+      "id": 115,
+      "start": 348.07,
+      "end": 352.47,
+      "ts": "05:48.070 -> 05:52.470",
+      "jp": "料金はいろいろですね",
+      "jp_html": "<ruby>料金<rt>りょうきん</rt></ruby>はいろいろですね",
+      "zh": "价格 assorted 啊",
+      "en": "The prices vary, huh?"
+    },
+    {
+      "id": 116,
+      "start": 352.47,
+      "end": 355.97,
+      "ts": "05:52.470 -> 05:55.970",
+      "jp": "国立美術館は結構高いです",
+      "jp_html": "<ruby>国立美術館<rt>こくりつびじゅつかん</rt></ruby>は<ruby>結構<rt>けっこう</rt></ruby><ruby>高い<rt>たかい</rt></ruby>です",
+      "zh": "国立美术馆票价挺高的",
+      "en": "The National Museum is quite expensive."
+    },
+    {
+      "id": 117,
+      "start": 355.97,
+      "end": 359.79,
+      "ts": "05:55.970 -> 05:59.790",
+      "jp": "ただ子供は無料だったと思う",
+      "jp_html": "ただ<ruby>子供<rt>こども</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>だったと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "我只是记得孩子是免费的",
+      "en": "I think the children were free."
+    },
+    {
+      "id": 118,
+      "start": 359.79,
+      "end": 361.73,
+      "ts": "05:59.790 -> 06:01.730",
+      "jp": "確かほとんどの場合",
+      "jp_html": "<ruby>確か<rt>たしか</rt></ruby>ほとんどの<ruby>場合<rt>ばあい</rt></ruby>",
+      "zh": "确实大多数情况下",
+      "en": "Sure, in most cases."
+    },
+    {
+      "id": 119,
+      "start": 361.73,
+      "end": 365.43,
+      "ts": "06:01.730 -> 06:05.430",
+      "jp": "僕が今まで行った美術館で",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>今まで<rt>いままで</rt></ruby><ruby>行った<rt>いった</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>で",
+      "zh": "我之前去过的美术馆中",
+      "en": "The art museums I have visited so far"
+    },
+    {
+      "id": 120,
+      "start": 365.43,
+      "end": 368.59,
+      "ts": "06:05.430 -> 06:08.590",
+      "jp": "子供はほとんど無料でしたね",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>はほとんど<ruby>無料<rt>むりょう</rt></ruby>でしたね",
+      "zh": "孩子们几乎免费。",
+      "en": "The children were almost free, weren't they?"
+    },
+    {
+      "id": 121,
+      "start": 368.59,
+      "end": 372.75,
+      "ts": "06:08.590 -> 06:12.750",
+      "jp": "なので大人はもちろんお金を払うんですけど",
+      "jp_html": "なので<ruby>大人<rt>おとな</rt></ruby>はもちろんお<ruby>金<rt>きん</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>んですけど",
+      "zh": "所以当然大人也会付钱",
+      "en": "So adults of course pay for it."
+    },
+    {
+      "id": 122,
+      "start": 372.75,
+      "end": 376.75,
+      "ts": "06:12.750 -> 06:16.750",
+      "jp": "子供が無料なので東京に来て",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>が<ruby>無料<rt>むりょう</rt></ruby>なので<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>",
+      "zh": "孩子免费所以来东京",
+      "en": "Bring me to Tokyo where children are free."
+    },
+    {
+      "id": 123,
+      "start": 377.83,
+      "end": 379.67,
+      "ts": "06:17.830 -> 06:19.670",
+      "jp": "ショッピングショッピングショッピング",
+      "jp_html": "ショッピングショッピングショッピング",
+      "zh": "购物购物购物",
+      "en": "Shopping Shopping Shopping"
+    },
+    {
+      "id": 124,
+      "start": 379.67,
+      "end": 381.87,
+      "ts": "06:19.670 -> 06:21.870",
+      "jp": "ちょっと疲れるでしょ",
+      "jp_html": "ちょっと<ruby>疲れ<rt>つかれ</rt></ruby>るでしょ",
+      "zh": "你有点累吧",
+      "en": "You must be a little tired, right?"
+    },
+    {
+      "id": 125,
+      "start": 381.87,
+      "end": 384.31,
+      "ts": "06:21.870 -> 06:24.310",
+      "jp": "うるさいしね",
+      "jp_html": "うるさいしね",
+      "zh": "吵死了",
+      "en": "It's so noisy, you know?"
+    },
+    {
+      "id": 126,
+      "start": 384.31,
+      "end": 390.13,
+      "ts": "06:24.310 -> 06:30.130",
+      "jp": "そういう時に美術館とか博物館に行って",
+      "jp_html": "そういう<ruby>時に<rt>ときに</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>とか<ruby>博物館<rt>はくぶつかん</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>",
+      "zh": "在这种时候，可以去美术馆或者博物馆参观",
+      "en": "In such times, go to museums like art museums or science museums."
+    },
+    {
+      "id": 127,
+      "start": 390.13,
+      "end": 395.03,
+      "ts": "06:30.130 -> 06:35.030",
+      "jp": "少し静かな時間を過ごすっていうのは僕はいいと思いますね",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby><ruby>静か<rt>しずか</rt></ruby>な<ruby>時間<rt>じかん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>すっていうのは<ruby>僕は<rt>ぼくは</rt></ruby>いいと<ruby>思い<rt>おもい</rt></ruby>ますね",
+      "zh": "我觉得花一些安静的时间是不错的。",
+      "en": "I think spending some quiet time is good for me."
+    },
+    {
+      "id": 128,
+      "start": 395.03,
+      "end": 403.13,
+      "ts": "06:35.030 -> 06:43.130",
+      "jp": "もちろん東京にはたくさんの西洋美術館もあるので",
+      "jp_html": "もちろん<ruby>東京<rt>とうきょう</rt></ruby>にはたくさんの<ruby>西洋美術館<rt>せいようびじゅつかん</rt></ruby>もあるので",
+      "zh": "当然东京也有许多西方美术馆",
+      "en": "Of course, there are also many Western art museums in Tokyo so"
+    },
+    {
+      "id": 129,
+      "start": 403.13,
+      "end": 406.91,
+      "ts": "06:43.130 -> 06:46.910",
+      "jp": "例えばフランスのアートとかね",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby>フランスのアートとかね",
+      "zh": "比如法国的艺术之类的东西",
+      "en": "For example, French art or something like that."
+    },
+    {
+      "id": 130,
+      "start": 406.91,
+      "end": 409.97,
+      "ts": "06:46.910 -> 06:49.970",
+      "jp": "例えばパブロピカソ",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby>パブロピカソ",
+      "zh": "例如巴勃罗·毕加索",
+      "en": "For example, Pablo Picasso"
+    },
+    {
+      "id": 131,
+      "start": 409.97,
+      "end": 411.67,
+      "ts": "06:49.970 -> 06:51.670",
+      "jp": "スペインのパブロピカソとか",
+      "jp_html": "スペインのパブロピカソとか",
+      "zh": "西班牙的巴勃罗·毕加索等等",
+      "en": "Pablo Picasso from Spain"
+    },
+    {
+      "id": 132,
+      "start": 411.67,
+      "end": 414.15,
+      "ts": "06:51.670 -> 06:54.150",
+      "jp": "そういう大きい展覧会",
+      "jp_html": "そういう<ruby>大きい<rt>おおきい</rt></ruby><ruby>展覧会<rt>てんらんかい</rt></ruby>",
+      "zh": "这样的大型展览",
+      "en": "Such a large exhibition"
+    },
+    {
+      "id": 133,
+      "start": 414.15,
+      "end": 415.83,
+      "ts": "06:54.150 -> 06:55.830",
+      "jp": "展覧会といいますね",
+      "jp_html": "<ruby>展覧会<rt>てんらんかい</rt></ruby>といいますね",
+      "zh": "展览会对吧",
+      "en": "It's an exhibition, right?"
+    },
+    {
+      "id": 134,
+      "start": 415.83,
+      "end": 417.51,
+      "ts": "06:55.830 -> 06:57.510",
+      "jp": "エクシビション展覧会",
+      "jp_html": "エクシビション<ruby>展覧会<rt>てんらんかい</rt></ruby>",
+      "zh": "展览",
+      "en": "Exhibition exhibition"
+    },
+    {
+      "id": 135,
+      "start": 417.51,
+      "end": 420.71,
+      "ts": "06:57.510 -> 07:00.710",
+      "jp": "展覧会もたくさんあります",
+      "jp_html": "<ruby>展覧会<rt>てんらんかい</rt></ruby>もたくさんあります",
+      "zh": "展览也有很多",
+      "en": "There are also many exhibitions."
+    },
+    {
+      "id": 136,
+      "start": 420.71,
+      "end": 424.53,
+      "ts": "07:00.710 -> 07:04.530",
+      "jp": "だけどちょっと意味がないですよね",
+      "jp_html": "だけどちょっと<ruby>意味<rt>いみ</rt></ruby>がないですよね",
+      "zh": "但有点没意思吧？",
+      "en": "But it's kind of meaningless, isn't it?"
+    },
+    {
+      "id": 137,
+      "start": 424.53,
+      "end": 427.43,
+      "ts": "07:04.530 -> 07:07.430",
+      "jp": "スペイン人が東京に来て",
+      "jp_html": "スペイン<ruby>人<rt>にん</rt></ruby>が<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>",
+      "zh": "西班牙人来东京",
+      "en": "Spaniards come to Tokyo"
+    },
+    {
+      "id": 138,
+      "start": 427.43,
+      "end": 429.19,
+      "ts": "07:07.430 -> 07:09.190",
+      "jp": "パブロピカソを見る",
+      "jp_html": "パブロピカソを<ruby>見る<rt>みる</rt></ruby>",
+      "zh": "观看巴勃罗·毕加索的作品",
+      "en": "To see Pablo Picasso"
+    },
+    {
+      "id": 139,
+      "start": 429.19,
+      "end": 429.95,
+      "ts": "07:09.190 -> 07:09.950",
+      "jp": "ちょっと",
+      "jp_html": "ちょっと",
+      "zh": "稍微",
+      "en": "A little bit"
+    },
+    {
+      "id": 140,
+      "start": 429.95,
+      "end": 434.15,
+      "ts": "07:09.950 -> 07:14.150",
+      "jp": "あんまり意味はないかな",
+      "jp_html": "あんまり<ruby>意味<rt>いみ</rt></ruby>はないかな",
+      "zh": "没什么意义吧",
+      "en": "There's not much meaning in it, I guess."
+    },
+    {
+      "id": 141,
+      "start": 434.15,
+      "end": 436.85,
+      "ts": "07:14.150 -> 07:16.850",
+      "jp": "なのでできるだけね",
+      "jp_html": "なのでできるだけね",
+      "zh": "所以尽可能地吧",
+      "en": "So I'll do my best."
+    },
+    {
+      "id": 142,
+      "start": 436.85,
+      "end": 440.95,
+      "ts": "07:16.850 -> 07:20.950",
+      "jp": "日本っぽいものやアジアっぽいものを見るといいと思います",
+      "jp_html": "<ruby>日本<rt>にっぽん</rt></ruby>っぽいものやアジアっぽいものを<ruby>見る<rt>みる</rt></ruby>といいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我觉得看一些日系的东西或亚洲风格的东西会比较好。",
+      "en": "I think it's good to look at things that are Japanese or Asian."
+    },
+    {
+      "id": 143,
+      "start": 440.95,
+      "end": 442.71,
+      "ts": "07:20.950 -> 07:22.710",
+      "jp": "もう一個面白いのがあったな",
+      "jp_html": "もう<ruby>一個<rt>いっこ</rt></ruby><ruby>面白い<rt>おもしろい</rt></ruby>のがあったな",
+      "zh": "还有一个挺有趣的事情呢",
+      "en": "I had another interesting one, didn't I?"
+    },
+    {
+      "id": 144,
+      "start": 442.71,
+      "end": 443.57,
+      "ts": "07:22.710 -> 07:23.570",
+      "jp": "東京",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>",
+      "zh": "东京",
+      "en": "Tokyo"
+    },
+    {
+      "id": 145,
+      "start": 443.57,
+      "end": 448.21,
+      "ts": "07:23.570 -> 07:28.210",
+      "jp": "江戸東京博物館かな",
+      "jp_html": "<ruby>江戸<rt>えど</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>かな",
+      "zh": "东京博物馆 kan",
+      "en": "Edo Tokyo Museum"
+    },
+    {
+      "id": 146,
+      "start": 448.21,
+      "end": 450.19,
+      "ts": "07:28.210 -> 07:30.190",
+      "jp": "これは倉前",
+      "jp_html": "これは<ruby>倉前<rt>くらまえ</rt></ruby>",
+      "zh": "这是仓前",
+      "en": "This is Kurasame"
+    },
+    {
+      "id": 147,
+      "start": 450.19,
+      "end": 452.83,
+      "ts": "07:30.190 -> 07:32.830",
+      "jp": "倉前じゃないな",
+      "jp_html": "<ruby>倉前<rt>くらまえ</rt></ruby>じゃないな",
+      "zh": "不是在仓前吧",
+      "en": "It's not at Kura前, huh?"
+    },
+    {
+      "id": 148,
+      "start": 452.83,
+      "end": 456.05,
+      "ts": "07:32.830 -> 07:36.050",
+      "jp": "これは両国か両国ですね",
+      "jp_html": "これは<ruby>両国<rt>りょうごく</rt></ruby>か<ruby>両国<rt>りょうごく</rt></ruby>ですね",
+      "zh": "这是两国吗？",
+      "en": "This is Gabuga or Gabuga, right?"
+    },
+    {
+      "id": 149,
+      "start": 456.05,
+      "end": 458.13,
+      "ts": "07:36.050 -> 07:38.130",
+      "jp": "両国駅",
+      "jp_html": "<ruby>両国<rt>りょうごく</rt></ruby><ruby>駅<rt>えき</rt></ruby>",
+      "zh": "两国站",
+      "en": "Ueno Station"
+    },
+    {
+      "id": 150,
+      "start": 458.13,
+      "end": 461.51,
+      "ts": "07:38.130 -> 07:41.510",
+      "jp": "両国は相撲が有名ですね",
+      "jp_html": "<ruby>両国<rt>りょうごく</rt></ruby>は<ruby>相撲<rt>すもう</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>ですね",
+      "zh": "两国都是相扑著名的国家呢",
+      "en": "Rikuzen is famous for sumo, right?"
+    },
+    {
+      "id": 151,
+      "start": 461.51,
+      "end": 465.07,
+      "ts": "07:41.510 -> 07:45.070",
+      "jp": "両国駅のすぐ近くに",
+      "jp_html": "<ruby>両国<rt>りょうごく</rt></ruby><ruby>駅<rt>えき</rt></ruby>のすぐ<ruby>近く<rt>ちかく</rt></ruby>に",
+      "zh": "两国站的附近",
+      "en": "Just near Tokyo Station"
+    },
+    {
+      "id": 152,
+      "start": 465.07,
+      "end": 467.79,
+      "ts": "07:45.070 -> 07:47.790",
+      "jp": "江戸東京博物館かな",
+      "jp_html": "<ruby>江戸<rt>えど</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>かな",
+      "zh": "东京博物馆 kan",
+      "en": "Edo Tokyo Museum"
+    },
+    {
+      "id": 153,
+      "start": 467.79,
+      "end": 470.25,
+      "ts": "07:47.790 -> 07:50.250",
+      "jp": "そういうのがあって",
+      "jp_html": "そういうのがあって",
+      "zh": "有这样的东西存在",
+      "en": "There is something like that."
+    },
+    {
+      "id": 154,
+      "start": 470.25,
+      "end": 472.03,
+      "ts": "07:50.250 -> 07:52.030",
+      "jp": "僕は結構いいと思った",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby>いいと<ruby>思った<rt>おもった</rt></ruby>",
+      "zh": "我觉得还不错",
+      "en": "I thought it was pretty good."
+    },
+    {
+      "id": 155,
+      "start": 472.03,
+      "end": 473.81,
+      "ts": "07:52.030 -> 07:53.810",
+      "jp": "なんていうかな",
+      "jp_html": "なんていうかな",
+      "zh": "怎么说呢",
+      "en": "How would you say it?"
+    },
+    {
+      "id": 156,
+      "start": 473.81,
+      "end": 475.01,
+      "ts": "07:53.810 -> 07:55.010",
+      "jp": "大きくて",
+      "jp_html": "<ruby>大きく<rt>おおきく</rt></ruby>て",
+      "zh": "很大orate\n<|im_start|>",
+      "en": "big"
+    },
+    {
+      "id": 157,
+      "start": 475.01,
+      "end": 477.91,
+      "ts": "07:55.010 -> 07:57.910",
+      "jp": "外国人にとっては面白いと思いますね",
+      "jp_html": "<ruby>外国人<rt>がいこくじん</rt></ruby>にとっては<ruby>面白い<rt>おもしろい</rt></ruby>と<ruby>思い<rt>おもい</rt></ruby>ますね",
+      "zh": "我觉得这对外国人来说一定很有趣吧",
+      "en": "I think it would be interesting for foreigners, right?"
+    },
+    {
+      "id": 158,
+      "start": 477.91,
+      "end": 480.23,
+      "ts": "07:57.910 -> 08:00.230",
+      "jp": "僕にとっても面白かったですね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>にとっても<ruby>面白か<rt>おもしろか</rt></ruby>ったですね",
+      "zh": "对我来说也很有趣呢",
+      "en": "It was interesting for me as well."
+    },
+    {
+      "id": 159,
+      "start": 480.23,
+      "end": 483.73,
+      "ts": "08:00.230 -> 08:03.730",
+      "jp": "子どもたちが楽しいと思います",
+      "jp_html": "<ruby>子ども<rt>こども</rt></ruby>たちが<ruby>楽しい<rt>たのしい</rt></ruby>と<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "孩子们会认为这很有趣。",
+      "en": "I think children will enjoy it."
+    },
+    {
+      "id": 160,
+      "start": 483.73,
+      "end": 488.51,
+      "ts": "08:03.730 -> 08:08.510",
+      "jp": "なので江戸東京博物館かな",
+      "jp_html": "なので<ruby>江戸<rt>えど</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>かな",
+      "zh": "所以是江户东京博物馆吧",
+      "en": "So, probably the Edo Tokyo Museum."
+    },
+    {
+      "id": 161,
+      "start": 488.51,
+      "end": 490.91,
+      "ts": "08:08.510 -> 08:10.910",
+      "jp": "両国駅ですね",
+      "jp_html": "<ruby>両国<rt>りょうごく</rt></ruby><ruby>駅<rt>えき</rt></ruby>ですね",
+      "zh": "这是两国车站吧？",
+      "en": "It's Shinbashi Station, right?"
+    },
+    {
+      "id": 162,
+      "start": 490.91,
+      "end": 493.75,
+      "ts": "08:10.910 -> 08:13.750",
+      "jp": "ぜひぜひ行ってみてください",
+      "jp_html": "ぜひぜひ<ruby>行って<rt>いって</rt></ruby>みてください",
+      "zh": "请一定要去试试看",
+      "en": "Please go and try it out!"
+    },
+    {
+      "id": 163,
+      "start": 493.75,
+      "end": 495.51,
+      "ts": "08:13.750 -> 08:15.510",
+      "jp": "これは本当にお勧めします",
+      "jp_html": "これは<ruby>本当<rt>ほんとう</rt></ruby>にお<ruby>勧め<rt>すすめ</rt></ruby>します",
+      "zh": "这我强烈推荐。",
+      "en": "I really recommend this."
+    },
+    {
+      "id": 164,
+      "start": 495.51,
+      "end": 500.25,
+      "ts": "08:15.510 -> 08:20.250",
+      "jp": "皆さん全ての観光客にお勧めします",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby><ruby>全て<rt>すべて</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>にお<ruby>勧め<rt>すすめ</rt></ruby>します",
+      "zh": "我推荐所有游客都去",
+      "en": "I recommend this to all tourists."
+    },
+    {
+      "id": 165,
+      "start": 500.25,
+      "end": 502.27,
+      "ts": "08:20.250 -> 08:22.270",
+      "jp": "ぜひぜひ行ってみてください",
+      "jp_html": "ぜひぜひ<ruby>行って<rt>いって</rt></ruby>みてください",
+      "zh": "请一定要去试试看",
+      "en": "Please go and try it out!"
+    },
+    {
+      "id": 166,
+      "start": 502.27,
+      "end": 507.41,
+      "ts": "08:22.270 -> 08:27.410",
+      "jp": "というわけで今日は美術館そして博物館について話してみました",
+      "jp_html": "というわけで<ruby>今日は<rt>こんにちは</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>そして<ruby>博物館<rt>はくぶつかん</rt></ruby>について<ruby>話し<rt>はなし</rt></ruby>てみました",
+      "zh": "因此今天我 talk 了关于美术馆和博物馆的内容",
+      "en": "So today we talked about museums and art galleries."
+    },
+    {
+      "id": 167,
+      "start": 507.41,
+      "end": 508.81,
+      "ts": "08:27.410 -> 08:28.810",
+      "jp": "それではまたね",
+      "jp_html": "それではまたね",
+      "zh": "那我们下次见",
+      "en": "See you later"
+    }
+  ]
+}
