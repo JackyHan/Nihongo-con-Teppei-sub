@@ -1,0 +1,964 @@
+{
+  "id": "1624",
+  "title": "#1624「今日もまたジムをサボったぜ！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1624.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1624.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/02/1624%e3%80%8c%e4%bb%8a%e6%97%a5%e3%82%82%e3%81%be%e3%81%9f%e3%82%b8%e3%83%a0%e3%82%92%e3%82%b5%e3%83%9c%e3%81%a3%e3%81%9f%e3%81%9c%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 2.0,
+      "end": 4.0,
+      "ts": "00:02.000 -> 00:04.000",
+      "jp": "ひーひーひーひーひー",
+      "jp_html": "ひーひーひーひーひー",
+      "zh": "_hihihihihi_",
+      "en": "Hii-Hii-Hii-Hii-Hii"
+    },
+    {
+      "id": 1,
+      "start": 4.64,
+      "end": 8.02,
+      "ts": "00:04.640 -> 00:08.020",
+      "jp": "今日もまたジムをサボったぜ",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby>もまたジムをサボったぜ",
+      "zh": "今天我又去健身了orz",
+      "en": "I skipped the gym again today."
+    },
+    {
+      "id": 2,
+      "start": 8.02,
+      "end": 11.04,
+      "ts": "00:08.020 -> 00:11.040",
+      "jp": "はいみなさんこんにちは",
+      "jp_html": "はいみなさんこんにちは",
+      "zh": "大家好，你好。",
+      "en": "Hello everyone hello"
+    },
+    {
+      "id": 3,
+      "start": 11.04,
+      "end": 16.06,
+      "ts": "00:11.040 -> 00:16.060",
+      "jp": "今日もまたジムをサボった男てっぺいです",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby>もまたジムをサボった<ruby>男<rt>おとこ</rt></ruby>てっぺいです",
+      "zh": "今天又是那个逃过 Gym 的家伙teppei",
+      "en": "Today again, it's the guy who skipped the gym."
+    },
+    {
+      "id": 4,
+      "start": 16.06,
+      "end": 16.78,
+      "ts": "00:16.060 -> 00:16.780",
+      "jp": "元気ですか",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "你元气吗？",
+      "en": "Are you energetic?"
+    },
+    {
+      "id": 5,
+      "start": 16.78,
+      "end": 19.12,
+      "ts": "00:16.780 -> 00:19.120",
+      "jp": "あのね",
+      "jp_html": "あのね",
+      "zh": "你知道吗",
+      "en": "You know"
+    },
+    {
+      "id": 6,
+      "start": 19.12,
+      "end": 22.34,
+      "ts": "00:19.120 -> 00:22.340",
+      "jp": "まあまあまあまあまあまあまあ",
+      "jp_html": "まあまあまあまあまあまあまあ",
+      "zh": "嘛嘛嘛嘛嘛嘛嘛",
+      "en": "Well well well well well well well"
+    },
+    {
+      "id": 7,
+      "start": 22.34,
+      "end": 28.54,
+      "ts": "00:22.340 -> 00:28.540",
+      "jp": "あのねえっと僕はあのまあこの前ねジムをサボったので",
+      "jp_html": "あのねえっと<ruby>僕は<rt>ぼくは</rt></ruby>あのまあこの<ruby>前<rt>まえ</rt></ruby>ねジムをサボったので",
+      "zh": "那个嗯嗯我啊刚才啊没去健身房了所以",
+      "en": "So you see, I skipped the gym the other day so"
+    },
+    {
+      "id": 8,
+      "start": 28.54,
+      "end": 30.24,
+      "ts": "00:28.540 -> 00:30.240",
+      "jp": "今日は行くぞと",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>行く<rt>いく</rt></ruby>ぞと",
+      "zh": "今天要去呢",
+      "en": "I'm going today and"
+    },
+    {
+      "id": 9,
+      "start": 30.24,
+      "end": 34.14,
+      "ts": "00:30.240 -> 00:34.140",
+      "jp": "天気は曇りでした",
+      "jp_html": "<ruby>天気<rt>てんき</rt></ruby>は<ruby>曇り<rt>くもり</rt></ruby>でした",
+      "zh": "天气是阴天",
+      "en": "The weather was cloudy."
+    },
+    {
+      "id": 10,
+      "start": 34.14,
+      "end": 37.58,
+      "ts": "00:34.140 -> 00:37.580",
+      "jp": "さっきまで雨が降っていた",
+      "jp_html": "さっきまで<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>ていた",
+      "zh": "刚才还下雨",
+      "en": "It was raining just a moment ago."
+    },
+    {
+      "id": 11,
+      "start": 37.58,
+      "end": 42.36,
+      "ts": "00:37.580 -> 00:42.360",
+      "jp": "だから大丈夫かなと思ってですね",
+      "jp_html": "だから<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>かなと<ruby>思って<rt>おもって</rt></ruby>ですね",
+      "zh": "所以我想应该没问题吧",
+      "en": "So I thought it should be okay, you know?"
+    },
+    {
+      "id": 12,
+      "start": 42.36,
+      "end": 45.44,
+      "ts": "00:42.360 -> 00:45.440",
+      "jp": "着替えて準備して",
+      "jp_html": "<ruby>着替え<rt>きがえ</rt></ruby>て<ruby>準備<rt>じゅんび</rt></ruby>して",
+      "zh": "换好准备一下",
+      "en": "Change clothes and prepare"
+    },
+    {
+      "id": 13,
+      "start": 45.44,
+      "end": 48.12,
+      "ts": "00:45.440 -> 00:48.120",
+      "jp": "よしじゃあ行ってきます",
+      "jp_html": "よしじゃあ<ruby>行って<rt>いって</rt></ruby>きます",
+      "zh": "好了我去一下",
+      "en": "Let's go, I'm off!"
+    },
+    {
+      "id": 14,
+      "start": 48.12,
+      "end": 52.92,
+      "ts": "00:48.120 -> 00:52.920",
+      "jp": "と言って外に出たら雨が降ってきました",
+      "jp_html": "と<ruby>言って<rt>いって</rt></ruby><ruby>外<rt>そと</rt></ruby>に<ruby>出た<rt>でた</rt></ruby>ら<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てきました",
+      "zh": "说着话出去的时候，天开始下雨了",
+      "en": "And as I went out, it started raining."
+    },
+    {
+      "id": 15,
+      "start": 52.92,
+      "end": 56.79,
+      "ts": "00:52.920 -> 00:56.790",
+      "jp": "不思議ですね",
+      "jp_html": "<ruby>不思議<rt>ふしぎ</rt></ruby>ですね",
+      "zh": "真不可思议呢",
+      "en": "It's mysterious, doesn't it?"
+    },
+    {
+      "id": 16,
+      "start": 56.79,
+      "end": 60.67,
+      "ts": "00:56.790 -> 01:00.670",
+      "jp": "僕がジムに行こうとすると",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>がジムに<ruby>行こ<rt>いこ</rt></ruby>うとすると",
+      "zh": "我一想到要去健身房",
+      "en": "When I try to go to the gym"
+    },
+    {
+      "id": 17,
+      "start": 60.67,
+      "end": 62.19,
+      "ts": "01:00.670 -> 01:02.190",
+      "jp": "雨が降ってきた",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てきた",
+      "zh": "下雨了",
+      "en": "It started raining."
+    },
+    {
+      "id": 18,
+      "start": 62.19,
+      "end": 65.71,
+      "ts": "01:02.190 -> 01:05.710",
+      "jp": "多分僕のところだけ雨が降ってきた",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>のところだけ<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てきた",
+      "zh": "大概只有我的地方才下雨了",
+      "en": "Probably it just rained on my place."
+    },
+    {
+      "id": 19,
+      "start": 65.71,
+      "end": 67.45,
+      "ts": "01:05.710 -> 01:07.450",
+      "jp": "僕にだけ",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>にだけ",
+      "zh": "只对我",
+      "en": "Only for me"
+    },
+    {
+      "id": 20,
+      "start": 67.45,
+      "end": 70.71,
+      "ts": "01:07.450 -> 01:10.710",
+      "jp": "多分他の人たちは大丈夫",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>他の<rt>ほかの</rt></ruby><ruby>人<rt>にん</rt></ruby>たちは<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>",
+      "zh": "大概其他人没事吧",
+      "en": "I guess the others are okay."
+    },
+    {
+      "id": 21,
+      "start": 70.71,
+      "end": 72.87,
+      "ts": "01:10.710 -> 01:12.870",
+      "jp": "でも僕にだけ雨が降ってきました",
+      "jp_html": "でも<ruby>僕<rt>ぼく</rt></ruby>にだけ<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てきました",
+      "zh": "但只对我下了雨",
+      "en": "But it rained only on me."
+    },
+    {
+      "id": 22,
+      "start": 72.87,
+      "end": 74.77,
+      "ts": "01:12.870 -> 01:14.770",
+      "jp": "そんなことがありますか",
+      "jp_html": "そんなことがありますか",
+      "zh": "有这种情况吗？",
+      "en": "Has such a thing happened?"
+    },
+    {
+      "id": 23,
+      "start": 74.77,
+      "end": 78.41,
+      "ts": "01:14.770 -> 01:18.410",
+      "jp": "だからやめました",
+      "jp_html": "だからやめました",
+      "zh": "所以我放弃了。",
+      "en": "So I quit."
+    },
+    {
+      "id": 24,
+      "start": 78.41,
+      "end": 81.13,
+      "ts": "01:18.410 -> 01:21.130",
+      "jp": "戻ってきました",
+      "jp_html": "<ruby>戻っ<rt>もどっ</rt></ruby>てきました",
+      "zh": "回来了",
+      "en": "I came back."
+    },
+    {
+      "id": 25,
+      "start": 81.13,
+      "end": 83.53,
+      "ts": "01:21.130 -> 01:23.530",
+      "jp": "部屋に戻ってきて",
+      "jp_html": "<ruby>部屋<rt>へや</rt></ruby>に<ruby>戻っ<rt>もどっ</rt></ruby>てきて",
+      "zh": "回到房间来",
+      "en": "Come back to the room"
+    },
+    {
+      "id": 26,
+      "start": 83.53,
+      "end": 85.53,
+      "ts": "01:23.530 -> 01:25.530",
+      "jp": "じゃあポッドキャストを撮ろうと",
+      "jp_html": "じゃあポッドキャストを<ruby>撮ろ<rt>とろ</rt></ruby>うと",
+      "zh": "那就来录个播客吧",
+      "en": "Let's record a podcast then."
+    },
+    {
+      "id": 27,
+      "start": 85.53,
+      "end": 87.97,
+      "ts": "01:25.530 -> 01:27.970",
+      "jp": "いうことで撮り始めました",
+      "jp_html": "いうことで<ruby>撮り<rt>とり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>ました",
+      "zh": "就这样开始拍摄了",
+      "en": "With that, we started filming."
+    },
+    {
+      "id": 28,
+      "start": 87.97,
+      "end": 89.89,
+      "ts": "01:27.970 -> 01:29.890",
+      "jp": "はいはい皆さん元気ですか",
+      "jp_html": "はいはい<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "嗨嗨，大家好，你们好吗？",
+      "en": "Hi everyone, are you all okay?"
+    },
+    {
+      "id": 29,
+      "start": 89.89,
+      "end": 95.45,
+      "ts": "01:29.890 -> 01:35.450",
+      "jp": "あのね僕は結構雨が苦手ですね",
+      "jp_html": "あのね<ruby>僕は<rt>ぼくは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>苦手<rt>にがて</rt></ruby>ですね",
+      "zh": "你知道我挺怕雨的",
+      "en": "You see, I'm kind of uncomfortable with rain."
+    },
+    {
+      "id": 30,
+      "start": 95.45,
+      "end": 101.23,
+      "ts": "01:35.450 -> 01:41.230",
+      "jp": "雨が嫌いではないけど雨に濡れるのが嫌いなんですね",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>ではないけど<ruby>雨<rt>あめ</rt></ruby>に<ruby>濡れ<rt>ぬれ</rt></ruby>るのが<ruby>嫌い<rt>きらい</rt></ruby>なんですね",
+      "zh": "不喜欢下雨，但不喜欢被雨淋到。",
+      "en": "I don't dislike rain, but I don't like getting wet."
+    },
+    {
+      "id": 31,
+      "start": 101.23,
+      "end": 109.21,
+      "ts": "01:41.230 -> 01:49.210",
+      "jp": "なんかこの雨は今日の雨はなんか小さい雨なんですよ",
+      "jp_html": "なんかこの<ruby>雨<rt>あめ</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>はなんか<ruby>小さい<rt>ちーさい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>なんですよ",
+      "zh": "这雨好像今天下的雨有点小雨的感觉",
+      "en": "Somehow today's rain is a bit of a light rain."
+    },
+    {
+      "id": 32,
+      "start": 109.21,
+      "end": 115.41,
+      "ts": "01:49.210 -> 01:55.410",
+      "jp": "本当に小さい雨でこういう雨は一番濡れますね",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>小さい<rt>ちーさい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>でこういう<ruby>雨<rt>あめ</rt></ruby>は<ruby>一番<rt>いちばん</rt></ruby><ruby>濡れ<rt>ぬれ</rt></ruby>ますね",
+      "zh": "真的小雨呢，这种雨淋起来最湿吧",
+      "en": "Truly small rain, such rain gets me wetter though."
+    },
+    {
+      "id": 33,
+      "start": 115.41,
+      "end": 120.57,
+      "ts": "01:55.410 -> 02:00.570",
+      "jp": "靴が濡れるしズボンとか濡れるし",
+      "jp_html": "<ruby>靴<rt>くつ</rt></ruby>が<ruby>濡れ<rt>ぬれ</rt></ruby>るしズボンとか<ruby>濡れ<rt>ぬれ</rt></ruby>るし",
+      "zh": "鞋子会湿，裤子也会湿。",
+      "en": "The shoes will get wet, and the pants will get wet too."
+    },
+    {
+      "id": 34,
+      "start": 120.57,
+      "end": 126.13,
+      "ts": "02:00.570 -> 02:06.130",
+      "jp": "傘をさして歩いたら意味がないんですよね",
+      "jp_html": "<ruby>傘<rt>かさ</rt></ruby>をさして<ruby>歩い<rt>あるい</rt></ruby>たら<ruby>意味<rt>いみ</rt></ruby>がないんですよね",
+      "zh": "打伞走路是没有用的吧",
+      "en": "It's pointless to walk with an umbrella if it isn't raining, right?"
+    },
+    {
+      "id": 35,
+      "start": 126.13,
+      "end": 128.73,
+      "ts": "02:06.130 -> 02:08.730",
+      "jp": "体ほとんど濡れるんです",
+      "jp_html": "<ruby>体<rt>からだ</rt></ruby>ほとんど<ruby>濡れ<rt>ぬれ</rt></ruby>るんです",
+      "zh": "身体几乎都要湿透了",
+      "en": "The body is almost soaking wet."
+    },
+    {
+      "id": 36,
+      "start": 128.73,
+      "end": 132.11,
+      "ts": "02:08.730 -> 02:12.110",
+      "jp": "結構嫌な感じですね",
+      "jp_html": "<ruby>結構<rt>けっこう</rt></ruby><ruby>嫌な<rt>いやな</rt></ruby><ruby>感じ<rt>かんじ</rt></ruby>ですね",
+      "zh": "结构感觉很不舒服呢",
+      "en": "It gives me a rather unpleasant feeling."
+    },
+    {
+      "id": 37,
+      "start": 132.11,
+      "end": 139.15,
+      "ts": "02:12.110 -> 02:19.150",
+      "jp": "もう少し雨が大きいと上から下に落ちてきますよね",
+      "jp_html": "もう<ruby>少し<rt>すこし</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>大きい<rt>おおきい</rt></ruby>と<ruby>上<rt>うえ</rt></ruby>から<ruby>下に<rt>したに</rt></ruby><ruby>落ち<rt>おち</rt></ruby>てきますよね",
+      "zh": "再下雨大一点的话，就会从上往下滴下来吧？",
+      "en": "Don't they fall straight down when it rains even harder?"
+    },
+    {
+      "id": 38,
+      "start": 139.15,
+      "end": 144.53,
+      "ts": "02:19.150 -> 02:24.530",
+      "jp": "でもこの雨はなんかちょっと霧みたいな",
+      "jp_html": "でもこの<ruby>雨<rt>あめ</rt></ruby>はなんかちょっと<ruby>霧<rt>きり</rt></ruby>みたいな",
+      "zh": "但这场雨有点像雾一样",
+      "en": "But this rain is kind of like mist somehow."
+    },
+    {
+      "id": 39,
+      "start": 144.53,
+      "end": 151.29,
+      "ts": "02:24.530 -> 02:31.290",
+      "jp": "霧と言いますねフォグですね霧みたいな雨で横に吹いてるんですね横に",
+      "jp_html": "<ruby>霧<rt>きり</rt></ruby>と<ruby>言い<rt>いい</rt></ruby>ますねフォグですね<ruby>霧<rt>きり</rt></ruby>みたいな<ruby>雨<rt>あめ</rt></ruby>で<ruby>横<rt>よこ</rt></ruby>に<ruby>吹い<rt>ふい</rt></ruby>てるんですね<ruby>横<rt>よこ</rt></ruby>に",
+      "zh": "雾啊，对吧？叫作雾。就像雾一样的雨从侧面吹过来。",
+      "en": "They call it fog, right? Like fog, but rain blowing sideways, huh? Sideways."
+    },
+    {
+      "id": 40,
+      "start": 151.29,
+      "end": 154.93,
+      "ts": "02:31.290 -> 02:34.930",
+      "jp": "縦じゃなくて横に降っている感じ",
+      "jp_html": "<ruby>縦<rt>たて</rt></ruby>じゃなくて<ruby>横<rt>よこ</rt></ruby>に<ruby>降っ<rt>ふっ</rt></ruby>ている<ruby>感じ<rt>かんじ</rt></ruby>",
+      "zh": "感觉是横向倾倒下来的",
+      "en": "It feels like it's raining sideways."
+    },
+    {
+      "id": 41,
+      "start": 154.93,
+      "end": 160.83,
+      "ts": "02:34.930 -> 02:40.830",
+      "jp": "ちょっと風もあるしこういう雨は大っ嫌いですね",
+      "jp_html": "ちょっと<ruby>風<rt>かぜ</rt></ruby>もあるしこういう<ruby>雨<rt>あめ</rt></ruby>は<ruby>大っ嫌い<rt>だいっきらい</rt></ruby>ですね",
+      "zh": "有一点风，这种雨我 really 不喜欢呢",
+      "en": "There's a little wind, and I really hate this kind of rain."
+    },
+    {
+      "id": 42,
+      "start": 160.83,
+      "end": 167.63,
+      "ts": "02:40.830 -> 02:47.630",
+      "jp": "傘をさしても濡れるんですね靴とかズボンとか",
+      "jp_html": "<ruby>傘<rt>かさ</rt></ruby>をさしても<ruby>濡れ<rt>ぬれ</rt></ruby>るんですね<ruby>靴<rt>くつ</rt></ruby>とかズボンとか",
+      "zh": "打着伞也会湿呢，鞋子和裤子也会湿。",
+      "en": "Even with an umbrella, you get wet. Shoes, pants, you name it."
+    },
+    {
+      "id": 43,
+      "start": 167.63,
+      "end": 174.7,
+      "ts": "02:47.630 -> 02:54.700",
+      "jp": "別にそれぐらいいいんじゃないと言う人もいます",
+      "jp_html": "<ruby>別に<rt>べつに</rt></ruby>それぐらいいいんじゃないと<ruby>言う<rt>いう</rt></ruby><ruby>人<rt>にん</rt></ruby>もいます",
+      "zh": "也有人认为那样就不错了",
+      "en": "Some people say that's enough."
+    },
+    {
+      "id": 44,
+      "start": 174.7,
+      "end": 176.64,
+      "ts": "02:54.700 -> 02:56.640",
+      "jp": "先生何が問題ですか",
+      "jp_html": "<ruby>先生<rt>せんせい</rt></ruby><ruby>何<rt>なに</rt></ruby>が<ruby>問題<rt>もんだい</rt></ruby>ですか",
+      "zh": "先生有什么问题吗",
+      "en": "What is the problem with the teacher?"
+    },
+    {
+      "id": 45,
+      "start": 176.64,
+      "end": 180.9,
+      "ts": "02:56.640 -> 03:00.900",
+      "jp": "ちょっと雨に濡れたぐらいで死なないでしょ",
+      "jp_html": "ちょっと<ruby>雨<rt>あめ</rt></ruby>に<ruby>濡れ<rt>ぬれ</rt></ruby>たぐらいで<ruby>死な<rt>しな</rt></ruby>ないでしょ",
+      "zh": "稍微淋湿了点不会死吧",
+      "en": "You won't die just from getting a little wet in the rain, right?"
+    },
+    {
+      "id": 46,
+      "start": 180.9,
+      "end": 183.54,
+      "ts": "03:00.900 -> 03:03.540",
+      "jp": "もうもちろん死なないですよね",
+      "jp_html": "もうもちろん<ruby>死な<rt>しな</rt></ruby>ないですよね",
+      "zh": "当然已经不会死了吧",
+      "en": "Of course, you won't die, right?"
+    },
+    {
+      "id": 47,
+      "start": 183.54,
+      "end": 184.76,
+      "ts": "03:03.540 -> 03:04.760",
+      "jp": "もちろん死にません",
+      "jp_html": "もちろん<ruby>死に<rt>しに</rt></ruby>ません",
+      "zh": "当然不会死",
+      "en": "Of course I won't die."
+    },
+    {
+      "id": 48,
+      "start": 184.76,
+      "end": 189.76,
+      "ts": "03:04.760 -> 03:09.760",
+      "jp": "だけどなんか気持ちは死にますよね",
+      "jp_html": "だけどなんか<ruby>気持ち<rt>きもち</rt></ruby>は<ruby>死に<rt>しに</rt></ruby>ますよね",
+      "zh": "但是感觉好死了耶",
+      "en": "But somehow, my feelings feel like dying, don't they?"
+    },
+    {
+      "id": 49,
+      "start": 189.76,
+      "end": 194.56,
+      "ts": "03:09.760 -> 03:14.560",
+      "jp": "多分僕はなんか猫だったかもしれない",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby>なんか<ruby>猫<rt>ねこ</rt></ruby>だったかもしれない",
+      "zh": "大概我可能是只猫吧",
+      "en": "I probably was something like a cat."
+    },
+    {
+      "id": 50,
+      "start": 194.56,
+      "end": 200.3,
+      "ts": "03:14.560 -> 03:20.300",
+      "jp": "僕の前の人生は猫だったかもしれない",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>人生<rt>じんせい</rt></ruby>は<ruby>猫<rt>ねこ</rt></ruby>だったかもしれない",
+      "zh": "我前辈子可能是只猫吧",
+      "en": "My previous life might have been a cat."
+    },
+    {
+      "id": 51,
+      "start": 200.3,
+      "end": 204.42,
+      "ts": "03:20.300 -> 03:24.420",
+      "jp": "なんかね雨が嫌いなんですよね",
+      "jp_html": "なんかね<ruby>雨<rt>あめ</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>なんですよね",
+      "zh": "嗯，其实我讨厌下雨。",
+      "en": "I don't really like rain, you know?"
+    },
+    {
+      "id": 52,
+      "start": 204.42,
+      "end": 208.94,
+      "ts": "03:24.420 -> 03:28.940",
+      "jp": "猫は雨が嫌いでしょ多分分かんない",
+      "jp_html": "<ruby>猫<rt>ねこ</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>でしょ<ruby>多分<rt>たぶん</rt></ruby><ruby>分か<rt>わか</rt></ruby>んない",
+      "zh": "猫是不喜欢下雨吧， probably 不明白。",
+      "en": "Cats probably don't understand that they dislike rain, though."
+    },
+    {
+      "id": 53,
+      "start": 208.94,
+      "end": 213.32,
+      "ts": "03:28.940 -> 03:33.320",
+      "jp": "犬はまあちょっと嫌いだけど",
+      "jp_html": "<ruby>犬<rt>いぬ</rt></ruby>はまあちょっと<ruby>嫌い<rt>きらい</rt></ruby>だけど",
+      "zh": "我对狗有点不喜欢",
+      "en": "I'm kind of dislike dogs though."
+    },
+    {
+      "id": 54,
+      "start": 213.32,
+      "end": 215.04,
+      "ts": "03:33.320 -> 03:35.040",
+      "jp": "まあ大丈夫じゃないかな",
+      "jp_html": "まあ<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>じゃないかな",
+      "zh": "maybe 大概没问题吧",
+      "en": "Maybe it's okay though."
+    },
+    {
+      "id": 55,
+      "start": 215.04,
+      "end": 218.34,
+      "ts": "03:35.040 -> 03:38.340",
+      "jp": "雨は雨じゃないと猫は",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>じゃないと<ruby>猫<rt>ねこ</rt></ruby>は",
+      "zh": "猫认为下雨不是下雨",
+      "en": "The rain is not rain to the cats."
+    },
+    {
+      "id": 56,
+      "start": 218.34,
+      "end": 221.12,
+      "ts": "03:38.340 -> 03:41.120",
+      "jp": "雨は猫が嫌いじゃなくて",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>猫<rt>ねこ</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>じゃなくて",
+      "zh": "下雨并不是猫不喜欢的",
+      "en": "Rain is not something cats dislike either."
+    },
+    {
+      "id": 57,
+      "start": 221.12,
+      "end": 223.5,
+      "ts": "03:41.120 -> 03:43.500",
+      "jp": "猫は雨が嫌いでしょ多分",
+      "jp_html": "<ruby>猫<rt>ねこ</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>でしょ<ruby>多分<rt>たぶん</rt></ruby>",
+      "zh": "猫大概不喜欢下雨吧",
+      "en": "Cats don't like rain, probably."
+    },
+    {
+      "id": 58,
+      "start": 223.5,
+      "end": 226.86,
+      "ts": "03:43.500 -> 03:46.860",
+      "jp": "猫は水が嫌いでしょ",
+      "jp_html": "<ruby>猫<rt>ねこ</rt></ruby>は<ruby>水<rt>みず</rt></ruby>が<ruby>嫌い<rt>きらい</rt></ruby>でしょ",
+      "zh": "猫是不喜欢水的吧",
+      "en": "Cats dislike water, right?"
+    },
+    {
+      "id": 59,
+      "start": 226.86,
+      "end": 231.84,
+      "ts": "03:46.860 -> 03:51.840",
+      "jp": "まあ僕は水は嫌いじゃないな",
+      "jp_html": "まあ<ruby>僕は<rt>ぼくは</rt></ruby><ruby>水<rt>みず</rt></ruby>は<ruby>嫌い<rt>きらい</rt></ruby>じゃないな",
+      "zh": "我其实不喜欢水",
+      "en": "Well, I'm not particularly fond of water."
+    },
+    {
+      "id": 60,
+      "start": 231.84,
+      "end": 234.08,
+      "ts": "03:51.840 -> 03:54.080",
+      "jp": "僕は温泉は好きだからね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>温泉<rt>おんせん</rt></ruby>は<ruby>好き<rt>すき</rt></ruby>だからね",
+      "zh": "我喜欢温泉呢",
+      "en": "I like hot springs, you know."
+    },
+    {
+      "id": 61,
+      "start": 234.08,
+      "end": 237.52,
+      "ts": "03:54.080 -> 03:57.520",
+      "jp": "温泉は好きなんですよね",
+      "jp_html": "<ruby>温泉<rt>おんせん</rt></ruby>は<ruby>好き<rt>すき</rt></ruby>なんですよね",
+      "zh": "你喜欢温泉吧",
+      "en": "I like hot springs, don't I?"
+    },
+    {
+      "id": 62,
+      "start": 237.52,
+      "end": 241.86,
+      "ts": "03:57.520 -> 04:01.860",
+      "jp": "だからもしかしたら僕はカピバラかもしれない",
+      "jp_html": "だからもしかしたら<ruby>僕は<rt>ぼくは</rt></ruby>カピバラかもしれない",
+      "zh": "所以也许我是水豚也说不定",
+      "en": "So maybe I am a capybara."
+    },
+    {
+      "id": 63,
+      "start": 241.86,
+      "end": 243.78,
+      "ts": "04:01.860 -> 04:03.780",
+      "jp": "カピバラ",
+      "jp_html": "カピバラ",
+      "zh": "水豚",
+      "en": "Capybara"
+    },
+    {
+      "id": 64,
+      "start": 243.78,
+      "end": 246.8,
+      "ts": "04:03.780 -> 04:06.800",
+      "jp": "知ってますかカピバラ温泉",
+      "jp_html": "<ruby>知って<rt>しって</rt></ruby>ますかカピバラ<ruby>温泉<rt>おんせん</rt></ruby>",
+      "zh": "你知道卡皮巴巴温泉吧",
+      "en": "Do you know about capibara hot springs?"
+    },
+    {
+      "id": 65,
+      "start": 246.8,
+      "end": 249.84,
+      "ts": "04:06.800 -> 04:09.840",
+      "jp": "カピバラは温泉が好きでしょ",
+      "jp_html": "カピバラは<ruby>温泉<rt>おんせん</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>でしょ",
+      "zh": "水豚喜欢温泉吧",
+      "en": "Capibaras like hot springs, right?"
+    },
+    {
+      "id": 66,
+      "start": 249.84,
+      "end": 253.76,
+      "ts": "04:09.840 -> 04:13.760",
+      "jp": "僕は猫なんですかね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>猫<rt>ねこ</rt></ruby>なんですかね",
+      "zh": "我是猫吗？",
+      "en": "Am I a cat, I wonder?"
+    },
+    {
+      "id": 67,
+      "start": 253.76,
+      "end": 256.7,
+      "ts": "04:13.760 -> 04:16.700",
+      "jp": "それともカピバラなんですかね",
+      "jp_html": "それともカピバラなんですかね",
+      "zh": "那 maybe 是水豚呢",
+      "en": "Is it a capybara, I wonder?"
+    },
+    {
+      "id": 68,
+      "start": 256.7,
+      "end": 261.64,
+      "ts": "04:16.700 -> 04:21.640",
+      "jp": "とにかく雨が多いので",
+      "jp_html": "とにかく<ruby>雨<rt>あめ</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>ので",
+      "zh": "总之因为下雨多",
+      "en": "So there's just a lot of rain."
+    },
+    {
+      "id": 69,
+      "start": 261.64,
+      "end": 263.08,
+      "ts": "04:21.640 -> 04:23.080",
+      "jp": "ジムに行きたくないですね",
+      "jp_html": "ジムに<ruby>行き<rt>いき</rt></ruby>たくないですね",
+      "zh": "你不想去健身房吧？",
+      "en": "You don't feel like going to the gym, huh?"
+    },
+    {
+      "id": 70,
+      "start": 263.08,
+      "end": 266.6,
+      "ts": "04:23.080 -> 04:26.600",
+      "jp": "ジムに行ってトレッド見るみたいなんで",
+      "jp_html": "ジムに<ruby>行って<rt>いって</rt></ruby>トレッド<ruby>見る<rt>みる</rt></ruby>みたいなんで",
+      "zh": "打算去健身房看看跑步机。",
+      "en": "I'm going to check out the treadmill at the gym."
+    },
+    {
+      "id": 71,
+      "start": 266.6,
+      "end": 269.1,
+      "ts": "04:26.600 -> 04:29.100",
+      "jp": "走ったり歩いたりね",
+      "jp_html": "<ruby>走っ<rt>はしっ</rt></ruby>たり<ruby>歩い<rt>あるい</rt></ruby>たりね",
+      "zh": "走了或走了吧",
+      "en": "Went walking or strolling, you know."
+    },
+    {
+      "id": 72,
+      "start": 269.1,
+      "end": 272.16,
+      "ts": "04:29.100 -> 04:32.160",
+      "jp": "僕はハムスターじゃないからね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>ハムスターじゃないからね",
+      "zh": "我不是hamster哦",
+      "en": "I am not a hamster, you know."
+    },
+    {
+      "id": 73,
+      "start": 272.16,
+      "end": 275.12,
+      "ts": "04:32.160 -> 04:35.120",
+      "jp": "僕はハムスターじゃないから",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>ハムスターじゃないから",
+      "zh": "我不是hamster",
+      "en": "I am not a hamster."
+    },
+    {
+      "id": 74,
+      "start": 275.12,
+      "end": 278.46,
+      "ts": "04:35.120 -> 04:38.460",
+      "jp": "トレッド見るなんて走りたくないんですよ",
+      "jp_html": "トレッド<ruby>見る<rt>みる</rt></ruby>なんて<ruby>走り<rt>はしり</rt></ruby>たくないんですよ",
+      "zh": "看轮胎都不想跑呢",
+      "en": "I don't want to run just to check my tread."
+    },
+    {
+      "id": 75,
+      "start": 278.46,
+      "end": 280.7,
+      "ts": "04:38.460 -> 04:40.700",
+      "jp": "僕は人間だからね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>人間<rt>にんげん</rt></ruby>だからね",
+      "zh": "我是人类嘛",
+      "en": "I am human, you know."
+    },
+    {
+      "id": 76,
+      "start": 280.7,
+      "end": 283.94,
+      "ts": "04:40.700 -> 04:43.940",
+      "jp": "僕は人間だし僕は日本語の先生でしょ",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>人間<rt>にんげん</rt></ruby>だし<ruby>僕は<rt>ぼくは</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>でしょ",
+      "zh": "我是人类而且我是日语老师呢",
+      "en": "I am a human and I am a Japanese teacher, you know?"
+    },
+    {
+      "id": 77,
+      "start": 283.94,
+      "end": 286.88,
+      "ts": "04:43.940 -> 04:46.880",
+      "jp": "僕は日本語のポッドキャスターですよね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>のポッドキャスターですよね",
+      "zh": "我是日语播客吧？",
+      "en": "I am a Japanese podcast host, right?"
+    },
+    {
+      "id": 78,
+      "start": 286.88,
+      "end": 290.5,
+      "ts": "04:46.880 -> 04:50.500",
+      "jp": "だからポッドキャストを撮りました",
+      "jp_html": "だからポッドキャストを<ruby>撮り<rt>とり</rt></ruby>ました",
+      "zh": "所以制作了播客",
+      "en": "So I recorded a podcast."
+    },
+    {
+      "id": 79,
+      "start": 290.5,
+      "end": 295.34,
+      "ts": "04:50.500 -> 04:55.340",
+      "jp": "僕は雨に濡れたくない",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>雨<rt>あめ</rt></ruby>に<ruby>濡れ<rt>ぬれ</rt></ruby>たくない",
+      "zh": "我不want淋雨",
+      "en": "I don't want to get wet in the rain."
+    },
+    {
+      "id": 80,
+      "start": 295.34,
+      "end": 299.1,
+      "ts": "04:55.340 -> 04:59.100",
+      "jp": "そしてトレッドミルを走りたくない",
+      "jp_html": "そしてトレッドミルを<ruby>走り<rt>はしり</rt></ruby>たくない",
+      "zh": "然后不想在跑步机上跑步",
+      "en": "And I don't want to run on the treadmill."
+    },
+    {
+      "id": 81,
+      "start": 299.1,
+      "end": 303.34,
+      "ts": "04:59.100 -> 05:03.340",
+      "jp": "僕は猫じゃないしネズミじゃないから",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>猫<rt>ねこ</rt></ruby>じゃないしネズミじゃないから",
+      "zh": "我不是猫也不是老鼠 длительнін",
+      "en": "I am neither a cat nor a mouse."
+    },
+    {
+      "id": 82,
+      "start": 303.34,
+      "end": 306.86,
+      "ts": "05:03.340 -> 05:06.860",
+      "jp": "でも温泉が好きですね",
+      "jp_html": "でも<ruby>温泉<rt>おんせん</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>ですね",
+      "zh": "但您很喜欢温泉呢",
+      "en": "But you like hot springs, don't you?"
+    },
+    {
+      "id": 83,
+      "start": 306.86,
+      "end": 311.54,
+      "ts": "05:06.860 -> 05:11.540",
+      "jp": "多分僕はカピバラの日本語の先生ですね",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby>カピバラの<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>ですね",
+      "zh": "大概我是你的gua皮拉德日语老师吧",
+      "en": "I guess I'm a teacher of Japanese capybara."
+    },
+    {
+      "id": 84,
+      "start": 311.54,
+      "end": 316.62,
+      "ts": "05:11.540 -> 05:16.620",
+      "jp": "お風呂に入ってリラックスして",
+      "jp_html": "お<ruby>風呂<rt>ふろ</rt></ruby>に<ruby>入っ<rt>いっっ</rt></ruby>てリラックスして",
+      "zh": "泡浴放松一下",
+      "en": "Take a bath and relax."
+    },
+    {
+      "id": 85,
+      "start": 316.62,
+      "end": 318.36,
+      "ts": "05:16.620 -> 05:18.360",
+      "jp": "ポッドキャストを撮る",
+      "jp_html": "ポッドキャストを<ruby>撮る<rt>とる</rt></ruby>",
+      "zh": "录制播客",
+      "en": "To record a podcast"
+    },
+    {
+      "id": 86,
+      "start": 318.36,
+      "end": 320.46,
+      "ts": "05:18.360 -> 05:20.460",
+      "jp": "日本語のポッドキャストを撮る",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>のポッドキャストを<ruby>撮る<rt>とる</rt></ruby>",
+      "zh": "制作日语的播客",
+      "en": "To make a Japanese podcast"
+    },
+    {
+      "id": 87,
+      "start": 320.46,
+      "end": 321.78,
+      "ts": "05:20.460 -> 05:21.780",
+      "jp": "日本語コンテッペを撮る",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペを<ruby>撮る<rt>とる</rt></ruby>",
+      "zh": "拍摄日语口播",
+      "en": "To shoot Japanese context scenes"
+    },
+    {
+      "id": 88,
+      "start": 321.78,
+      "end": 325.36,
+      "ts": "05:21.780 -> 05:25.360",
+      "jp": "これは本当にカピバラ人間ですよね",
+      "jp_html": "これは<ruby>本当<rt>ほんとう</rt></ruby>にカピバラ<ruby>人間<rt>にんげん</rt></ruby>ですよね",
+      "zh": "这真的是豚鼠人吗？",
+      "en": "Is this really a capibara person?"
+    },
+    {
+      "id": 89,
+      "start": 325.36,
+      "end": 328.14,
+      "ts": "05:25.360 -> 05:28.140",
+      "jp": "カピバラ先生ですね",
+      "jp_html": "カピバラ<ruby>先生<rt>せんせい</rt></ruby>ですね",
+      "zh": "卡皮巴拉老师吧",
+      "en": "It's Capibara Sensei, right?"
+    },
+    {
+      "id": 90,
+      "start": 328.14,
+      "end": 331.86,
+      "ts": "05:28.140 -> 05:31.860",
+      "jp": "ああよかったなんかすっきりしましたね",
+      "jp_html": "ああよかったなんかすっきりしましたね",
+      "zh": "啊好高兴感觉清爽多了呢",
+      "en": "Ah, it's good. I feel so refreshed."
+    },
+    {
+      "id": 91,
+      "start": 331.86,
+      "end": 336.64,
+      "ts": "05:31.860 -> 05:36.640",
+      "jp": "ジムに行くよりも気持ちがすっきりしてとてもうれしいです",
+      "jp_html": "ジムに<ruby>行く<rt>いく</rt></ruby>よりも<ruby>気持ち<rt>きもち</rt></ruby>がすっきりしてとてもうれしいです",
+      "zh": "去健身房反而让心情清爽得很高兴",
+      "en": "Going to the gym, I feel much happier and more refreshed."
+    },
+    {
+      "id": 92,
+      "start": 336.64,
+      "end": 340.34,
+      "ts": "05:36.640 -> 05:40.340",
+      "jp": "昼ご飯にカレーライスでも食べて",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>にカレーライスでも<ruby>食べて<rt>たべて</rt></ruby>",
+      "zh": "来吃点咖喱饭当午餐吧",
+      "en": "Let's have some curry rice for lunch."
+    },
+    {
+      "id": 93,
+      "start": 340.34,
+      "end": 344.4,
+      "ts": "05:40.340 -> 05:44.400",
+      "jp": "元気に今日もポッドキャストをもっともっと撮るぞ",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>に<ruby>今日<rt>きょう</rt></ruby>もポッドキャストをもっともっと<ruby>撮る<rt>とる</rt></ruby>ぞ",
+      "zh": "今天也要精力充沛地多做播客",
+      "en": "I'll energetically make more podcasts today for sure"
+    },
+    {
+      "id": 94,
+      "start": 344.4,
+      "end": 346.02,
+      "ts": "05:44.400 -> 05:46.020",
+      "jp": "イエーイまたね",
+      "jp_html": "イエーイまたね",
+      "zh": "耶嘿，下次见",
+      "en": "Yay! See you!"
+    }
+  ]
+}

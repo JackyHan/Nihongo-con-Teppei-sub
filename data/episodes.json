@@ -1,5 +1,17 @@
 [
   {
+    "id": "1624",
+    "title": "#1624「今日もまたジムをサボったぜ！」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/02/1624%e3%80%8c%e4%bb%8a%e6%97%a5%e3%82%82%e3%81%be%e3%81%9f%e3%82%b8%e3%83%a0%e3%82%92%e3%82%b5%e3%83%9c%e3%81%a3%e3%81%9f%e3%81%9c%ef%bc%81%e3%80%8d/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1624.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1624.json"
+  },
+  {
     "id": "1623",
     "title": "#1623「美術館、そして博物館について！」",
     "category_id": "podcast",
