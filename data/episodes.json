@@ -1,5 +1,41 @@
 [
   {
+    "id": "1627",
+    "title": "#1627「日本語のスタミナについて！」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/08/1627%e3%80%8c%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%ae%e3%82%b9%e3%82%bf%e3%83%9f%e3%83%8a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1627.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1627.json"
+  },
+  {
+    "id": "1626",
+    "title": "#1626「僕が若かった頃について！」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/06/1626%e3%80%8c%e5%83%95%e3%81%8c%e8%8b%a5%e3%81%8b%e3%81%a3%e3%81%9f%e9%a0%83%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1626.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1626.json"
+  },
+  {
+    "id": "1625",
+    "title": "#1625「運動したよ！」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/04/1625%e3%80%8c%e9%81%8b%e5%8b%95%e3%81%97%e3%81%9f%e3%82%88%ef%bc%81%e3%80%8d/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1625.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1625.json"
+  },
+  {
     "id": "1624",
     "title": "#1624「今日もまたジムをサボったぜ！」",
     "category_id": "podcast",

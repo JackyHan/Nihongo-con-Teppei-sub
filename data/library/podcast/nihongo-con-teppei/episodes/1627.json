@@ -1,0 +1,1204 @@
+{
+  "id": "1627",
+  "title": "#1627「日本語のスタミナについて！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1627.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1627.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/08/1627%e3%80%8c%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%ae%e3%82%b9%e3%82%bf%e3%83%9f%e3%83%8a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.39,
+      "end": 8.53,
+      "ts": "00:01.390 -> 00:08.530",
+      "jp": "借金!今日は日本語のスタミナについて",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>!<ruby>今日は<rt>こんにちは</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>のスタミナについて",
+      "zh": "借钱！今天关于日本的 stamina 啊",
+      "en": "Debt! Today we'll talk about Japanese stamina."
+    },
+    {
+      "id": 1,
+      "start": 8.53,
+      "end": 11.85,
+      "ts": "00:08.530 -> 00:11.850",
+      "jp": "はい皆さん元気ですか?",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか?",
+      "zh": "大家好，你们好吗？",
+      "en": "Hi everyone, are you all okay?"
+    },
+    {
+      "id": 2,
+      "start": 12.57,
+      "end": 15.77,
+      "ts": "00:12.570 -> 00:15.770",
+      "jp": "日本語コンテンペフォービギナーズですけど",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテンペフォービギナーズですけど",
+      "zh": "日语 Contemporary 初学者owo",
+      "en": "Japanese contemporary beginnersですけど"
+    },
+    {
+      "id": 3,
+      "start": 15.77,
+      "end": 19.21,
+      "ts": "00:15.770 -> 00:19.210",
+      "jp": "最近気がつきましたか?",
+      "jp_html": "<ruby>最近<rt>さいきん</rt></ruby><ruby>気が<rt>きが</rt></ruby>つきましたか?",
+      "zh": "您最近才发现吗?",
+      "en": "Did you just notice recently?"
+    },
+    {
+      "id": 4,
+      "start": 20.05,
+      "end": 25.47,
+      "ts": "00:20.050 -> 00:25.470",
+      "jp": "最近ちょっとポッドキャストが長くなってきましたね",
+      "jp_html": "<ruby>最近<rt>さいきん</rt></ruby>ちょっとポッドキャストが<ruby>長く<rt>ながく</rt></ruby>なってきましたね",
+      "zh": "最近 Podcast 似乎长了一些呢",
+      "en": "It seems that the podcasts have gotten a bit longer recently."
+    },
+    {
+      "id": 5,
+      "start": 25.47,
+      "end": 28.93,
+      "ts": "00:25.470 -> 00:28.930",
+      "jp": "8分とか7分とかね",
+      "jp_html": "8<ruby>分と<rt>ふんと</rt></ruby>か7<ruby>分と<rt>ふんと</rt></ruby>かね",
+      "zh": "八分或者七分的那种",
+      "en": "8 minutes or 7 minutes, you know?"
+    },
+    {
+      "id": 6,
+      "start": 28.93,
+      "end": 34.99,
+      "ts": "00:28.930 -> 00:34.990",
+      "jp": "前は3分とか4分とかそれぐらいでしたね",
+      "jp_html": "<ruby>前<rt>まえ</rt></ruby>は3<ruby>分と<rt>ふんと</rt></ruby>か4<ruby>分と<rt>ふんと</rt></ruby>かそれぐらいでしたね",
+      "zh": "以前是三分钟或四分钟那个样子",
+      "en": "It was around 3 minutes or 4 minutes or so."
+    },
+    {
+      "id": 7,
+      "start": 34.99,
+      "end": 39.89,
+      "ts": "00:34.990 -> 00:39.890",
+      "jp": "最近は7分とか8分とかちょっと長くなってきた",
+      "jp_html": "<ruby>最近<rt>さいきん</rt></ruby>は7<ruby>分と<rt>ふんと</rt></ruby>か8<ruby>分と<rt>ふんと</rt></ruby>かちょっと<ruby>長く<rt>ながく</rt></ruby>なってきた",
+      "zh": "最近变得有七八分钟了",
+      "en": "Recently, they have started taking about 7 or 8 minutes, slightly longer than before."
+    },
+    {
+      "id": 8,
+      "start": 39.89,
+      "end": 43.55,
+      "ts": "00:39.890 -> 00:43.550",
+      "jp": "スピードも結構流行い",
+      "jp_html": "スピードも<ruby>結構<rt>けっこう</rt></ruby><ruby>流行<rt>りゅうこう</rt></ruby>い",
+      "zh": "速度也挺流行的",
+      "en": "Speed is quite popular too."
+    },
+    {
+      "id": 9,
+      "start": 43.55,
+      "end": 46.53,
+      "ts": "00:43.550 -> 00:46.530",
+      "jp": "だからこれはビギナーじゃないですね",
+      "jp_html": "だからこれはビギナーじゃないですね",
+      "zh": "所以这不只是初学者啊",
+      "en": "So this is not for beginners, right?"
+    },
+    {
+      "id": 10,
+      "start": 46.53,
+      "end": 48.75,
+      "ts": "00:46.530 -> 00:48.750",
+      "jp": "全然ビギナーじゃないです",
+      "jp_html": "<ruby>全然<rt>ぜんぜん</rt></ruby>ビギナーじゃないです",
+      "zh": "我不是完全的初学者",
+      "en": "I'm not a total beginner."
+    },
+    {
+      "id": 11,
+      "start": 48.75,
+      "end": 52.13,
+      "ts": "00:48.750 -> 00:52.130",
+      "jp": "日本語コンテッペイフォービギナーズも",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペイフォービギナーズも",
+      "zh": "日语入门配套教材也",
+      "en": "Japanese pronunciation for beginners also"
+    },
+    {
+      "id": 12,
+      "start": 52.13,
+      "end": 54.47,
+      "ts": "00:52.130 -> 00:54.470",
+      "jp": "もう1600回以上でしょ",
+      "jp_html": "もう1600<ruby>回<rt>かい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>でしょ",
+      "zh": "不是已经超过1600次了吧",
+      "en": "Don't you know it's more than 1600 times already?"
+    },
+    {
+      "id": 13,
+      "start": 54.47,
+      "end": 60.49,
+      "ts": "00:54.470 -> 01:00.490",
+      "jp": "長くやってるので少しずつレベルアップしてきました",
+      "jp_html": "<ruby>長く<rt>ながく</rt></ruby>やってるので<ruby>少し<rt>すこし</rt></ruby>ずつレベルアップしてきました",
+      "zh": "因为练了很长时间，所以一点点提高了水平",
+      "en": "I have been doing it for a long time and have gradually leveled up."
+    },
+    {
+      "id": 14,
+      "start": 60.49,
+      "end": 61.89,
+      "ts": "01:00.490 -> 01:01.890",
+      "jp": "素晴らしい",
+      "jp_html": "<ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "棒极了",
+      "en": "Wonderful"
+    },
+    {
+      "id": 15,
+      "start": 61.89,
+      "end": 68.45,
+      "ts": "01:01.890 -> 01:08.450",
+      "jp": "ちょっと難しいと思う人は一番最初から聞いてみてください",
+      "jp_html": "ちょっと<ruby>難しい<rt>むずかしい</rt></ruby>と<ruby>思う<rt>おもう</rt></ruby><ruby>人<rt>にん</rt></ruby>は<ruby>一番最初<rt>いちばんさいしょ</rt></ruby>から<ruby>聞い<rt>きい</rt></ruby>てみてください",
+      "zh": "觉得有点难的人可以从最开始听起",
+      "en": "I think it's a bit difficult, so please listen from the very beginning first."
+    },
+    {
+      "id": 16,
+      "start": 68.45,
+      "end": 72.07,
+      "ts": "01:08.450 -> 01:12.070",
+      "jp": "最初はもっともっとゆっくり話してるし",
+      "jp_html": "<ruby>最初<rt>さいしょ</rt></ruby>はもっともっとゆっくり<ruby>話し<rt>はなし</rt></ruby>てるし",
+      "zh": "一开始说话速度要慢得多",
+      "en": "At first, they were talking much slower."
+    },
+    {
+      "id": 17,
+      "start": 72.07,
+      "end": 75.07,
+      "ts": "01:12.070 -> 01:15.070",
+      "jp": "もっともっと簡単な言葉を使ってます",
+      "jp_html": "もっともっと<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使って<rt>つかって</rt></ruby>ます",
+      "zh": "用更简单的词语",
+      "en": "Using even simpler words."
+    },
+    {
+      "id": 18,
+      "start": 75.07,
+      "end": 78.89,
+      "ts": "01:15.070 -> 01:18.890",
+      "jp": "今もう1600回になったからね",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>もう1600<ruby>回<rt>かい</rt></ruby>になったからね",
+      "zh": "现在已经到了第1600次了呢",
+      "en": "Now it has reached 1600 times already."
+    },
+    {
+      "id": 19,
+      "start": 78.89,
+      "end": 82.19,
+      "ts": "01:18.890 -> 01:22.190",
+      "jp": "もうちょっとレベルアップしてもいいでしょう",
+      "jp_html": "もうちょっとレベルアップしてもいいでしょう",
+      "zh": "再加点经验值也行吧",
+      "en": "Maybe it would be okay to level up just a little more."
+    },
+    {
+      "id": 20,
+      "start": 82.19,
+      "end": 86.29,
+      "ts": "01:22.190 -> 01:26.290",
+      "jp": "そしてもっともっとレベルアップしたい人は",
+      "jp_html": "そしてもっともっとレベルアップしたい<ruby>人<rt>にん</rt></ruby>は",
+      "zh": "然后，更想不断提升自己的人",
+      "en": "And those who want to level up even morepreciately"
+    },
+    {
+      "id": 21,
+      "start": 86.29,
+      "end": 89.27,
+      "ts": "01:26.290 -> 01:29.270",
+      "jp": "日本語コンテッペオリジナル",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペオリジナル",
+      "zh": "日语conteppe原创",
+      "en": "Japanese language original"
+    },
+    {
+      "id": 22,
+      "start": 89.27,
+      "end": 91.63,
+      "ts": "01:29.270 -> 01:31.630",
+      "jp": "そしてZ",
+      "jp_html": "そしてZ",
+      "zh": "然后Z",
+      "en": "And then Z..."
+    },
+    {
+      "id": 23,
+      "start": 91.63,
+      "end": 93.03,
+      "ts": "01:31.630 -> 01:33.030",
+      "jp": "そしてHA",
+      "jp_html": "そしてHA",
+      "zh": "然后HA",
+      "en": "And then HA"
+    },
+    {
+      "id": 24,
+      "start": 93.03,
+      "end": 95.05,
+      "ts": "01:33.030 -> 01:35.050",
+      "jp": "今はHAですね",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>はHAですね",
+      "zh": "现在是HA呢",
+      "en": "Now it is HA."
+    },
+    {
+      "id": 25,
+      "start": 95.05,
+      "end": 98.11,
+      "ts": "01:35.050 -> 01:38.110",
+      "jp": "そしてのりこさんとのポッドキャストや",
+      "jp_html": "そしてのりこさんとのポッドキャストや",
+      "zh": "然后是与的里子女士的播客或 Podcast",
+      "en": "And the podcast with Noriko"
+    },
+    {
+      "id": 26,
+      "start": 98.11,
+      "end": 100.05,
+      "ts": "01:38.110 -> 01:40.050",
+      "jp": "きみちゃんとのポッドキャストも",
+      "jp_html": "きみちゃんとのポッドキャストも",
+      "zh": "与你一起的播客也",
+      "en": "The podcast with you as well"
+    },
+    {
+      "id": 27,
+      "start": 100.05,
+      "end": 103.49,
+      "ts": "01:40.050 -> 01:43.490",
+      "jp": "上級者にとっては楽しいと思います",
+      "jp_html": "<ruby>上級者<rt>じょうきゅうしゃ</rt></ruby>にとっては<ruby>楽しい<rt>たのしい</rt></ruby>と<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "上级者來說應該會覺得愉快吧",
+      "en": "I think it will be enjoyable for superiors."
+    },
+    {
+      "id": 28,
+      "start": 103.49,
+      "end": 107.37,
+      "ts": "01:43.490 -> 01:47.370",
+      "jp": "今日のトピックは",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby>のトピックは",
+      "zh": "今天的主题是",
+      "en": "Today's topic is"
+    },
+    {
+      "id": 29,
+      "start": 107.37,
+      "end": 109.17,
+      "ts": "01:47.370 -> 01:49.170",
+      "jp": "日本語のスタミナですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>のスタミナですね",
+      "zh": "日语的 stamina 啦",
+      "en": "Japanese staminaringe"
+    },
+    {
+      "id": 30,
+      "start": 109.17,
+      "end": 109.89,
+      "ts": "01:49.170 -> 01:49.890",
+      "jp": "スタミナ",
+      "jp_html": "スタミナ",
+      "zh": "stamina",
+      "en": "Stamina"
+    },
+    {
+      "id": 31,
+      "start": 109.89,
+      "end": 110.57,
+      "ts": "01:49.890 -> 01:50.570",
+      "jp": "体力",
+      "jp_html": "<ruby>体力<rt>たいりょく</rt></ruby>",
+      "zh": "体能",
+      "en": "Physical strength"
+    },
+    {
+      "id": 32,
+      "start": 110.57,
+      "end": 113.45,
+      "ts": "01:50.570 -> 01:53.450",
+      "jp": "について話したいと思います",
+      "jp_html": "について<ruby>話し<rt>はなし</rt></ruby>たいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我想谈谈关于这个",
+      "en": "I want to talk about it."
+    },
+    {
+      "id": 33,
+      "start": 113.45,
+      "end": 117.45,
+      "ts": "01:53.450 -> 01:57.450",
+      "jp": "ビギナーの時",
+      "jp_html": "ビギナーの<ruby>時<rt>とき</rt></ruby>",
+      "zh": "初学者的时候",
+      "en": "When I was a beginner"
+    },
+    {
+      "id": 34,
+      "start": 117.45,
+      "end": 120.27,
+      "ts": "01:57.450 -> 02:00.270",
+      "jp": "初級者の時は",
+      "jp_html": "<ruby>初級者<rt>しょきゅうしゃ</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は",
+      "zh": "初级者的时候",
+      "en": "When I was a beginner"
+    },
+    {
+      "id": 35,
+      "start": 120.27,
+      "end": 121.11,
+      "ts": "02:00.270 -> 02:01.110",
+      "jp": "日本語",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>",
+      "zh": "日语",
+      "en": "Japanese"
+    },
+    {
+      "id": 36,
+      "start": 121.11,
+      "end": 124.59,
+      "ts": "02:01.110 -> 02:04.590",
+      "jp": "例えば3分のポッドキャストで",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby>3<ruby>分<rt>ふん</rt></ruby>のポッドキャストで",
+      "zh": "例如3分钟的播客",
+      "en": "For example, in a 3-minute podcast"
+    },
+    {
+      "id": 37,
+      "start": 124.59,
+      "end": 126.03,
+      "ts": "02:04.590 -> 02:06.030",
+      "jp": "疲れると思います",
+      "jp_html": "<ruby>疲れ<rt>つかれ</rt></ruby>ると<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "你觉得会累吧",
+      "en": "I think you will get tired."
+    },
+    {
+      "id": 38,
+      "start": 126.03,
+      "end": 132.83,
+      "ts": "02:06.030 -> 02:12.830",
+      "jp": "少しずつスタミナがついて",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby>ずつスタミナがついて",
+      "zh": "一点一点 stamina 增强了",
+      "en": "Little by little, stamina is building up."
+    },
+    {
+      "id": 39,
+      "start": 132.83,
+      "end": 135.91,
+      "ts": "02:12.830 -> 02:15.910",
+      "jp": "10分とか",
+      "jp_html": "10<ruby>分と<rt>ふんと</rt></ruby>か",
+      "zh": "10分或者",
+      "en": "10 points or so"
+    },
+    {
+      "id": 40,
+      "start": 135.91,
+      "end": 138.13,
+      "ts": "02:15.910 -> 02:18.130",
+      "jp": "20分のポッドキャストも",
+      "jp_html": "20<ruby>分<rt>ふん</rt></ruby>のポッドキャストも",
+      "zh": "20分钟的播客also",
+      "en": "A 20-minute podcast also"
+    },
+    {
+      "id": 41,
+      "start": 138.13,
+      "end": 139.39,
+      "ts": "02:18.130 -> 02:19.390",
+      "jp": "聞けるようになる",
+      "jp_html": "<ruby>聞け<rt>きけ</rt></ruby>るようになる",
+      "zh": "能听得到",
+      "en": "To be able to hear"
+    },
+    {
+      "id": 42,
+      "start": 139.39,
+      "end": 142.65,
+      "ts": "02:19.390 -> 02:22.650",
+      "jp": "僕の生徒さん",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>さん",
+      "zh": "我的学生",
+      "en": "My student"
+    },
+    {
+      "id": 43,
+      "start": 142.65,
+      "end": 145.95,
+      "ts": "02:22.650 -> 02:25.950",
+      "jp": "レッスンをしている生徒さんたちは",
+      "jp_html": "レッスンをしている<ruby>生徒<rt>せいと</rt></ruby>さんたちは",
+      "zh": "正在上课的学生们",
+      "en": "The students who are having lessons are"
+    },
+    {
+      "id": 44,
+      "start": 145.95,
+      "end": 147.81,
+      "ts": "02:25.950 -> 02:27.810",
+      "jp": "30分のレッスン",
+      "jp_html": "30<ruby>分<rt>ふん</rt></ruby>のレッスン",
+      "zh": "30分钟的课程",
+      "en": "30-minute lesson"
+    },
+    {
+      "id": 45,
+      "start": 147.81,
+      "end": 149.39,
+      "ts": "02:27.810 -> 02:29.390",
+      "jp": "45分のレッスン",
+      "jp_html": "45<ruby>分<rt>ふん</rt></ruby>のレッスン",
+      "zh": "45分钟的课程",
+      "en": "45-minute lesson"
+    },
+    {
+      "id": 46,
+      "start": 149.39,
+      "end": 151.25,
+      "ts": "02:29.390 -> 02:31.250",
+      "jp": "そして1時間のレッスンがあります",
+      "jp_html": "そして1<ruby>時間<rt>じかん</rt></ruby>のレッスンがあります",
+      "zh": "然后有一个小时的课程",
+      "en": "Then there is a one-hour lesson."
+    },
+    {
+      "id": 47,
+      "start": 151.25,
+      "end": 153.71,
+      "ts": "02:31.250 -> 02:33.710",
+      "jp": "最初はみんな",
+      "jp_html": "<ruby>最初<rt>さいしょ</rt></ruby>はみんな",
+      "zh": "最初大家",
+      "en": "At first, everyone"
+    },
+    {
+      "id": 48,
+      "start": 153.71,
+      "end": 157.59,
+      "ts": "02:33.710 -> 02:37.590",
+      "jp": "ちょっと1時間は長いかなと思うんですよね",
+      "jp_html": "ちょっと1<ruby>時間<rt>じかん</rt></ruby>は<ruby>長い<rt>ながい</rt></ruby>かなと<ruby>思う<rt>おもう</rt></ruby>んですよね",
+      "zh": "我觉得一个小时有点长呢",
+      "en": "I think an hour is a bit long, you know?"
+    },
+    {
+      "id": 49,
+      "start": 157.59,
+      "end": 161.43,
+      "ts": "02:37.590 -> 02:41.430",
+      "jp": "でも少しずつ慣れてくると",
+      "jp_html": "でも<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>慣れ<rt>なれ</rt></ruby>てくると",
+      "zh": "但是一点一点地就会习惯起来",
+      "en": "But gradually you get used to it."
+    },
+    {
+      "id": 50,
+      "start": 161.43,
+      "end": 164.71,
+      "ts": "02:41.430 -> 02:44.710",
+      "jp": "1時間でも大丈夫になってくる",
+      "jp_html": "1<ruby>時間<rt>じかん</rt></ruby>でも<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>になってくる",
+      "zh": "一个小时以后就会好起来",
+      "en": "It becomes okay after 1 hour."
+    },
+    {
+      "id": 51,
+      "start": 164.71,
+      "end": 166.15,
+      "ts": "02:44.710 -> 02:46.150",
+      "jp": "1時間ですよ",
+      "jp_html": "1<ruby>時間<rt>じかん</rt></ruby>ですよ",
+      "zh": "1小时哦",
+      "en": "It's one hour."
+    },
+    {
+      "id": 52,
+      "start": 166.15,
+      "end": 167.77,
+      "ts": "02:46.150 -> 02:47.770",
+      "jp": "日本語だけで",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>だけで",
+      "zh": "日语-only",
+      "en": "With Japanese only"
+    },
+    {
+      "id": 53,
+      "start": 167.77,
+      "end": 172.35,
+      "ts": "02:47.770 -> 02:52.350",
+      "jp": "日本語だけで1時間会話をするのはすごいですよね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>だけで1<ruby>時間<rt>じかん</rt></ruby><ruby>会話<rt>かいわ</rt></ruby>をするのはすごいですよね",
+      "zh": "用日语交谈一小时真是了不起呢",
+      "en": "It's amazing to have a one-hour conversation in Japanese only, isn't it?"
+    },
+    {
+      "id": 54,
+      "start": 172.35,
+      "end": 175.75,
+      "ts": "02:52.350 -> 02:55.750",
+      "jp": "でも大事ですこれは大事",
+      "jp_html": "でも<ruby>大事<rt>だいじ</rt></ruby>ですこれは<ruby>大事<rt>だいじ</rt></ruby>",
+      "zh": "但这很重要这是很重要",
+      "en": "But it is important this is important"
+    },
+    {
+      "id": 55,
+      "start": 175.75,
+      "end": 178.61,
+      "ts": "02:55.750 -> 02:58.610",
+      "jp": "なぜなら例えばですよ",
+      "jp_html": "なぜなら<ruby>例えば<rt>たとえば</rt></ruby>ですよ",
+      "zh": "比如，比如说",
+      "en": "For example, that's why"
+    },
+    {
+      "id": 56,
+      "start": 178.61,
+      "end": 183.45,
+      "ts": "02:58.610 -> 03:03.450",
+      "jp": "僕のある生徒さんは結婚しています",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>のある<ruby>生徒<rt>せいと</rt></ruby>さんは<ruby>結婚<rt>けっこん</rt></ruby>しています",
+      "zh": "我的某个学生已经结婚了。",
+      "en": "My student is married."
+    },
+    {
+      "id": 57,
+      "start": 183.45,
+      "end": 185.65,
+      "ts": "03:03.450 -> 03:05.650",
+      "jp": "日本人の奥さんがいます",
+      "jp_html": "<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>奥さん<rt>おくさん</rt></ruby>がいます",
+      "zh": "我的日本妻子",
+      "en": "I have a Japanese wife."
+    },
+    {
+      "id": 58,
+      "start": 185.65,
+      "end": 192.19,
+      "ts": "03:05.650 -> 03:12.190",
+      "jp": "奥さんの家族に会ったり奥さんの友達に会ったりすると",
+      "jp_html": "<ruby>奥さん<rt>おくさん</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会っ<rt>あっ</rt></ruby>たり<ruby>奥さん<rt>おくさん</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会っ<rt>あっ</rt></ruby>たりすると",
+      "zh": "与妻子的家人见面或与妻子的朋友见面时",
+      "en": "Meeting my wife's family or her friends"
+    },
+    {
+      "id": 59,
+      "start": 192.19,
+      "end": 194.83,
+      "ts": "03:12.190 -> 03:14.830",
+      "jp": "みんなで居酒屋に行ったりしますよね",
+      "jp_html": "みんなで<ruby>居酒屋<rt>いざかや</rt></ruby>に<ruby>行った<rt>いった</rt></ruby>りしますよね",
+      "zh": "大家一起去居酒屋吧？",
+      "en": "Don't we go out for drinks with everyone sometimes?"
+    },
+    {
+      "id": 60,
+      "start": 194.83,
+      "end": 199.89,
+      "ts": "03:14.830 -> 03:19.890",
+      "jp": "みんなでレストランに行ったりカフェに行ったり居酒屋に行ったりする",
+      "jp_html": "みんなでレストランに<ruby>行った<rt>いった</rt></ruby>りカフェに<ruby>行った<rt>いった</rt></ruby>り<ruby>居酒屋<rt>いざかや</rt></ruby>に<ruby>行った<rt>いった</rt></ruby>りする",
+      "zh": "大家一起出去吃饭，去咖啡店，或者去居酒屋",
+      "en": "We go out to restaurants or cafes or izakayas together."
+    },
+    {
+      "id": 61,
+      "start": 199.89,
+      "end": 208.09,
+      "ts": "03:19.890 -> 03:28.090",
+      "jp": "その時にやっぱり2時間とか3時間とか長い時は4時間とかね",
+      "jp_html": "その<ruby>時に<rt>ときに</rt></ruby>やっぱり2<ruby>時間<rt>じかん</rt></ruby>とか3<ruby>時間<rt>じかん</rt></ruby>とか<ruby>長い<rt>ながい</rt></ruby><ruby>時<rt>とき</rt></ruby>は4<ruby>時間<rt>じかん</rt></ruby>とかね",
+      "zh": "当时果然有时候会连续看2小时或者3小时，长的时候甚至会有4小时呢",
+      "en": "At that time, really, when it's long, it's 4 hours or so, like 2 or 3 hours."
+    },
+    {
+      "id": 62,
+      "start": 208.09,
+      "end": 211.65,
+      "ts": "03:28.090 -> 03:31.650",
+      "jp": "日本語だけで会話をしなければいけないですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>だけで<ruby>会話<rt>かいわ</rt></ruby>をしなければいけないですね",
+      "zh": "必须用日语进行对话吗？",
+      "en": "You need to have a conversation only in Japanese, right?"
+    },
+    {
+      "id": 63,
+      "start": 211.65,
+      "end": 216.17,
+      "ts": "03:31.650 -> 03:36.170",
+      "jp": "そのためには日本語のスタミナが必要です",
+      "jp_html": "そのためには<ruby>日本語<rt>にほんご</rt></ruby>のスタミナが<ruby>必要<rt>ひつよう</rt></ruby>です",
+      "zh": "因此，需要日语的 stamina",
+      "en": "For that, Japanese stamina is required."
+    },
+    {
+      "id": 64,
+      "start": 216.17,
+      "end": 218.75,
+      "ts": "03:36.170 -> 03:38.750",
+      "jp": "日本語の体力が必要なんですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>体力<rt>たいりょく</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なんですね",
+      "zh": "需要日语的体力呢",
+      "en": "You need Japanese physical strength, huh?"
+    },
+    {
+      "id": 65,
+      "start": 219.85,
+      "end": 223.35,
+      "ts": "03:39.850 -> 03:43.350",
+      "jp": "じゃあどうやって日本語のスタミナをつけるかというと",
+      "jp_html": "じゃあどうやって<ruby>日本語<rt>にほんご</rt></ruby>のスタミナをつけるかというと",
+      "zh": "那么要怎么增强日语的 stamina 呢？",
+      "en": "Then how do you build up your stamina for Japanese?"
+    },
+    {
+      "id": 66,
+      "start": 223.35,
+      "end": 227.95,
+      "ts": "03:43.350 -> 03:47.950",
+      "jp": "もちろん毎日毎日たくさん聞くということです",
+      "jp_html": "もちろん<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>聞く<rt>きく</rt></ruby>ということです",
+      "zh": "当然这意味着每天都要多听。",
+      "en": "Of course, it means hearing a lot every single day."
+    },
+    {
+      "id": 67,
+      "start": 227.95,
+      "end": 232.71,
+      "ts": "03:47.950 -> 03:52.710",
+      "jp": "日本語コンテッペをたくさん聞いてください",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペをたくさん<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "请多听日语歌曲",
+      "en": "Please listen to many Japanese songs."
+    },
+    {
+      "id": 68,
+      "start": 232.71,
+      "end": 234.29,
+      "ts": "03:52.710 -> 03:54.290",
+      "jp": "本当にたくさん聞いてください",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>にたくさん<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "真的要多听一下",
+      "en": "Please really listen a lot."
+    },
+    {
+      "id": 69,
+      "start": 234.29,
+      "end": 238.23,
+      "ts": "03:54.290 -> 03:58.230",
+      "jp": "1回2回3回もっともっと聞いてください",
+      "jp_html": "1<ruby>回<rt>かい</rt></ruby>2<ruby>回<rt>かい</rt></ruby>3<ruby>回<rt>かい</rt></ruby>もっともっと<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "1次2次3次请再听更多些",
+      "en": "1 time 2 times 3 times please ask more"
+    },
+    {
+      "id": 70,
+      "start": 238.23,
+      "end": 243.15,
+      "ts": "03:58.230 -> 04:03.150",
+      "jp": "毎日毎日5時間くらい聞いてもいいと思う",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎日<rt>まいにち</rt></ruby>5<ruby>時間<rt>じかん</rt></ruby>くらい<ruby>聞い<rt>きい</rt></ruby>てもいいと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "每天听几个小时也行，大约五个小时左右。",
+      "en": "I think it's okay to listen for about 5 hours every day."
+    },
+    {
+      "id": 71,
+      "start": 243.15,
+      "end": 245.19,
+      "ts": "04:03.150 -> 04:05.190",
+      "jp": "まあまあまあ",
+      "jp_html": "まあまあまあ",
+      "zh": "嘛嘛嘛",
+      "en": "Well well well"
+    },
+    {
+      "id": 72,
+      "start": 245.19,
+      "end": 249.97,
+      "ts": "04:05.190 -> 04:09.970",
+      "jp": "毎日5時間とか毎日4時間とか頑張ってください",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby>5<ruby>時間<rt>じかん</rt></ruby>とか<ruby>毎日<rt>まいにち</rt></ruby>4<ruby>時間<rt>じかん</rt></ruby>とか<ruby>頑張っ<rt>がんばっ</rt></ruby>てください",
+      "zh": "每天努力工作5小时或4小时吧",
+      "en": "Please try to work 5 hours a day or 4 hours a day every day."
+    },
+    {
+      "id": 73,
+      "start": 249.97,
+      "end": 253.13,
+      "ts": "04:09.970 -> 04:13.130",
+      "jp": "毎日たくさん日本語を聞けば",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>聞け<rt>きけ</rt></ruby>ば",
+      "zh": "每天多听些日语就会了",
+      "en": "If you listen to a lot of Japanese every day,"
+    },
+    {
+      "id": 74,
+      "start": 253.13,
+      "end": 256.05,
+      "ts": "04:13.130 -> 04:16.050",
+      "jp": "日本語を聞いても疲れなくなります",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>聞い<rt>きい</rt></ruby>ても<ruby>疲れ<rt>つかれ</rt></ruby>なくなります",
+      "zh": "听日语也不会感到疲劳",
+      "en": "Listening to Japanese will tire me out less."
+    },
+    {
+      "id": 75,
+      "start": 256.05,
+      "end": 258.99,
+      "ts": "04:16.050 -> 04:18.990",
+      "jp": "日本語を聞いても疲れなくなれば",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>聞い<rt>きい</rt></ruby>ても<ruby>疲れ<rt>つかれ</rt></ruby>なくなれば",
+      "zh": "听日语也不会感到疲倦了",
+      "en": "If you don't get tired from hearing Japanese anymore"
+    },
+    {
+      "id": 76,
+      "start": 258.99,
+      "end": 261.85,
+      "ts": "04:18.990 -> 04:21.850",
+      "jp": "日本語のスタミナがついたということ",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>のスタミナがついたということ",
+      "zh": "这意味着日语 stamina 增强了",
+      "en": "It means that Japanese stamina has been built up."
+    },
+    {
+      "id": 77,
+      "start": 261.85,
+      "end": 265.43,
+      "ts": "04:21.850 -> 04:25.430",
+      "jp": "日本語の体力があるということです",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>体力<rt>たいりょく</rt></ruby>があるということです",
+      "zh": "这意味着日语有体力。",
+      "en": "This means that Japanese physical strength exists."
+    },
+    {
+      "id": 78,
+      "start": 265.43,
+      "end": 267.87,
+      "ts": "04:25.430 -> 04:27.870",
+      "jp": "たくさん聞いてください",
+      "jp_html": "たくさん<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "请多听多问",
+      "en": "Please listen a lot."
+    },
+    {
+      "id": 79,
+      "start": 267.87,
+      "end": 269.43,
+      "ts": "04:27.870 -> 04:29.430",
+      "jp": "たくさんたくさん",
+      "jp_html": "たくさんたくさん",
+      "zh": "很多很多",
+      "en": "many many"
+    },
+    {
+      "id": 80,
+      "start": 269.43,
+      "end": 271.89,
+      "ts": "04:29.430 -> 04:31.890",
+      "jp": "なので最近ちょっとこう",
+      "jp_html": "なので<ruby>最近<rt>さいきん</rt></ruby>ちょっとこう",
+      "zh": "所以最近稍微这样",
+      "en": "So lately I've been kind of like"
+    },
+    {
+      "id": 81,
+      "start": 271.89,
+      "end": 273.45,
+      "ts": "04:31.890 -> 04:33.450",
+      "jp": "日本語コンテッペも",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペも",
+      "zh": "日语conteppe也",
+      "en": "Japanese context also"
+    },
+    {
+      "id": 82,
+      "start": 273.45,
+      "end": 275.01,
+      "ts": "04:33.450 -> 04:35.010",
+      "jp": "For Beginnersですね",
+      "jp_html": "For Beginnersですね",
+      "zh": "为初学者呢",
+      "en": "For beginners, right?"
+    },
+    {
+      "id": 83,
+      "start": 275.01,
+      "end": 276.75,
+      "ts": "04:35.010 -> 04:36.750",
+      "jp": "長い時もあるけど",
+      "jp_html": "<ruby>長い<rt>ながい</rt></ruby><ruby>時<rt>とき</rt></ruby>もあるけど",
+      "zh": "有时候时间会很长。",
+      "en": "Sometimes there are long times too."
+    },
+    {
+      "id": 84,
+      "start": 276.75,
+      "end": 278.13,
+      "ts": "04:36.750 -> 04:38.130",
+      "jp": "頑張って聞いてください",
+      "jp_html": "<ruby>頑張っ<rt>がんばっ</rt></ruby>て<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "请尽力听清楚",
+      "en": "Please try to listen carefully."
+    },
+    {
+      "id": 85,
+      "start": 278.13,
+      "end": 280.33,
+      "ts": "04:38.130 -> 04:40.330",
+      "jp": "今日は長くないですよ",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>長く<rt>ながく</rt></ruby>ないですよ",
+      "zh": "今天不需要待很久哦",
+      "en": "It's not going to be long today."
+    },
+    {
+      "id": 86,
+      "start": 280.33,
+      "end": 281.71,
+      "ts": "04:40.330 -> 04:41.710",
+      "jp": "今日はそろそろ終わります",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>そろそろ<ruby>終わり<rt>おわり</rt></ruby>ます",
+      "zh": "现在差不多该结束了",
+      "en": "It's time to wrap it up for today."
+    },
+    {
+      "id": 87,
+      "start": 281.71,
+      "end": 284.65,
+      "ts": "04:41.710 -> 04:44.650",
+      "jp": "理由は僕がお腹が空いたから",
+      "jp_html": "<ruby>理由<rt>りゆう</rt></ruby>は<ruby>僕<rt>ぼく</rt></ruby>がお<ruby>腹<rt>はら</rt></ruby>が<ruby>空い<rt>あい</rt></ruby>たから",
+      "zh": "原因是我觉得饿了",
+      "en": "The reason is that I am hungry."
+    },
+    {
+      "id": 88,
+      "start": 284.65,
+      "end": 287.25,
+      "ts": "04:44.650 -> 04:47.250",
+      "jp": "僕の体力が持ちません",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>体力<rt>たいりょく</rt></ruby>が<ruby>持ち<rt>もち</rt></ruby>ません",
+      "zh": "我的体力不支",
+      "en": "I can't keep up with my stamina."
+    },
+    {
+      "id": 89,
+      "start": 287.25,
+      "end": 289.91,
+      "ts": "04:47.250 -> 04:49.910",
+      "jp": "僕の体力がなくなってきました",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>体力<rt>たいりょく</rt></ruby>がなくなってきました",
+      "zh": "我的体力下降了",
+      "en": "My strength is fading."
+    },
+    {
+      "id": 90,
+      "start": 289.91,
+      "end": 293.03,
+      "ts": "04:49.910 -> 04:53.030",
+      "jp": "僕がスタミナをつけなければいけない",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>がスタミナをつけなければいけない",
+      "zh": "我需要增强体力",
+      "en": "I need to build up my stamina."
+    },
+    {
+      "id": 91,
+      "start": 293.03,
+      "end": 295.51,
+      "ts": "04:53.030 -> 04:55.510",
+      "jp": "さて何を食べようかな",
+      "jp_html": "さて<ruby>何を<rt>なにを</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ようかな",
+      "zh": "那么吃什么呢",
+      "en": "Now what should I eat?"
+    },
+    {
+      "id": 92,
+      "start": 295.51,
+      "end": 297.25,
+      "ts": "04:55.510 -> 04:57.250",
+      "jp": "何がいいですかね",
+      "jp_html": "<ruby>何<rt>なに</rt></ruby>がいいですかね",
+      "zh": "你觉得哪样好呢",
+      "en": "What is good, huh?"
+    },
+    {
+      "id": 93,
+      "start": 297.25,
+      "end": 300.97,
+      "ts": "04:57.250 -> 05:00.970",
+      "jp": "スタミナがつく食べ物といえば何ですか",
+      "jp_html": "スタミナがつく<ruby>食べ物<rt>たべもの</rt></ruby>といえば<ruby>何で<rt>なんで</rt></ruby>すか",
+      "zh": "说起能增强体力的食物，有哪些？",
+      "en": "What foods are known for building stamina?"
+    },
+    {
+      "id": 94,
+      "start": 300.97,
+      "end": 304.25,
+      "ts": "05:00.970 -> 05:04.250",
+      "jp": "やっぱり肉かな",
+      "jp_html": "やっぱり<ruby>肉<rt>にく</rt></ruby>かな",
+      "zh": "果然可能是肉类吧",
+      "en": "Still, it's probably meat, right?"
+    },
+    {
+      "id": 95,
+      "start": 304.25,
+      "end": 307.29,
+      "ts": "05:04.250 -> 05:07.290",
+      "jp": "それとも魚かな",
+      "jp_html": "それとも<ruby>魚<rt>さかな</rt></ruby>かな",
+      "zh": "那 maybe 是 鱼 呢",
+      "en": "Or maybe it's a fish?"
+    },
+    {
+      "id": 96,
+      "start": 307.29,
+      "end": 311.17,
+      "ts": "05:07.290 -> 05:11.170",
+      "jp": "卵も悪くないね",
+      "jp_html": "<ruby>卵<rt>たまご</rt></ruby>も<ruby>悪く<rt>わるく</rt></ruby>ないね",
+      "zh": "鸡蛋也不错呢",
+      "en": "Eggs aren't bad either."
+    },
+    {
+      "id": 97,
+      "start": 311.17,
+      "end": 314.13,
+      "ts": "05:11.170 -> 05:14.130",
+      "jp": "プロテインが必要ですよね",
+      "jp_html": "プロテインが<ruby>必要<rt>ひつよう</rt></ruby>ですよね",
+      "zh": "蛋白质是需要的吧",
+      "en": "You need protein, right?"
+    },
+    {
+      "id": 98,
+      "start": 314.13,
+      "end": 315.07,
+      "ts": "05:14.130 -> 05:15.070",
+      "jp": "タンパク質",
+      "jp_html": "タンパク<ruby>質<rt>しつ</rt></ruby>",
+      "zh": "蛋白质",
+      "en": "protein"
+    },
+    {
+      "id": 99,
+      "start": 315.07,
+      "end": 316.63,
+      "ts": "05:15.070 -> 05:16.630",
+      "jp": "タンパク質が必要",
+      "jp_html": "タンパク<ruby>質<rt>しつ</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>",
+      "zh": "蛋白质是必需的",
+      "en": "Protein is needed."
+    },
+    {
+      "id": 100,
+      "start": 316.63,
+      "end": 318.07,
+      "ts": "05:16.630 -> 05:18.070",
+      "jp": "納豆もいいね",
+      "jp_html": "<ruby>納豆<rt>なっとう</rt></ruby>もいいね",
+      "zh": "纳豆也不错",
+      "en": "I like natto too."
+    },
+    {
+      "id": 101,
+      "start": 318.07,
+      "end": 320.47,
+      "ts": "05:18.070 -> 05:20.470",
+      "jp": "納豆と卵",
+      "jp_html": "<ruby>納豆<rt>なっとう</rt></ruby>と<ruby>卵<rt>たまご</rt></ruby>",
+      "zh": "纳豆和鸡蛋",
+      "en": "Natto and egg"
+    },
+    {
+      "id": 102,
+      "start": 320.47,
+      "end": 321.37,
+      "ts": "05:20.470 -> 05:21.370",
+      "jp": "豆腐",
+      "jp_html": "<ruby>豆腐<rt>とうふ</rt></ruby>",
+      "zh": "豆腐",
+      "en": "tofu"
+    },
+    {
+      "id": 103,
+      "start": 321.37,
+      "end": 323.17,
+      "ts": "05:21.370 -> 05:23.170",
+      "jp": "そういうのもいいですよね",
+      "jp_html": "そういうのもいいですよね",
+      "zh": "这样的也很好吧",
+      "en": "That's okay too, right?"
+    },
+    {
+      "id": 104,
+      "start": 323.17,
+      "end": 326.23,
+      "ts": "05:23.170 -> 05:26.230",
+      "jp": "でも今日は何かな",
+      "jp_html": "でも<ruby>今日は<rt>こんにちは</rt></ruby><ruby>何か<rt>なにか</rt></ruby>な",
+      "zh": "但是今天是什么呀",
+      "en": "But what is today?"
+    },
+    {
+      "id": 105,
+      "start": 326.23,
+      "end": 327.09,
+      "ts": "05:26.230 -> 05:27.090",
+      "jp": "今日は",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>",
+      "zh": "今天",
+      "en": "Today"
+    },
+    {
+      "id": 106,
+      "start": 327.09,
+      "end": 331.92,
+      "ts": "05:27.090 -> 05:31.920",
+      "jp": "魚かな",
+      "jp_html": "<ruby>魚<rt>さかな</rt></ruby>かな",
+      "zh": "鱼啊",
+      "en": "A fish, perhaps?"
+    },
+    {
+      "id": 107,
+      "start": 331.92,
+      "end": 334.0,
+      "ts": "05:31.920 -> 05:34.000",
+      "jp": "魚にしよう",
+      "jp_html": "<ruby>魚<rt>さかな</rt></ruby>にしよう",
+      "zh": "拿来做鱼吧",
+      "en": "Let's make it into fish."
+    },
+    {
+      "id": 108,
+      "start": 334.0,
+      "end": 337.46,
+      "ts": "05:34.000 -> 05:37.460",
+      "jp": "サーモンか何か食べますかね",
+      "jp_html": "サーモンか<ruby>何か<rt>なにか</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ますかね",
+      "zh": "吃三文鱼还是别的东西呢",
+      "en": "Do you want to eat salmon or something?"
+    },
+    {
+      "id": 109,
+      "start": 337.46,
+      "end": 338.96,
+      "ts": "05:37.460 -> 05:38.960",
+      "jp": "サーモンはいいですね",
+      "jp_html": "サーモンはいいですね",
+      "zh": "三文鱼不错呢",
+      "en": "Salmon sounds good."
+    },
+    {
+      "id": 110,
+      "start": 338.96,
+      "end": 341.1,
+      "ts": "05:38.960 -> 05:41.100",
+      "jp": "パワーが出てきますね",
+      "jp_html": "パワーが<ruby>出て<rt>でて</rt></ruby>きますね",
+      "zh": "感觉更有动力了呢",
+      "en": "It's getting more power."
+    },
+    {
+      "id": 111,
+      "start": 341.1,
+      "end": 342.88,
+      "ts": "05:41.100 -> 05:42.880",
+      "jp": "頭にもいい",
+      "jp_html": "<ruby>頭<rt>あたま</rt></ruby>にもいい",
+      "zh": "对头也有好处",
+      "en": "Good for the head"
+    },
+    {
+      "id": 112,
+      "start": 342.88,
+      "end": 346.08,
+      "ts": "05:42.880 -> 05:46.080",
+      "jp": "頭も良くなるらしいですね",
+      "jp_html": "<ruby>頭<rt>あたま</rt></ruby>も<ruby>良く<rt>よく</rt></ruby>なるらしいですね",
+      "zh": "据说头也会变好呢",
+      "en": "It seems that it also makes your head better."
+    },
+    {
+      "id": 113,
+      "start": 346.08,
+      "end": 348.08,
+      "ts": "05:46.080 -> 05:48.080",
+      "jp": "というか",
+      "jp_html": "というか",
+      "zh": "也就是说",
+      "en": "Well, actually"
+    },
+    {
+      "id": 114,
+      "start": 348.08,
+      "end": 349.18,
+      "ts": "05:48.080 -> 05:49.180",
+      "jp": "声は",
+      "jp_html": "<ruby>声<rt>こえ</rt></ruby>は",
+      "zh": "声音是",
+      "en": "The sound is"
+    },
+    {
+      "id": 115,
+      "start": 349.18,
+      "end": 350.36,
+      "ts": "05:49.180 -> 05:50.360",
+      "jp": "お腹が空いた",
+      "jp_html": "お<ruby>腹<rt>はら</rt></ruby>が<ruby>空い<rt>あい</rt></ruby>た",
+      "zh": "肚子饿了",
+      "en": "I'm hungry"
+    },
+    {
+      "id": 116,
+      "start": 350.36,
+      "end": 352.66,
+      "ts": "05:50.360 -> 05:52.660",
+      "jp": "じゃあ僕は食べます",
+      "jp_html": "じゃあ<ruby>僕は<rt>ぼくは</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ます",
+      "zh": "那我吃了",
+      "en": "Then I will eat."
+    },
+    {
+      "id": 117,
+      "start": 352.66,
+      "end": 353.82,
+      "ts": "05:52.660 -> 05:53.820",
+      "jp": "皆さんは勉強",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>は<ruby>勉強<rt>べんきょう</rt></ruby>",
+      "zh": "你们学习了",
+      "en": "Everyone is studying."
+    },
+    {
+      "id": 118,
+      "start": 353.82,
+      "end": 355.38,
+      "ts": "05:53.820 -> 05:55.380",
+      "jp": "頑張ってまたね",
+      "jp_html": "<ruby>頑張っ<rt>がんばっ</rt></ruby>てまたね",
+      "zh": "加油，下次见",
+      "en": "Keep it up, see you later"
+    }
+  ]
+}

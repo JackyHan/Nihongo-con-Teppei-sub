@@ -1,0 +1,1434 @@
+{
+  "id": "1626",
+  "title": "#1626「僕が若かった頃について！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1626.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1626.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/06/1626%e3%80%8c%e5%83%95%e3%81%8c%e8%8b%a5%e3%81%8b%e3%81%a3%e3%81%9f%e9%a0%83%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.33,
+      "end": 2.51,
+      "ts": "00:01.330 -> 00:02.510",
+      "jp": "借金",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>",
+      "zh": "借钱",
+      "en": "Debt"
+    },
+    {
+      "id": 1,
+      "start": 2.51,
+      "end": 7.25,
+      "ts": "00:02.510 -> 00:07.250",
+      "jp": "今日は僕が若かった頃について",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>が<ruby>若か<rt>わかか</rt></ruby>った<ruby>頃に<rt>ごろに</rt></ruby>ついて",
+      "zh": "我年轻的时候的事情",
+      "en": "Today I will talk about when I was young."
+    },
+    {
+      "id": 2,
+      "start": 7.25,
+      "end": 10.25,
+      "ts": "00:07.250 -> 00:10.250",
+      "jp": "はい皆さん元気ですか",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "大家好，你们好吗？",
+      "en": "Hi everyone, are you all okay?"
+    },
+    {
+      "id": 3,
+      "start": 10.25,
+      "end": 11.43,
+      "ts": "00:10.250 -> 00:11.430",
+      "jp": "あの",
+      "jp_html": "あの",
+      "zh": "那个",
+      "en": "That"
+    },
+    {
+      "id": 4,
+      "start": 11.43,
+      "end": 17.07,
+      "ts": "00:11.430 -> 00:17.070",
+      "jp": "さっきスーパーに行ってきました",
+      "jp_html": "さっきスーパーに<ruby>行って<rt>いって</rt></ruby>きました",
+      "zh": "刚才我去超市了",
+      "en": "I went to the supermarket just now."
+    },
+    {
+      "id": 5,
+      "start": 17.07,
+      "end": 20.05,
+      "ts": "00:17.070 -> 00:20.050",
+      "jp": "今日は木曜日の",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>木曜日<rt>もくようび</rt></ruby>の",
+      "zh": "今天是星期四",
+      "en": "Today is Thursday."
+    },
+    {
+      "id": 6,
+      "start": 20.05,
+      "end": 22.67,
+      "ts": "00:20.050 -> 00:22.670",
+      "jp": "昼ですね",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>ですね",
+      "zh": "这是白天吧",
+      "en": "It's noon."
+    },
+    {
+      "id": 7,
+      "start": 22.67,
+      "end": 26.51,
+      "ts": "00:22.670 -> 00:26.510",
+      "jp": "近所のスーパーですね",
+      "jp_html": "<ruby>近所<rt>きんじょ</rt></ruby>のスーパーですね",
+      "zh": "附近的超市呢",
+      "en": "The nearby supermarket, right?"
+    },
+    {
+      "id": 8,
+      "start": 26.51,
+      "end": 29.59,
+      "ts": "00:26.510 -> 00:29.590",
+      "jp": "お客さんが全然いなかったですね",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>全然<rt>ぜんぜん</rt></ruby>いなかったですね",
+      "zh": "客人完全没来啊",
+      "en": "There were completely no customers, huh?"
+    },
+    {
+      "id": 9,
+      "start": 29.59,
+      "end": 33.91,
+      "ts": "00:29.590 -> 00:33.910",
+      "jp": "理由は多分今昼ご飯の時間だから",
+      "jp_html": "<ruby>理由<rt>りゆう</rt></ruby>は<ruby>多分<rt>たぶん</rt></ruby><ruby>今<rt>いま</rt></ruby><ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>だから",
+      "zh": "大概是现在是午餐时间吧",
+      "en": "Probably because it's lunchtime now."
+    },
+    {
+      "id": 10,
+      "start": 33.91,
+      "end": 39.69,
+      "ts": "00:33.910 -> 00:39.690",
+      "jp": "たくさんの人は昼ご飯を家で食べたり",
+      "jp_html": "たくさんの<ruby>人<rt>にん</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を<ruby>家<rt>いえ</rt></ruby>で<ruby>食べた<rt>たべた</rt></ruby>り",
+      "zh": "很多人在家中吃午餐",
+      "en": "Many people eat lunch at home."
+    },
+    {
+      "id": 11,
+      "start": 39.69,
+      "end": 44.97,
+      "ts": "00:39.690 -> 00:44.970",
+      "jp": "あとは仕事に行ってたり学校に行ってたりですよね",
+      "jp_html": "あとは<ruby>仕事<rt>しごと</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>たり<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>たりですよね",
+      "zh": "不是在上班就是在上学对吧",
+      "en": "After that, you're going to work or school, right?"
+    },
+    {
+      "id": 12,
+      "start": 44.97,
+      "end": 46.23,
+      "ts": "00:44.970 -> 00:46.230",
+      "jp": "木曜日だからね",
+      "jp_html": "<ruby>木曜日<rt>もくようび</rt></ruby>だからね",
+      "zh": "因为是星期四",
+      "en": "It's Thursday, you know?"
+    },
+    {
+      "id": 13,
+      "start": 46.23,
+      "end": 50.13,
+      "ts": "00:46.230 -> 00:50.130",
+      "jp": "木曜日の12時ぐらいですからね",
+      "jp_html": "<ruby>木曜日<rt>もくようび</rt></ruby>の12<ruby>時<rt>とき</rt></ruby>ぐらいですからね",
+      "zh": "那是星期四大约中午12点左右吧",
+      "en": "It's around 12 o'clock on Thursday, right?"
+    },
+    {
+      "id": 14,
+      "start": 50.13,
+      "end": 54.81,
+      "ts": "00:50.130 -> 00:54.810",
+      "jp": "僕の近所は住宅街ですよね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>近所<rt>きんじょ</rt></ruby>は<ruby>住宅街<rt>じゅうたくがい</rt></ruby>ですよね",
+      "zh": "我的附近是住宅区吧？",
+      "en": "My neighborhood is a residential area, right?"
+    },
+    {
+      "id": 15,
+      "start": 54.81,
+      "end": 58.33,
+      "ts": "00:54.810 -> 00:58.330",
+      "jp": "住宅街家がたくさんあるエリアなので",
+      "jp_html": "<ruby>住宅街<rt>じゅうたくがい</rt></ruby><ruby>家<rt>いえ</rt></ruby>がたくさんあるエリアなので",
+      "zh": "这是一个有很多住宅街区的区域",
+      "en": "This is an area where many residential houses can be found."
+    },
+    {
+      "id": 16,
+      "start": 58.33,
+      "end": 61.77,
+      "ts": "00:58.330 -> 01:01.770",
+      "jp": "働いてる人はいないですね",
+      "jp_html": "<ruby>働い<rt>はたらい</rt></ruby>てる<ruby>人<rt>にん</rt></ruby>はいないですね",
+      "zh": "看来没有人在工作。",
+      "en": "There don't seem to be any working people."
+    },
+    {
+      "id": 17,
+      "start": 61.77,
+      "end": 66.17,
+      "ts": "01:01.770 -> 01:06.170",
+      "jp": "スーパーに小さいスーパーに行ったんですけど",
+      "jp_html": "スーパーに<ruby>小さい<rt>ちーさい</rt></ruby>スーパーに<ruby>行った<rt>いった</rt></ruby>んですけど",
+      "zh": "我去了一家小型超市",
+      "en": "I went to a small supermarket in the big supermarket."
+    },
+    {
+      "id": 18,
+      "start": 66.17,
+      "end": 67.75,
+      "ts": "01:06.170 -> 01:07.750",
+      "jp": "お客さんはほとんどいなかった",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんはほとんどいなかった",
+      "zh": "顾客几乎都没有了",
+      "en": "There were almost no customers."
+    },
+    {
+      "id": 19,
+      "start": 67.75,
+      "end": 74.03,
+      "ts": "01:07.750 -> 01:14.030",
+      "jp": "レジですねレジで仕事をしてる人が2人いました",
+      "jp_html": "レジですねレジで<ruby>仕事<rt>しごと</rt></ruby>をしてる<ruby>人<rt>にん</rt></ruby>が2<ruby>人<rt>にん</rt></ruby>いました",
+      "zh": "收银台呢？收银台有两个人在工作。",
+      "en": "It's the cash register area where there were two people working at the cash registers."
+    },
+    {
+      "id": 20,
+      "start": 74.03,
+      "end": 78.53,
+      "ts": "01:14.030 -> 01:18.530",
+      "jp": "両方とも50歳ぐらいかな",
+      "jp_html": "<ruby>両方<rt>りょうほう</rt></ruby>とも50<ruby>歳<rt>とし</rt></ruby>ぐらいかな",
+      "zh": "两个都大概五十岁左右吧",
+      "en": "Both are around 50 years old, I guess."
+    },
+    {
+      "id": 21,
+      "start": 78.53,
+      "end": 83.73,
+      "ts": "01:18.530 -> 01:23.730",
+      "jp": "50歳ぐらいの女の人ですよね",
+      "jp_html": "50<ruby>歳<rt>とし</rt></ruby>ぐらいの<ruby>女の人<rt>おんなのひと</rt></ruby>ですよね",
+      "zh": "那是一位五十岁左右的女士吧？",
+      "en": "Is she a woman around 50 years old?"
+    },
+    {
+      "id": 22,
+      "start": 83.73,
+      "end": 87.59,
+      "ts": "01:23.730 -> 01:27.590",
+      "jp": "ぼーっとしてましたねその人たちは",
+      "jp_html": "ぼーっとしてましたねその<ruby>人<rt>にん</rt></ruby>たちは",
+      "zh": "他们似乎在发呆吧",
+      "en": "They were just zoning out, I suppose."
+    },
+    {
+      "id": 23,
+      "start": 87.59,
+      "end": 89.21,
+      "ts": "01:27.590 -> 01:29.210",
+      "jp": "ぼーっとしてた",
+      "jp_html": "ぼーっとしてた",
+      "zh": "愣神了",
+      "en": "I was zoning out."
+    },
+    {
+      "id": 24,
+      "start": 89.21,
+      "end": 91.99,
+      "ts": "01:29.210 -> 01:31.990",
+      "jp": "仕事がないからね",
+      "jp_html": "<ruby>仕事<rt>しごと</rt></ruby>がないからね",
+      "zh": "因为没有工作呢",
+      "en": "Because I don't have any work."
+    },
+    {
+      "id": 25,
+      "start": 91.99,
+      "end": 94.27,
+      "ts": "01:31.990 -> 01:34.270",
+      "jp": "レジで",
+      "jp_html": "レジで",
+      "zh": "收银台",
+      "en": "At the cash register"
+    },
+    {
+      "id": 26,
+      "start": 94.27,
+      "end": 96.49,
+      "ts": "01:34.270 -> 01:36.490",
+      "jp": "ぼーっとしてました",
+      "jp_html": "ぼーっとしてました",
+      "zh": "恍恍惚惚的",
+      "en": "I was zoning out."
+    },
+    {
+      "id": 27,
+      "start": 96.49,
+      "end": 99.33,
+      "ts": "01:36.490 -> 01:39.330",
+      "jp": "何もしないってことね",
+      "jp_html": "<ruby>何も<rt>なにも</rt></ruby>しないってことね",
+      "zh": "不做事的意思吧",
+      "en": "That's saying you're not doing anything, right?"
+    },
+    {
+      "id": 28,
+      "start": 99.33,
+      "end": 100.53,
+      "ts": "01:39.330 -> 01:40.530",
+      "jp": "ぼーっとするっていうの",
+      "jp_html": "ぼーっとするっていうの",
+      "zh": "发呆是什么意思",
+      "en": "To zone out"
+    },
+    {
+      "id": 29,
+      "start": 100.53,
+      "end": 102.37,
+      "ts": "01:40.530 -> 01:42.370",
+      "jp": "ちょっと考えるような",
+      "jp_html": "ちょっと<ruby>考え<rt>かんがえ</rt></ruby>るような",
+      "zh": "稍微思考一下",
+      "en": "A little thought-provoking"
+    },
+    {
+      "id": 30,
+      "start": 102.37,
+      "end": 103.45,
+      "ts": "01:42.370 -> 01:43.450",
+      "jp": "考えないような",
+      "jp_html": "<ruby>考え<rt>かんがえ</rt></ruby>ないような",
+      "zh": "不假思索地",
+      "en": "Without thinking"
+    },
+    {
+      "id": 31,
+      "start": 103.45,
+      "end": 104.85,
+      "ts": "01:43.450 -> 01:44.850",
+      "jp": "そんな顔をして",
+      "jp_html": "そんな<ruby>顔<rt>かお</rt></ruby>をして",
+      "zh": "那样一副表情",
+      "en": "Making that face"
+    },
+    {
+      "id": 32,
+      "start": 104.85,
+      "end": 109.11,
+      "ts": "01:44.850 -> 01:49.110",
+      "jp": "僕はちょっと思い出しましたね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>ちょっと<ruby>思い出し<rt>おもいだし</rt></ruby>ましたね",
+      "zh": "我稍微想起了些事情呢",
+      "en": "I kinda remembered something, though."
+    },
+    {
+      "id": 33,
+      "start": 109.11,
+      "end": 112.29,
+      "ts": "01:49.110 -> 01:52.290",
+      "jp": "僕はちょっと買い物をして",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>ちょっと<ruby>買い物<rt>かいもの</rt></ruby>をして",
+      "zh": "我出去稍微买些东西",
+      "en": "I went out to do some shopping."
+    },
+    {
+      "id": 34,
+      "start": 112.29,
+      "end": 114.95,
+      "ts": "01:52.290 -> 01:54.950",
+      "jp": "それからまた歩きながら",
+      "jp_html": "それからまた<ruby>歩き<rt>あるき</rt></ruby>ながら",
+      "zh": "然后又一边走一边",
+      "en": "Then walked again"
+    },
+    {
+      "id": 35,
+      "start": 114.95,
+      "end": 116.85,
+      "ts": "01:54.950 -> 01:56.850",
+      "jp": "家に帰ってきたんですけど",
+      "jp_html": "<ruby>家<rt>いえ</rt></ruby>に<ruby>帰っ<rt>かえっ</rt></ruby>てきたんですけど",
+      "zh": "我回家了",
+      "en": "I came home but"
+    },
+    {
+      "id": 36,
+      "start": 116.85,
+      "end": 119.55,
+      "ts": "01:56.850 -> 01:59.550",
+      "jp": "まあいろいろ思い出しました",
+      "jp_html": "まあいろいろ<ruby>思い出し<rt>おもいだし</rt></ruby>ました",
+      "zh": "嗯，勾起了许多回忆",
+      "en": "Well, I recalled many things."
+    },
+    {
+      "id": 37,
+      "start": 119.55,
+      "end": 123.03,
+      "ts": "01:59.550 -> 02:03.030",
+      "jp": "僕が若い頃のこと",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>頃の<rt>ごろの</rt></ruby>こと",
+      "zh": "我年轻的时候的事情",
+      "en": "The things from when I was young."
+    },
+    {
+      "id": 38,
+      "start": 123.03,
+      "end": 125.21,
+      "ts": "02:03.030 -> 02:05.210",
+      "jp": "僕が若い時",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>",
+      "zh": "我年轻的时候",
+      "en": "When I was young"
+    },
+    {
+      "id": 39,
+      "start": 125.21,
+      "end": 128.11,
+      "ts": "02:05.210 -> 02:08.110",
+      "jp": "まあ今でもまあまあ若いですけど",
+      "jp_html": "まあ<ruby>今<rt>いま</rt></ruby>でもまあまあ<ruby>若い<rt>わかい</rt></ruby>ですけど",
+      "zh": "虽说现在还算年轻",
+      "en": "Well, he's still pretty young, you know."
+    },
+    {
+      "id": 40,
+      "start": 128.11,
+      "end": 129.71,
+      "ts": "02:08.110 -> 02:09.710",
+      "jp": "まあ今は45歳",
+      "jp_html": "まあ<ruby>今<rt>いま</rt></ruby>は45<ruby>歳<rt>とし</rt></ruby>",
+      "zh": "现在我45岁",
+      "en": "Well, I am currently 45 years old."
+    },
+    {
+      "id": 41,
+      "start": 129.71,
+      "end": 135.21,
+      "ts": "02:09.710 -> 02:15.210",
+      "jp": "僕が18歳19歳ぐらいの時かな",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が18<ruby>歳<rt>とし</rt></ruby>19<ruby>歳<rt>とし</rt></ruby>ぐらいの<ruby>時<rt>とき</rt></ruby>かな",
+      "zh": "我大概在18岁19岁的时候吧",
+      "en": "When I was about 18 or 19 years old."
+    },
+    {
+      "id": 42,
+      "start": 135.21,
+      "end": 138.69,
+      "ts": "02:15.210 -> 02:18.690",
+      "jp": "コンビニでアルバイトをしてました",
+      "jp_html": "コンビニでアルバイトをしてました",
+      "zh": "我在便利店打工",
+      "en": "I worked as an part-time job at a convenience store."
+    },
+    {
+      "id": 43,
+      "start": 138.69,
+      "end": 143.45,
+      "ts": "02:18.690 -> 02:23.450",
+      "jp": "で僕がコンビニでアルバイトをしてた",
+      "jp_html": "で<ruby>僕<rt>ぼく</rt></ruby>がコンビニでアルバイトをしてた",
+      "zh": "我在便利店打工",
+      "en": "So I worked as a part-time job at a convenience store."
+    },
+    {
+      "id": 44,
+      "start": 143.45,
+      "end": 146.19,
+      "ts": "02:23.450 -> 02:26.190",
+      "jp": "まあ大学生の時ね",
+      "jp_html": "まあ<ruby>大学生<rt>だいがくせい</rt></ruby>の<ruby>時ね<rt>ときね</rt></ruby>",
+      "zh": "大概是在大学的时候吧",
+      "en": "Well, in college, you know?"
+    },
+    {
+      "id": 45,
+      "start": 146.19,
+      "end": 150.97,
+      "ts": "02:26.190 -> 02:30.970",
+      "jp": "そのコンビニは住宅街にあるんですよ",
+      "jp_html": "そのコンビニは<ruby>住宅街<rt>じゅうたくがい</rt></ruby>にあるんですよ",
+      "zh": "那个便利店是在住宅区里。",
+      "en": "That convenience store is in the residential area."
+    },
+    {
+      "id": 46,
+      "start": 150.97,
+      "end": 152.31,
+      "ts": "02:30.970 -> 02:32.310",
+      "jp": "駅の近くじゃない",
+      "jp_html": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>じゃない",
+      "zh": "不在附近",
+      "en": "It's not near the station."
+    },
+    {
+      "id": 47,
+      "start": 152.31,
+      "end": 158.09,
+      "ts": "02:32.310 -> 02:38.090",
+      "jp": "僕のワンルームアパートから近いところ",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>のワンルームアパートから<ruby>近い<rt>ちかい</rt></ruby>ところ",
+      "zh": "从我的一室公寓附近",
+      "en": "The place near my one-room apartment"
+    },
+    {
+      "id": 48,
+      "start": 158.09,
+      "end": 163.71,
+      "ts": "02:38.090 -> 02:43.710",
+      "jp": "コンビニのピークは",
+      "jp_html": "コンビニのピークは",
+      "zh": "便利店的高峰是",
+      "en": "The peak time for convenience stores is"
+    },
+    {
+      "id": 49,
+      "start": 163.71,
+      "end": 165.71,
+      "ts": "02:43.710 -> 02:45.710",
+      "jp": "一番忙しい時間は",
+      "jp_html": "<ruby>一番<rt>いちばん</rt></ruby><ruby>忙しい<rt>いそがしい</rt></ruby><ruby>時間<rt>じかん</rt></ruby>は",
+      "zh": "最忙的时间是",
+      "en": "The busiest time is"
+    },
+    {
+      "id": 50,
+      "start": 165.71,
+      "end": 169.29,
+      "ts": "02:45.710 -> 02:49.290",
+      "jp": "朝と朝7時とか",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby>と<ruby>朝<rt>あさ</rt></ruby>7<ruby>時<rt>とき</rt></ruby>とか",
+      "zh": "早朝和早上7点左右",
+      "en": "Morning and morning at 7 o'clock or so"
+    },
+    {
+      "id": 51,
+      "start": 169.29,
+      "end": 172.27,
+      "ts": "02:49.290 -> 02:52.270",
+      "jp": "8時ぐらいかな",
+      "jp_html": "8<ruby>時<rt>とき</rt></ruby>ぐらいかな",
+      "zh": "大概8点左右吧",
+      "en": "Around 8 o'clock, I think."
+    },
+    {
+      "id": 52,
+      "start": 172.27,
+      "end": 176.09,
+      "ts": "02:52.270 -> 02:56.090",
+      "jp": "仕事に行く前に",
+      "jp_html": "<ruby>仕事<rt>しごと</rt></ruby>に<ruby>行く<rt>いく</rt></ruby><ruby>前<rt>まえ</rt></ruby>に",
+      "zh": "在去上班之前",
+      "en": "Before going to work"
+    },
+    {
+      "id": 53,
+      "start": 176.09,
+      "end": 180.17,
+      "ts": "02:56.090 -> 03:00.170",
+      "jp": "なんかパンを買ったり飲み物を買ったり",
+      "jp_html": "なんかパンを<ruby>買っ<rt>かっ</rt></ruby>たり<ruby>飲み物<rt>のみもの</rt></ruby>を<ruby>買っ<rt>かっ</rt></ruby>たり",
+      "zh": "买了一些面包，还买了些饮料",
+      "en": "I bought some bread and drinks."
+    },
+    {
+      "id": 54,
+      "start": 180.17,
+      "end": 181.95,
+      "ts": "03:00.170 -> 03:01.950",
+      "jp": "そういう人が多いですよね",
+      "jp_html": "そういう<ruby>人<rt>にん</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>ですよね",
+      "zh": "确实有很多人是这样的吧",
+      "en": "Isn't that true for many people?"
+    },
+    {
+      "id": 55,
+      "start": 181.95,
+      "end": 184.19,
+      "ts": "03:01.950 -> 03:04.190",
+      "jp": "学校に行く前とか",
+      "jp_html": "<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行く<rt>いく</rt></ruby><ruby>前<rt>まえ</rt></ruby>とか",
+      "zh": "去学校之前",
+      "en": "Before going to school"
+    },
+    {
+      "id": 56,
+      "start": 184.19,
+      "end": 187.71,
+      "ts": "03:04.190 -> 03:07.710",
+      "jp": "でその後はまあ夜ですね",
+      "jp_html": "でその<ruby>後<rt>のち</rt></ruby>はまあ<ruby>夜<rt>よる</rt></ruby>ですね",
+      "zh": "然后就是晚上了",
+      "en": "And then it's night time anyway."
+    },
+    {
+      "id": 57,
+      "start": 187.71,
+      "end": 193.31,
+      "ts": "03:07.710 -> 03:13.310",
+      "jp": "夜7時8時9時ぐらいかな10時",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>7<ruby>時<rt>とき</rt></ruby>8<ruby>時<rt>とき</rt></ruby>9<ruby>時<rt>とき</rt></ruby>ぐらいかな10<ruby>時<rt>とき</rt></ruby>",
+      "zh": "大概是晚上7点8点9点之间吧10点",
+      "en": "Around 7, 8, or 9 PM, I guess 10 PM."
+    },
+    {
+      "id": 58,
+      "start": 193.31,
+      "end": 196.67,
+      "ts": "03:13.310 -> 03:16.670",
+      "jp": "夜ですね夜が忙しいです",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>ですね<ruby>夜<rt>よる</rt></ruby>が<ruby>忙しい<rt>いそがしい</rt></ruby>です",
+      "zh": "夜晚啊夜晚很忙碌",
+      "en": "It's night time. The night is busy."
+    },
+    {
+      "id": 59,
+      "start": 196.67,
+      "end": 201.45,
+      "ts": "03:16.670 -> 03:21.450",
+      "jp": "でまあ昼ですね昼は全然忙しくないんですね",
+      "jp_html": "でまあ<ruby>昼<rt>ひる</rt></ruby>ですね<ruby>昼<rt>ひる</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>忙しく<rt>いそがしく</rt></ruby>ないんですね",
+      "zh": "所以午饭时间吧，午饭的时候完全不忙呢",
+      "en": "So, well it's lunch time. Lunch is completely not busy, huh?"
+    },
+    {
+      "id": 60,
+      "start": 202.59,
+      "end": 205.13,
+      "ts": "03:22.590 -> 03:25.130",
+      "jp": "僕もあの大学に行ってたんで",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>もあの<ruby>大学<rt>だいがく</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>たんで",
+      "zh": "我也曾在那所大学就读过",
+      "en": "I also went to that university."
+    },
+    {
+      "id": 61,
+      "start": 205.13,
+      "end": 211.35,
+      "ts": "03:25.130 -> 03:31.350",
+      "jp": "昼はほとんど働いてないけどたまにねたまに昼に働いてた",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>はほとんど<ruby>働い<rt>はたらい</rt></ruby>てないけどたまにねたまに<ruby>昼<rt>ひる</rt></ruby>に<ruby>働い<rt>はたらい</rt></ruby>てた",
+      "zh": "白天几乎不工作，但偶尔会在中午工作一下",
+      "en": "I hardly work during the day but sometimes, I do work in the middle of the day."
+    },
+    {
+      "id": 62,
+      "start": 211.35,
+      "end": 216.15,
+      "ts": "03:31.350 -> 03:36.150",
+      "jp": "でその時やっぱりぼーっとするんですよね",
+      "jp_html": "でその<ruby>時<rt>とき</rt></ruby>やっぱりぼーっとするんですよね",
+      "zh": "那时候果然会发呆呢",
+      "en": "And at that time, I guess I just zone out."
+    },
+    {
+      "id": 63,
+      "start": 216.15,
+      "end": 221.67,
+      "ts": "03:36.150 -> 03:41.670",
+      "jp": "ぼーっとする何もお客さんがいないからお客さんがいないし",
+      "jp_html": "ぼーっとする<ruby>何も<rt>なにも</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんがいないからお<ruby>客<rt>きゃく</rt></ruby>さんがいないし",
+      "zh": "什么也没有顾客，因为店里没有人顾客。",
+      "en": "Bo-tto suru nanimo okyaku-sama ga inakute okyaku-sama ga inai shi"
+    },
+    {
+      "id": 64,
+      "start": 221.67,
+      "end": 228.09,
+      "ts": "03:41.670 -> 03:48.090",
+      "jp": "やることがないその時にぼーっとしてるんですよ",
+      "jp_html": "やることがないその<ruby>時に<rt>ときに</rt></ruby>ぼーっとしてるんですよ",
+      "zh": "那时没事情做，就会呆呆地坐着/OR/那时没事做的时候就会发呆",
+      "en": "That's when I just zone out because I have nothing to do."
+    },
+    {
+      "id": 65,
+      "start": 228.09,
+      "end": 234.73,
+      "ts": "03:48.090 -> 03:54.730",
+      "jp": "何も考えないような何かを考えているようなそんな感じです",
+      "jp_html": "<ruby>何も<rt>なにも</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>ないような<ruby>何か<rt>なにか</rt></ruby>を<ruby>考え<rt>かんがえ</rt></ruby>ているようなそんな<ruby>感じ<rt>かんじ</rt></ruby>です",
+      "zh": "感觉就像在思考不带任何想法的东西一样",
+      "en": "It feels like I'm thinking about something without really thinking."
+    },
+    {
+      "id": 66,
+      "start": 234.73,
+      "end": 241.09,
+      "ts": "03:54.730 -> 04:01.090",
+      "jp": "であのその時にやっぱりいろいろなことを実は考えてましたね",
+      "jp_html": "であのその<ruby>時に<rt>ときに</rt></ruby>やっぱりいろいろなことを<ruby>実は<rt>じつは</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>てましたね",
+      "zh": "当时其实我确实想过很多事情呢",
+      "en": "At that time, actually, I was thinking about various things, you know?"
+    },
+    {
+      "id": 67,
+      "start": 241.09,
+      "end": 243.99,
+      "ts": "04:01.090 -> 04:03.990",
+      "jp": "いろいろなことを考えてたぼーっとしながらね",
+      "jp_html": "いろいろなことを<ruby>考え<rt>かんがえ</rt></ruby>てたぼーっとしながらね",
+      "zh": "一边想着各种事情一边发呆",
+      "en": "Thinking about various things while zoning out"
+    },
+    {
+      "id": 68,
+      "start": 243.99,
+      "end": 250.26,
+      "ts": "04:03.990 -> 04:10.260",
+      "jp": "で僕が若い時はコンビニとかレンタルビデオとか",
+      "jp_html": "で<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>はコンビニとかレンタルビデオとか",
+      "zh": "我年轻的时候还没有便利店和租视频店",
+      "en": "When I was young, there were convenience stores and video rentals."
+    },
+    {
+      "id": 69,
+      "start": 250.26,
+      "end": 253.3,
+      "ts": "04:10.260 -> 04:13.300",
+      "jp": "まあそういう仕事をしたんですけど",
+      "jp_html": "まあそういう<ruby>仕事<rt>しごと</rt></ruby>をしたんですけど",
+      "zh": "反正我做的是那种工作",
+      "en": "Well, I did work like that though."
+    },
+    {
+      "id": 70,
+      "start": 253.3,
+      "end": 258.16,
+      "ts": "04:13.300 -> 04:18.160",
+      "jp": "結構ね忙しくない仕事を選んでましたね",
+      "jp_html": "<ruby>結構<rt>けっこう</rt></ruby>ね<ruby>忙しく<rt>いそがしく</rt></ruby>ない<ruby>仕事<rt>しごと</rt></ruby>を<ruby>選ん<rt>えらん</rt></ruby>でましたね",
+      "zh": "她选择的是结构不太忙碌的工作吧",
+      "en": "You seemed to have chosen jobs that weren't very busy."
+    },
+    {
+      "id": 71,
+      "start": 258.16,
+      "end": 260.98,
+      "ts": "04:18.160 -> 04:20.980",
+      "jp": "あのぼーっとしてね",
+      "jp_html": "あのぼーっとしてね",
+      "zh": "那个恍惚了一下",
+      "en": "I was just zoning out."
+    },
+    {
+      "id": 72,
+      "start": 260.98,
+      "end": 264.86,
+      "ts": "04:20.980 -> 04:24.860",
+      "jp": "でなんかいろいろなことを考えたりしてたんです",
+      "jp_html": "でなんかいろいろなことを<ruby>考え<rt>かんがえ</rt></ruby>たりしてたんです",
+      "zh": "我在想各种事情呢",
+      "en": "I was thinking about various things or doing all sorts of thinking."
+    },
+    {
+      "id": 73,
+      "start": 264.86,
+      "end": 271.82,
+      "ts": "04:24.860 -> 04:31.820",
+      "jp": "であのなんかね僕があのなんていうかな",
+      "jp_html": "であのなんかね<ruby>僕<rt>ぼく</rt></ruby>があのなんていうかな",
+      "zh": "嗯那个啊，我那个怎么说呢",
+      "en": "Well, you know, I was kind of wondering what to call that thing."
+    },
+    {
+      "id": 74,
+      "start": 271.82,
+      "end": 276.3,
+      "ts": "04:31.820 -> 04:36.300",
+      "jp": "僕が若い時は結構ゆっくりしてたんですよね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>は<ruby>結構<rt>けっこう</rt></ruby>ゆっくりしてたんですよね",
+      "zh": "我年轻的时候走路挺慢的呢",
+      "en": "When I was young, I used to move pretty slowly, you know?"
+    },
+    {
+      "id": 75,
+      "start": 276.3,
+      "end": 281.42,
+      "ts": "04:36.300 -> 04:41.420",
+      "jp": "なんかあの僕はバックパッカーで",
+      "jp_html": "なんかあの<ruby>僕は<rt>ぼくは</rt></ruby>バックパッカーで",
+      "zh": "我好像是个背包客",
+      "en": "Somehow I am a backpacker"
+    },
+    {
+      "id": 76,
+      "start": 281.42,
+      "end": 285.94,
+      "ts": "04:41.420 -> 04:45.940",
+      "jp": "なんかこう東南アジアでゆっくりしたり",
+      "jp_html": "なんかこう<ruby>東南アジア<rt>とうなんあじあ</rt></ruby>でゆっくりしたり",
+      "zh": "好像在东南亚放松一下",
+      "en": "It's like relaxing in Southeast Asia or something like that."
+    },
+    {
+      "id": 77,
+      "start": 285.94,
+      "end": 287.86,
+      "ts": "04:45.940 -> 04:47.860",
+      "jp": "インドでゆっくりしたり",
+      "jp_html": "インドでゆっくりしたり",
+      "zh": "在印度慢慢来",
+      "en": "To relax slowly in India"
+    },
+    {
+      "id": 78,
+      "start": 287.86,
+      "end": 291.22,
+      "ts": "04:47.860 -> 04:51.220",
+      "jp": "オーストラリアでゆっくりしたりしました",
+      "jp_html": "オーストラリアでゆっくりしたりしました",
+      "zh": "我在澳大利亚放松了一下",
+      "en": "I took it slow in Australia."
+    },
+    {
+      "id": 79,
+      "start": 291.22,
+      "end": 293.3,
+      "ts": "04:51.220 -> 04:53.300",
+      "jp": "忙しい旅行じゃない",
+      "jp_html": "<ruby>忙しい<rt>いそがしい</rt></ruby><ruby>旅行<rt>りょこう</rt></ruby>じゃない",
+      "zh": "不是忙碌的旅行",
+      "en": "It's not a busy trip."
+    },
+    {
+      "id": 80,
+      "start": 293.3,
+      "end": 299.48,
+      "ts": "04:53.300 -> 04:59.480",
+      "jp": "1ヶ月ぐらいのんびりだらっとぼーっとしたり",
+      "jp_html": "1ヶ<ruby>月<rt>がつ</rt></ruby>ぐらいのんびりだらっとぼーっとしたり",
+      "zh": "大概一个月的时间里，我悠闲地无所事事地打发时间",
+      "en": "I'll relax lazily for about a month, doing nothing much."
+    },
+    {
+      "id": 81,
+      "start": 299.48,
+      "end": 306.74,
+      "ts": "04:59.480 -> 05:06.740",
+      "jp": "東京での生活もギターを弾いたり映画を見たりもしたけど",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>での<ruby>生活<rt>せいかつ</rt></ruby>もギターを<ruby>弾い<rt>ひい</rt></ruby>たり<ruby>映画<rt>えいが</rt></ruby>を<ruby>見た<rt>みた</rt></ruby>りもしたけど",
+      "zh": "我在东京的生活也包括弹吉他和看电影",
+      "en": "Living in Tokyo also involved playing guitar and watching movies."
+    },
+    {
+      "id": 82,
+      "start": 306.74,
+      "end": 313.62,
+      "ts": "05:06.740 -> 05:13.620",
+      "jp": "ぼーっとしてそんなに忙しくなく毎日を過ごしてました",
+      "jp_html": "ぼーっとしてそんなに<ruby>忙しく<rt>いそがしく</rt></ruby>なく<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>してました",
+      "zh": "浑浑噩噩的，其实并不怎么忙，就这样一天天过去了",
+      "en": "I was kind of zoning out and managing to get by with not being that busy every day."
+    },
+    {
+      "id": 83,
+      "start": 313.62,
+      "end": 318.08,
+      "ts": "05:13.620 -> 05:18.080",
+      "jp": "多分僕が作られた",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>が<ruby>作ら<rt>つくら</rt></ruby>れた",
+      "zh": "大概是我被创造出来的",
+      "en": "Probably I was created."
+    },
+    {
+      "id": 84,
+      "start": 318.08,
+      "end": 324.12,
+      "ts": "05:18.080 -> 05:24.120",
+      "jp": "今なんかこういろいろなことを話してますねここで",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>なんかこういろいろなことを<ruby>話し<rt>はなし</rt></ruby>てますねここで",
+      "zh": "现在咱们好像在这里说了许多事情吧",
+      "en": "Now we're talking about various things here, you know?"
+    },
+    {
+      "id": 85,
+      "start": 324.68,
+      "end": 327.06,
+      "ts": "05:24.680 -> 05:27.060",
+      "jp": "ポッドキャストでいろいろなことを話している。",
+      "jp_html": "ポッドキャストでいろいろなことを<ruby>話し<rt>はなし</rt></ruby>ている。",
+      "zh": "在播客中谈论了很多事情。",
+      "en": "We talk about various things on the podcast."
+    },
+    {
+      "id": 86,
+      "start": 328.08,
+      "end": 335.36,
+      "ts": "05:28.080 -> 05:35.360",
+      "jp": "多分それは僕が若い頃、僕が若い頃にたくさんぼーっとしたからだと思うんですね。",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>それは<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>頃<rt>ごろ</rt></ruby>、<ruby>僕<rt>ぼく</rt></ruby>が<ruby>若い<rt>わかい</rt></ruby><ruby>頃に<rt>ごろに</rt></ruby>たくさんぼーっとしたからだと<ruby>思う<rt>おもう</rt></ruby>んですね。",
+      "zh": "大概那是因为我年轻的时候，年轻的时候经常发呆吧。",
+      "en": "I think it's because I used to zone out a lot when I was young."
+    },
+    {
+      "id": 87,
+      "start": 336.58,
+      "end": 344.38,
+      "ts": "05:36.580 -> 05:44.380",
+      "jp": "僕は若い時にそんなに目標とかなかったし、そんなに毎日を忙しく過ごしてなかったんですね。",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>若い<rt>わかい</rt></ruby><ruby>時に<rt>ときに</rt></ruby>そんなに<ruby>目標<rt>もくひょう</rt></ruby>とかなかったし、そんなに<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>忙しく<rt>いそがしく</rt></ruby><ruby>過ご<rt>すご</rt></ruby>してなかったんですね。",
+      "zh": "我当时年轻的时候并没有什么目标，也没每天过得那么忙碌。",
+      "en": "I didn't have that many goals back in my younger days, and I wasn't really busy every day either."
+    },
+    {
+      "id": 88,
+      "start": 345.62,
+      "end": 347.12,
+      "ts": "05:45.620 -> 05:47.120",
+      "jp": "毎日ゆっくりしてたんです。",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby>ゆっくりしてたんです。",
+      "zh": "我每天都在慢慢来。",
+      "en": "I was taking it easy every day."
+    },
+    {
+      "id": 89,
+      "start": 348.44,
+      "end": 349.8,
+      "ts": "05:48.440 -> 05:49.800",
+      "jp": "そういう経験ですね。",
+      "jp_html": "そういう<ruby>経験<rt>けいけん</rt></ruby>ですね。",
+      "zh": "这就是一种经历。",
+      "en": "That's an experience, huh."
+    },
+    {
+      "id": 90,
+      "start": 350.7,
+      "end": 352.36,
+      "ts": "05:50.700 -> 05:52.360",
+      "jp": "コンビニでぼーっとしてたんです。",
+      "jp_html": "コンビニでぼーっとしてたんです。",
+      "zh": "我在便利店发呆呢。",
+      "en": "I was just zoning out at the convenience store."
+    },
+    {
+      "id": 91,
+      "start": 352.36,
+      "end": 354.98,
+      "ts": "05:52.360 -> 05:54.980",
+      "jp": "レンタルビデオ屋でぼーっとしてました",
+      "jp_html": "レンタルビデオ<ruby>屋<rt>や</rt></ruby>でぼーっとしてました",
+      "zh": "我在租视频店发呆",
+      "en": "I was just zoning out at the video rental store."
+    },
+    {
+      "id": 92,
+      "start": 354.98,
+      "end": 358.32,
+      "ts": "05:54.980 -> 05:58.320",
+      "jp": "悪くなかったですね",
+      "jp_html": "<ruby>悪く<rt>わるく</rt></ruby>なかったですね",
+      "zh": "还不错呢",
+      "en": "It wasn't bad, right?"
+    },
+    {
+      "id": 93,
+      "start": 358.32,
+      "end": 361.16,
+      "ts": "05:58.320 -> 06:01.160",
+      "jp": "目標とかなかったし",
+      "jp_html": "<ruby>目標<rt>もくひょう</rt></ruby>とかなかったし",
+      "zh": "目标都没有呢",
+      "en": "There was no goal or anything."
+    },
+    {
+      "id": 94,
+      "start": 361.16,
+      "end": 364.16,
+      "ts": "06:01.160 -> 06:04.160",
+      "jp": "いいんですよ",
+      "jp_html": "いいんですよ",
+      "zh": "没问题",
+      "en": "It's okay."
+    },
+    {
+      "id": 95,
+      "start": 364.16,
+      "end": 366.18,
+      "ts": "06:04.160 -> 06:06.180",
+      "jp": "でも今はありますよ",
+      "jp_html": "でも<ruby>今<rt>いま</rt></ruby>はありますよ",
+      "zh": "但现在有了呢",
+      "en": "But now it does exist."
+    },
+    {
+      "id": 96,
+      "start": 366.18,
+      "end": 368.34,
+      "ts": "06:06.180 -> 06:08.340",
+      "jp": "今は目標ありますよ",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>は<ruby>目標<rt>もくひょう</rt></ruby>ありますよ",
+      "zh": "现在有目标了。",
+      "en": "I have goals now."
+    },
+    {
+      "id": 97,
+      "start": 368.34,
+      "end": 370.2,
+      "ts": "06:08.340 -> 06:10.200",
+      "jp": "もっともっとたくさんの人が",
+      "jp_html": "もっともっとたくさんの<ruby>人<rt>にん</rt></ruby>が",
+      "zh": "越来越多的人",
+      "en": "More and more people should be"
+    },
+    {
+      "id": 98,
+      "start": 370.2,
+      "end": 372.74,
+      "ts": "06:10.200 -> 06:12.740",
+      "jp": "日本語コンテッペを聞いて",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペを<ruby>聞い<rt>きい</rt></ruby>て",
+      "zh": "听日语conteppe",
+      "en": "Japanese accent to hear"
+    },
+    {
+      "id": 99,
+      "start": 372.74,
+      "end": 376.02,
+      "ts": "06:12.740 -> 06:16.020",
+      "jp": "自分で勉強してほしい",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>してほしい",
+      "zh": "希望你能够自己学习",
+      "en": "I want you to study by yourself."
+    },
+    {
+      "id": 100,
+      "start": 376.02,
+      "end": 378.22,
+      "ts": "06:16.020 -> 06:18.220",
+      "jp": "学校とか行かなくても",
+      "jp_html": "<ruby>学校<rt>がっこう</rt></ruby>とか<ruby>行か<rt>いか</rt></ruby>なくても",
+      "zh": "不上学也可以",
+      "en": "You don't have to go to school."
+    },
+    {
+      "id": 101,
+      "start": 378.22,
+      "end": 380.44,
+      "ts": "06:18.220 -> 06:20.440",
+      "jp": "自分で勉強できる",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>できる",
+      "zh": "自己学习",
+      "en": "I can study by myself."
+    },
+    {
+      "id": 102,
+      "start": 380.44,
+      "end": 383.34,
+      "ts": "06:20.440 -> 06:23.340",
+      "jp": "それを目標にしてます",
+      "jp_html": "それを<ruby>目標<rt>もくひょう</rt></ruby>にしてます",
+      "zh": "把这作为目标",
+      "en": "I am aiming for that."
+    },
+    {
+      "id": 103,
+      "start": 383.34,
+      "end": 385.78,
+      "ts": "06:23.340 -> 06:25.780",
+      "jp": "もっともっとたくさんの人がね",
+      "jp_html": "もっともっとたくさんの<ruby>人<rt>にん</rt></ruby>がね",
+      "zh": "越来越多的人呢",
+      "en": "More and more people, you know."
+    },
+    {
+      "id": 104,
+      "start": 385.78,
+      "end": 390.76,
+      "ts": "06:25.780 -> 06:30.760",
+      "jp": "自分で日本語を勉強できるように",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>できるように",
+      "zh": "让自己能够自学日语",
+      "en": "So that I can study Japanese by myself"
+    },
+    {
+      "id": 105,
+      "start": 390.76,
+      "end": 395.54,
+      "ts": "06:30.760 -> 06:35.540",
+      "jp": "今は目標はあるけど若い時は全然なかった",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>は<ruby>目標<rt>もくひょう</rt></ruby>はあるけど<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby>なかった",
+      "zh": "现在有目标了，但年轻时完全没有。",
+      "en": "Now I have goals, but back in my youth, I didn't have any at all."
+    },
+    {
+      "id": 106,
+      "start": 395.54,
+      "end": 400.7,
+      "ts": "06:35.540 -> 06:40.700",
+      "jp": "でも若い時にそうやってぼーっとしてたことが",
+      "jp_html": "でも<ruby>若い<rt>わかい</rt></ruby><ruby>時に<rt>ときに</rt></ruby>そうやってぼーっとしてたことが",
+      "zh": "但年轻时就是这么oooooooo地度过的时间",
+      "en": "But back when I was young, I used to just zone out like that."
+    },
+    {
+      "id": 107,
+      "start": 400.7,
+      "end": 402.1,
+      "ts": "06:40.700 -> 06:42.100",
+      "jp": "僕を作ったんですね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>たんですね",
+      "zh": "你把我做出来了呢",
+      "en": "You made me, you know."
+    },
+    {
+      "id": 108,
+      "start": 402.1,
+      "end": 405.5,
+      "ts": "06:42.100 -> 06:45.500",
+      "jp": "何がいいかわからない",
+      "jp_html": "<ruby>何<rt>なに</rt></ruby>がいいかわからない",
+      "zh": "不知道什么是好的",
+      "en": "I don't know what's good."
+    },
+    {
+      "id": 109,
+      "start": 405.5,
+      "end": 411.22,
+      "ts": "06:45.500 -> 06:51.220",
+      "jp": "なんか意味がなかったようなことが",
+      "jp_html": "なんか<ruby>意味<rt>いみ</rt></ruby>がなかったようなことが",
+      "zh": "好像没有什么意义的事情",
+      "en": "It felt like something without meaning."
+    },
+    {
+      "id": 110,
+      "start": 411.22,
+      "end": 414.06,
+      "ts": "06:51.220 -> 06:54.060",
+      "jp": "意味があるような",
+      "jp_html": "<ruby>意味<rt>いみ</rt></ruby>があるような",
+      "zh": "有意义似的",
+      "en": "It seems to have meaning like"
+    },
+    {
+      "id": 111,
+      "start": 414.06,
+      "end": 415.5,
+      "ts": "06:54.060 -> 06:55.500",
+      "jp": "気がするんですよ",
+      "jp_html": "<ruby>気が<rt>きが</rt></ruby>するんですよ",
+      "zh": "感觉是这样的",
+      "en": "I feel like..."
+    },
+    {
+      "id": 112,
+      "start": 415.5,
+      "end": 417.38,
+      "ts": "06:55.500 -> 06:57.380",
+      "jp": "皆さんはどうですか",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>はどうですか",
+      "zh": "您怎么样？",
+      "en": "How about you all?"
+    },
+    {
+      "id": 113,
+      "start": 417.38,
+      "end": 420.51,
+      "ts": "06:57.380 -> 07:00.510",
+      "jp": "どう思いますか",
+      "jp_html": "どう<ruby>思い<rt>おもい</rt></ruby>ますか",
+      "zh": "您觉得怎么样？",
+      "en": "What do you think?"
+    },
+    {
+      "id": 114,
+      "start": 420.51,
+      "end": 421.51,
+      "ts": "07:00.510 -> 07:01.510",
+      "jp": "たまにはね",
+      "jp_html": "たまにはね",
+      "zh": "偶尔呢",
+      "en": "Sometimes though"
+    },
+    {
+      "id": 115,
+      "start": 421.51,
+      "end": 425.27,
+      "ts": "07:01.510 -> 07:05.270",
+      "jp": "いつもぼーっとしていいと思います",
+      "jp_html": "いつもぼーっとしていいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我觉得:'.$$无聊的时候可以一直发呆。'",
+      "en": "I think it's okay to just zone out sometimes."
+    },
+    {
+      "id": 116,
+      "start": 425.27,
+      "end": 427.47,
+      "ts": "07:05.270 -> 07:07.470",
+      "jp": "何も考えずにね",
+      "jp_html": "<ruby>何も<rt>なにも</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>ずにね",
+      "zh": "不知不觉地",
+      "en": "Without thinking"
+    },
+    {
+      "id": 117,
+      "start": 427.47,
+      "end": 429.21,
+      "ts": "07:07.470 -> 07:09.210",
+      "jp": "時間を過ごしてください",
+      "jp_html": "<ruby>時間<rt>じかん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>してください",
+      "zh": "请度过时间",
+      "en": "Please spend time."
+    },
+    {
+      "id": 118,
+      "start": 429.21,
+      "end": 430.89,
+      "ts": "07:09.210 -> 07:10.890",
+      "jp": "それがもしかしたら",
+      "jp_html": "それがもしかしたら",
+      "zh": "那也许",
+      "en": "That might possibly"
+    },
+    {
+      "id": 119,
+      "start": 430.89,
+      "end": 433.63,
+      "ts": "07:10.890 -> 07:13.630",
+      "jp": "未来になって",
+      "jp_html": "<ruby>未来<rt>みらい</rt></ruby>になって",
+      "zh": "将来成为",
+      "en": "The future will be"
+    },
+    {
+      "id": 120,
+      "start": 433.63,
+      "end": 436.17,
+      "ts": "07:13.630 -> 07:16.170",
+      "jp": "いろんなアイデアを",
+      "jp_html": "いろんなアイデアを",
+      "zh": "各种想法",
+      "en": "Various ideas"
+    },
+    {
+      "id": 121,
+      "start": 436.17,
+      "end": 437.63,
+      "ts": "07:16.170 -> 07:17.630",
+      "jp": "くれるかもしれないですね",
+      "jp_html": "くれるかもしれないですね",
+      "zh": "可能会给吧",
+      "en": "Maybe they will give it."
+    },
+    {
+      "id": 122,
+      "start": 437.63,
+      "end": 439.71,
+      "ts": "07:17.630 -> 07:19.710",
+      "jp": "今",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>",
+      "zh": "现在",
+      "en": "Now"
+    },
+    {
+      "id": 123,
+      "start": 439.71,
+      "end": 441.95,
+      "ts": "07:19.710 -> 07:21.950",
+      "jp": "アイデアが欲しい",
+      "jp_html": "アイデアが<ruby>欲しい<rt>ほしい</rt></ruby>",
+      "zh": "想要想法",
+      "en": "I want ideas."
+    },
+    {
+      "id": 124,
+      "start": 441.95,
+      "end": 444.93,
+      "ts": "07:21.950 -> 07:24.930",
+      "jp": "そうじゃなくて",
+      "jp_html": "そうじゃなくて",
+      "zh": "不是这样的",
+      "en": "That's not it"
+    },
+    {
+      "id": 125,
+      "start": 444.93,
+      "end": 448.75,
+      "ts": "07:24.930 -> 07:28.750",
+      "jp": "いろいろやったことが将来",
+      "jp_html": "いろいろやったことが<ruby>将来<rt>しょうらい</rt></ruby>",
+      "zh": "做过了许多事情将来的",
+      "en": "I have done various things for the future."
+    },
+    {
+      "id": 126,
+      "start": 448.75,
+      "end": 450.33,
+      "ts": "07:28.750 -> 07:30.330",
+      "jp": "未来になって",
+      "jp_html": "<ruby>未来<rt>みらい</rt></ruby>になって",
+      "zh": "将来成为",
+      "en": "The future will be"
+    },
+    {
+      "id": 127,
+      "start": 450.33,
+      "end": 453.61,
+      "ts": "07:30.330 -> 07:33.610",
+      "jp": "何か意味を作るかもしれない",
+      "jp_html": "<ruby>何か<rt>なにか</rt></ruby><ruby>意味<rt>いみ</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>かもしれない",
+      "zh": "可能会创造一些意义",
+      "en": "There might be a way to make meaning of it."
+    },
+    {
+      "id": 128,
+      "start": 453.61,
+      "end": 456.47,
+      "ts": "07:33.610 -> 07:36.470",
+      "jp": "それが僕にとっては",
+      "jp_html": "それが<ruby>僕<rt>ぼく</rt></ruby>にとっては",
+      "zh": "那对我来说",
+      "en": "That's what it is for me"
+    },
+    {
+      "id": 129,
+      "start": 456.47,
+      "end": 458.85,
+      "ts": "07:36.470 -> 07:38.850",
+      "jp": "コンビニとかレンタルビデオで",
+      "jp_html": "コンビニとかレンタルビデオで",
+      "zh": "便利店或者租视频店",
+      "en": "At convenience stores and video rental shops"
+    },
+    {
+      "id": 130,
+      "start": 458.85,
+      "end": 460.23,
+      "ts": "07:38.850 -> 07:40.230",
+      "jp": "ぼーっとした時間ね",
+      "jp_html": "ぼーっとした<ruby>時間<rt>じかん</rt></ruby>ね",
+      "zh": "恍惚的时光呢",
+      "en": "A time when I was just zoning out."
+    },
+    {
+      "id": 131,
+      "start": 460.23,
+      "end": 463.57,
+      "ts": "07:40.230 -> 07:43.570",
+      "jp": "ロンドンで掃除とかをしながら",
+      "jp_html": "ロンドンで<ruby>掃除<rt>そうじ</rt></ruby>とかをしながら",
+      "zh": "在伦敦一边打扫一边",
+      "en": "Working as a cleaner in London"
+    },
+    {
+      "id": 132,
+      "start": 463.57,
+      "end": 465.13,
+      "ts": "07:43.570 -> 07:45.130",
+      "jp": "ぼーっとしてた時間ね",
+      "jp_html": "ぼーっとしてた<ruby>時間<rt>じかん</rt></ruby>ね",
+      "zh": "恍惚的时光啊",
+      "en": "I was just zoning out."
+    },
+    {
+      "id": 133,
+      "start": 465.13,
+      "end": 468.71,
+      "ts": "07:45.130 -> 07:48.710",
+      "jp": "子供を育てながらぼーっとしてた",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>を<ruby>育て<rt>そだて</rt></ruby>ながらぼーっとしてた",
+      "zh": "在抚养孩子的同时:'.$0.5ptsnią},'\":\"\"}],\"data\":[{\"en\":\"boozing about\",\"zh\":\"胡混\"},{\"en\":\"raising children while zoning out\",\"zh\":\"在抚养孩子的同时发呆\"}][0][\"zh\"]",
+      "en": "I was just zoning out while taking care of my kids."
+    },
+    {
+      "id": 134,
+      "start": 468.71,
+      "end": 474.71,
+      "ts": "07:48.710 -> 07:54.710",
+      "jp": "なんかああいう時間が大事だったのかなと今日は思いました",
+      "jp_html": "なんかああいう<ruby>時間<rt>じかん</rt></ruby>が<ruby>大事<rt>だいじ</rt></ruby>だったのかなと<ruby>今日は<rt>こんにちは</rt></ruby><ruby>思い<rt>おもい</rt></ruby>ました",
+      "zh": "今天我想到了，原来那种时间很重要。",
+      "en": "Today, I thought that kind of time was important."
+    },
+    {
+      "id": 135,
+      "start": 474.71,
+      "end": 478.77,
+      "ts": "07:54.710 -> 07:58.770",
+      "jp": "皆さんどう思いますかちょっと難しかったかな",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>どう<ruby>思い<rt>おもい</rt></ruby>ますかちょっと<ruby>難しか<rt>むずかしか</rt></ruby>ったかな",
+      "zh": "大家觉得怎么样稍微难了一点吧",
+      "en": "I wonder how everyone thinks - maybe a bit difficult, huh?"
+    },
+    {
+      "id": 136,
+      "start": 478.77,
+      "end": 485.57,
+      "ts": "07:58.770 -> 08:05.570",
+      "jp": "難しい言葉は使ってないですけどちょっと色々話しましたからね",
+      "jp_html": "<ruby>難しい<rt>むずかしい</rt></ruby><ruby>言葉<rt>ことば</rt></ruby>は<ruby>使って<rt>つかって</rt></ruby>ないですけどちょっと<ruby>色々<rt>いろいろ</rt></ruby><ruby>話し<rt>はなし</rt></ruby>ましたからね",
+      "zh": "虽然没有用难词，不过还是聊了一些事情呢",
+      "en": "I didn't use difficult words, but I talked about a few things, you know."
+    },
+    {
+      "id": 137,
+      "start": 485.57,
+      "end": 489.05,
+      "ts": "08:05.570 -> 08:09.050",
+      "jp": "分からなかった人はもう1回聞いてください",
+      "jp_html": "<ruby>分か<rt>わか</rt></ruby>らなかった<ruby>人<rt>にん</rt></ruby>はもう1<ruby>回<rt>かい</rt></ruby><ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "不明白的人请再问一遍",
+      "en": "The people who didn't understand please ask again."
+    },
+    {
+      "id": 138,
+      "start": 489.05,
+      "end": 492.31,
+      "ts": "08:09.050 -> 08:12.310",
+      "jp": "もう2回聞いてくださいもう3回聞いてください",
+      "jp_html": "もう2<ruby>回<rt>かい</rt></ruby><ruby>聞い<rt>きい</rt></ruby>てくださいもう3<ruby>回<rt>かい</rt></ruby><ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "再听一遍，请再听三遍",
+      "en": "Please hear it again once more. Please hear it again twice more."
+    },
+    {
+      "id": 139,
+      "start": 492.31,
+      "end": 496.75,
+      "ts": "08:12.310 -> 08:16.750",
+      "jp": "何回聞いても日本語コンテッペは無料です素晴らしい",
+      "jp_html": "<ruby>何回<rt>なんかい</rt></ruby><ruby>聞い<rt>きい</rt></ruby>ても<ruby>日本語<rt>にほんご</rt></ruby>コンテッペは<ruby>無料<rt>むりょう</rt></ruby>です<ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "无论听多少次，日本语课程都是免费的，真棒",
+      "en": "No matter how many times I hear it, Japanese Contepp is free and wonderful."
+    },
+    {
+      "id": 140,
+      "start": 496.75,
+      "end": 498.27,
+      "ts": "08:16.750 -> 08:18.270",
+      "jp": "何回も聞いてください",
+      "jp_html": "<ruby>何回<rt>なんかい</rt></ruby>も<ruby>聞い<rt>きい</rt></ruby>てください",
+      "zh": "请多问几次",
+      "en": "Please ask again several times."
+    },
+    {
+      "id": 141,
+      "start": 498.27,
+      "end": 499.31,
+      "ts": "08:18.270 -> 08:19.310",
+      "jp": "それではまたね",
+      "jp_html": "それではまたね",
+      "zh": "那我们下次见",
+      "en": "See you later"
+    }
+  ]
+}
