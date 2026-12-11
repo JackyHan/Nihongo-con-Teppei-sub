@@ -1,5 +1,17 @@
 [
   {
+    "id": "1628",
+    "title": "#1628「ちょっとやる気がない…」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/11/1628%e3%80%8c%e3%81%a1%e3%82%87%e3%81%a3%e3%81%a8%e3%82%84%e3%82%8b%e6%b0%97%e3%81%8c%e3%81%aa%e3%81%84-%e3%80%8d/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1628.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1628.json"
+  },
+  {
     "id": "1627",
     "title": "#1627「日本語のスタミナについて！」",
     "category_id": "podcast",
