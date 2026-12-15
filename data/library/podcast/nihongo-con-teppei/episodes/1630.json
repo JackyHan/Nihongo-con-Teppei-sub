@@ -1,0 +1,1614 @@
+{
+  "id": "1630",
+  "title": "#1630「うまいラーメンを食べてきた！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1630.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1630.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/15/1630%e3%80%8c%e3%81%86%e3%81%be%e3%81%84%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%82%92%e9%a3%9f%e3%81%b9%e3%81%a6%e3%81%8d%e3%81%9f%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.01,
+      "end": 2.75,
+      "ts": "00:01.010 -> 00:02.750",
+      "jp": "シャキーン!",
+      "jp_html": "シャキーン!",
+      "zh": "啪！",
+      "en": "Snap!"
+    },
+    {
+      "id": 1,
+      "start": 3.11,
+      "end": 3.75,
+      "ts": "00:03.110 -> 00:03.750",
+      "jp": "今日は",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>",
+      "zh": "今天",
+      "en": "Today"
+    },
+    {
+      "id": 2,
+      "start": 3.75,
+      "end": 6.81,
+      "ts": "00:03.750 -> 00:06.810",
+      "jp": "うまいラーメンを",
+      "jp_html": "うまいラーメンを",
+      "zh": "好吃的拉面",
+      "en": "Yummy ramen"
+    },
+    {
+      "id": 3,
+      "start": 6.81,
+      "end": 8.29,
+      "ts": "00:06.810 -> 00:08.290",
+      "jp": "食べてきた",
+      "jp_html": "<ruby>食べて<rt>たべて</rt></ruby>きた",
+      "zh": "吃来了",
+      "en": "Eaten already"
+    },
+    {
+      "id": 4,
+      "start": 8.29,
+      "end": 10.91,
+      "ts": "00:08.290 -> 00:10.910",
+      "jp": "はいみなさん",
+      "jp_html": "はいみなさん",
+      "zh": "大家好",
+      "en": "Yes everyone"
+    },
+    {
+      "id": 5,
+      "start": 10.91,
+      "end": 11.51,
+      "ts": "00:10.910 -> 00:11.510",
+      "jp": "こんにちは",
+      "jp_html": "こんにちは",
+      "zh": "你好",
+      "en": "Hello"
+    },
+    {
+      "id": 6,
+      "start": 11.51,
+      "end": 13.91,
+      "ts": "00:11.510 -> 00:13.910",
+      "jp": "日本語コンテッペンの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペンの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "这是日语配音的时间吧",
+      "en": "It's time for the Japanese weather forecast."
+    },
+    {
+      "id": 7,
+      "start": 13.91,
+      "end": 15.01,
+      "ts": "00:13.910 -> 00:15.010",
+      "jp": "あのね",
+      "jp_html": "あのね",
+      "zh": "你知道吗",
+      "en": "You know"
+    },
+    {
+      "id": 8,
+      "start": 15.01,
+      "end": 17.99,
+      "ts": "00:15.010 -> 00:17.990",
+      "jp": "お腹がいっぱいです",
+      "jp_html": "お<ruby>腹<rt>はら</rt></ruby>がいっぱいです",
+      "zh": "我已经吃饱了",
+      "en": "I'm full."
+    },
+    {
+      "id": 9,
+      "start": 17.99,
+      "end": 20.17,
+      "ts": "00:17.990 -> 00:20.170",
+      "jp": "今日はとても",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>とても",
+      "zh": "今天非常",
+      "en": "Today is very"
+    },
+    {
+      "id": 10,
+      "start": 20.17,
+      "end": 22.53,
+      "ts": "00:20.170 -> 00:22.530",
+      "jp": "おいしいラーメンを食べてきました",
+      "jp_html": "おいしいラーメンを<ruby>食べて<rt>たべて</rt></ruby>きました",
+      "zh": "我吃了一碗美味的拉面",
+      "en": "I ate some delicious ramen."
+    },
+    {
+      "id": 11,
+      "start": 22.53,
+      "end": 26.17,
+      "ts": "00:22.530 -> 00:26.170",
+      "jp": "東京の",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>の",
+      "zh": "东京的",
+      "en": "Tokyo's"
+    },
+    {
+      "id": 12,
+      "start": 26.17,
+      "end": 29.93,
+      "ts": "00:26.170 -> 00:29.930",
+      "jp": "場所は",
+      "jp_html": "<ruby>場所<rt>ばしょ</rt></ruby>は",
+      "zh": "地点是",
+      "en": "The location is"
+    },
+    {
+      "id": 13,
+      "start": 29.93,
+      "end": 30.77,
+      "ts": "00:29.930 -> 00:30.770",
+      "jp": "言いません",
+      "jp_html": "<ruby>言い<rt>いい</rt></ruby>ません",
+      "zh": "不说",
+      "en": "Don't say it."
+    },
+    {
+      "id": 14,
+      "start": 30.77,
+      "end": 33.21,
+      "ts": "00:30.770 -> 00:33.210",
+      "jp": "その理由は",
+      "jp_html": "その<ruby>理由<rt>りゆう</rt></ruby>は",
+      "zh": "原因是",
+      "en": "The reason is"
+    },
+    {
+      "id": 15,
+      "start": 33.21,
+      "end": 38.49,
+      "ts": "00:33.210 -> 00:38.490",
+      "jp": "美味しいラーメン屋を教えると",
+      "jp_html": "<ruby>美味しい<rt>おいしい</rt></ruby>ラーメン<ruby>屋<rt>や</rt></ruby>を<ruby>教え<rt>おしえ</rt></ruby>ると",
+      "zh": "告诉我好吃的拉面店",
+      "en": "Tell me about a delicious ramen shop."
+    },
+    {
+      "id": 16,
+      "start": 38.49,
+      "end": 42.69,
+      "ts": "00:38.490 -> 00:42.690",
+      "jp": "たくさん人が来てしまいますね",
+      "jp_html": "たくさん<ruby>人<rt>にん</rt></ruby>が<ruby>来て<rt>きて</rt></ruby>しまいますね",
+      "zh": "果然来了很多人呢",
+      "en": "So many people keep coming, doesn't it?"
+    },
+    {
+      "id": 17,
+      "start": 42.69,
+      "end": 45.23,
+      "ts": "00:42.690 -> 00:45.230",
+      "jp": "実はですね",
+      "jp_html": "<ruby>実は<rt>じつは</rt></ruby>ですね",
+      "zh": "其实呢",
+      "en": "Actually, you see"
+    },
+    {
+      "id": 18,
+      "start": 45.23,
+      "end": 46.79,
+      "ts": "00:45.230 -> 00:46.790",
+      "jp": "ラーメン屋はたくさんある",
+      "jp_html": "ラーメン<ruby>屋<rt>や</rt></ruby>はたくさんある",
+      "zh": "有很多拉面店",
+      "en": "There are many ramen shops."
+    },
+    {
+      "id": 19,
+      "start": 46.79,
+      "end": 49.89,
+      "ts": "00:46.790 -> 00:49.890",
+      "jp": "ラーメンは本当にたくさんあります",
+      "jp_html": "ラーメンは<ruby>本当<rt>ほんとう</rt></ruby>にたくさんあります",
+      "zh": "拉面真的很多",
+      "en": "There are really lots of ramen."
+    },
+    {
+      "id": 20,
+      "start": 49.89,
+      "end": 54.35,
+      "ts": "00:49.890 -> 00:54.350",
+      "jp": "そして有名なラーメン屋がたくさんありますね",
+      "jp_html": "そして<ruby>有名<rt>ゆうめい</rt></ruby>なラーメン<ruby>屋<rt>や</rt></ruby>がたくさんありますね",
+      "zh": "然后有很多著名的拉面店呢",
+      "en": "And there are many famous ramen shops, right?"
+    },
+    {
+      "id": 21,
+      "start": 54.35,
+      "end": 55.77,
+      "ts": "00:54.350 -> 00:55.770",
+      "jp": "有名なラーメン屋",
+      "jp_html": "<ruby>有名<rt>ゆうめい</rt></ruby>なラーメン<ruby>屋<rt>や</rt></ruby>",
+      "zh": "有名的拉面店",
+      "en": "Famous ramen shop"
+    },
+    {
+      "id": 22,
+      "start": 55.77,
+      "end": 60.75,
+      "ts": "00:55.770 -> 01:00.750",
+      "jp": "有名なラーメン屋にはいつもたくさんの人が",
+      "jp_html": "<ruby>有名<rt>ゆうめい</rt></ruby>なラーメン<ruby>屋<rt>や</rt></ruby>にはいつもたくさんの<ruby>人<rt>にん</rt></ruby>が",
+      "zh": "有名的拉面店总是有很多人排队等候。",
+      "en": "There are always many people at famous ramen shops."
+    },
+    {
+      "id": 23,
+      "start": 60.75,
+      "end": 62.77,
+      "ts": "01:00.750 -> 01:02.770",
+      "jp": "列を作っています",
+      "jp_html": "<ruby>列<rt>れつ</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>ています",
+      "zh": "我在制作列。",
+      "en": "I am making columns."
+    },
+    {
+      "id": 24,
+      "start": 62.77,
+      "end": 65.71,
+      "ts": "01:02.770 -> 01:05.710",
+      "jp": "列を作ると言いますね",
+      "jp_html": "<ruby>列<rt>れつ</rt></ruby>を<ruby>作る<rt>つくる</rt></ruby>と<ruby>言い<rt>いい</rt></ruby>ますね",
+      "zh": "他们说是排列表格吧",
+      "en": "They say to line up, right?"
+    },
+    {
+      "id": 25,
+      "start": 65.71,
+      "end": 66.71,
+      "ts": "01:05.710 -> 01:06.710",
+      "jp": "並んでいる",
+      "jp_html": "<ruby>並ん<rt>ならん</rt></ruby>でいる",
+      "zh": "排着队",
+      "en": "lining up"
+    },
+    {
+      "id": 26,
+      "start": 66.71,
+      "end": 69.33,
+      "ts": "01:06.710 -> 01:09.330",
+      "jp": "たくさんの人が並んでいます",
+      "jp_html": "たくさんの<ruby>人<rt>にん</rt></ruby>が<ruby>並ん<rt>ならん</rt></ruby>でいます",
+      "zh": "很多人在排队",
+      "en": "Many people are standing in line."
+    },
+    {
+      "id": 27,
+      "start": 69.33,
+      "end": 74.89,
+      "ts": "01:09.330 -> 01:14.890",
+      "jp": "多分10人とか20人とか",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>10<ruby>人<rt>にん</rt></ruby>とか20<ruby>人<rt>にん</rt></ruby>とか",
+      "zh": "大概十来个人或者二十几个人",
+      "en": "Probably 10 people or 20 people"
+    },
+    {
+      "id": 28,
+      "start": 74.89,
+      "end": 77.13,
+      "ts": "01:14.890 -> 01:17.130",
+      "jp": "いつも並んでいる",
+      "jp_html": "いつも<ruby>並ん<rt>ならん</rt></ruby>でいる",
+      "zh": "总是排队",
+      "en": "I always line up"
+    },
+    {
+      "id": 29,
+      "start": 77.13,
+      "end": 81.77,
+      "ts": "01:17.130 -> 01:21.770",
+      "jp": "だから有名でおいしいラーメン屋は",
+      "jp_html": "だから<ruby>有名<rt>ゆうめい</rt></ruby>でおいしいラーメン<ruby>屋<rt>や</rt></ruby>は",
+      "zh": "所以有名的好吃拉面店是",
+      "en": "So famous and delicious ramen shops are"
+    },
+    {
+      "id": 30,
+      "start": 81.77,
+      "end": 85.01,
+      "ts": "01:21.770 -> 01:25.010",
+      "jp": "ちょっと食べることが難しいですね",
+      "jp_html": "ちょっと<ruby>食べ<rt>たべ</rt></ruby>ることが<ruby>難しい<rt>むずかしい</rt></ruby>ですね",
+      "zh": "吃东西有点难呢",
+      "en": "It's a bit difficult to eat, isn't it?"
+    },
+    {
+      "id": 31,
+      "start": 87.09,
+      "end": 89.79,
+      "ts": "01:27.090 -> 01:29.790",
+      "jp": "僕が今日行ったラーメン屋は",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>行った<rt>いった</rt></ruby>ラーメン<ruby>屋<rt>や</rt></ruby>は",
+      "zh": "我今天去的拉面店是",
+      "en": "The ramen shop I went to today was"
+    },
+    {
+      "id": 32,
+      "start": 89.79,
+      "end": 95.77,
+      "ts": "01:29.790 -> 01:35.770",
+      "jp": "めっちゃおいしいけど有名ではありません",
+      "jp_html": "めっちゃおいしいけど<ruby>有名<rt>ゆうめい</rt></ruby>ではありません",
+      "zh": "虽然非常好吃但并不出名",
+      "en": "It's really delicious but it's not famous."
+    },
+    {
+      "id": 33,
+      "start": 95.77,
+      "end": 102.03,
+      "ts": "01:35.770 -> 01:42.030",
+      "jp": "だから有名になってほしいかな",
+      "jp_html": "だから<ruby>有名<rt>ゆうめい</rt></ruby>になってほしいかな",
+      "zh": "所以希望你变得有名呢",
+      "en": "So, you want to become famous, right?"
+    },
+    {
+      "id": 34,
+      "start": 102.03,
+      "end": 106.95,
+      "ts": "01:42.030 -> 01:46.950",
+      "jp": "有名になってほしくないかな",
+      "jp_html": "<ruby>有名<rt>ゆうめい</rt></ruby>になってほしくないかな",
+      "zh": "成名了是不是也挺好的呢",
+      "en": "Do you want to become famous?"
+    },
+    {
+      "id": 35,
+      "start": 106.95,
+      "end": 111.43,
+      "ts": "01:46.950 -> 01:51.430",
+      "jp": "ちょっと難しいですね",
+      "jp_html": "ちょっと<ruby>難しい<rt>むずかしい</rt></ruby>ですね",
+      "zh": "这有点难呢",
+      "en": "It's a bit difficult, huh?"
+    },
+    {
+      "id": 36,
+      "start": 113.75,
+      "end": 116.43,
+      "ts": "01:53.750 -> 01:56.430",
+      "jp": "皆さんもそういう経験があると思います",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>もそういう<ruby>経験<rt>けいけん</rt></ruby>があると<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我相信大家都有这样的经历",
+      "en": "I think everyone has had such experiences."
+    },
+    {
+      "id": 37,
+      "start": 116.43,
+      "end": 120.73,
+      "ts": "01:56.430 -> 02:00.730",
+      "jp": "例えば大好きなピザの店",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby><ruby>大好き<rt>だいすき</rt></ruby>なピザの<ruby>店<rt>みせ</rt></ruby>",
+      "zh": "比如喜欢的比萨店",
+      "en": "For example, my favorite pizzeria"
+    },
+    {
+      "id": 38,
+      "start": 120.73,
+      "end": 127.01,
+      "ts": "02:00.730 -> 02:07.010",
+      "jp": "とても美味しくて安くてフレンドリーで",
+      "jp_html": "とても<ruby>美味しく<rt>おいしく</rt></ruby>て<ruby>安く<rt>やすく</rt></ruby>てフレンドリーで",
+      "zh": "非常好吃又便宜而且很友好",
+      "en": "Very delicious, affordable, and friendly"
+    },
+    {
+      "id": 39,
+      "start": 127.01,
+      "end": 128.73,
+      "ts": "02:07.010 -> 02:08.730",
+      "jp": "とてもいいピザの店",
+      "jp_html": "とてもいいピザの<ruby>店<rt>みせ</rt></ruby>",
+      "zh": "一家很好的比萨店",
+      "en": "A very good pizza place"
+    },
+    {
+      "id": 40,
+      "start": 128.73,
+      "end": 135.62,
+      "ts": "02:08.730 -> 02:15.620",
+      "jp": "でももしそのピザの店が有名になったら",
+      "jp_html": "でももしそのピザの<ruby>店<rt>みせ</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>になったら",
+      "zh": "但如果那家比萨店出名了的话",
+      "en": "But if that pizza shop became famous,"
+    },
+    {
+      "id": 41,
+      "start": 135.62,
+      "end": 139.54,
+      "ts": "02:15.620 -> 02:19.540",
+      "jp": "多分食べることが難しくなる",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ることが<ruby>難しく<rt>むずかしく</rt></ruby>なる",
+      "zh": "恐怕吃饭会变得困难",
+      "en": "Probably it will become difficult to eat."
+    },
+    {
+      "id": 42,
+      "start": 139.54,
+      "end": 140.62,
+      "ts": "02:19.540 -> 02:20.620",
+      "jp": "食べられない",
+      "jp_html": "<ruby>食べ<rt>たべ</rt></ruby>られない",
+      "zh": "吃不了",
+      "en": "Can't eat"
+    },
+    {
+      "id": 43,
+      "start": 140.62,
+      "end": 142.84,
+      "ts": "02:20.620 -> 02:22.840",
+      "jp": "いつもいつもたくさんの人がいる",
+      "jp_html": "いつもいつもたくさんの<ruby>人<rt>にん</rt></ruby>がいる",
+      "zh": "总是有很多人",
+      "en": "There are always lots of people around."
+    },
+    {
+      "id": 44,
+      "start": 143.98,
+      "end": 147.64,
+      "ts": "02:23.980 -> 02:27.640",
+      "jp": "それはもちろんピザのお店にとっては",
+      "jp_html": "それはもちろんピザのお<ruby>店<rt>みせ</rt></ruby>にとっては",
+      "zh": "那当然对披萨店来说",
+      "en": "That of course is good for pizza shops."
+    },
+    {
+      "id": 45,
+      "start": 147.64,
+      "end": 148.3,
+      "ts": "02:27.640 -> 02:28.300",
+      "jp": "いいかな",
+      "jp_html": "いいかな",
+      "zh": "合适吗？",
+      "en": "Is it good?"
+    },
+    {
+      "id": 46,
+      "start": 148.3,
+      "end": 153.34,
+      "ts": "02:28.300 -> 02:33.340",
+      "jp": "ビジネスにとってはいいですけどね",
+      "jp_html": "ビジネスにとってはいいですけどね",
+      "zh": "对生意来说倒是不错呢",
+      "en": "It's good for business, you know."
+    },
+    {
+      "id": 47,
+      "start": 153.34,
+      "end": 155.6,
+      "ts": "02:33.340 -> 02:35.600",
+      "jp": "お金にとってはいいかもしれない",
+      "jp_html": "お<ruby>金<rt>きん</rt></ruby>にとってはいいかもしれない",
+      "zh": "对于钱来说可能不错吧",
+      "en": "It might be good for money."
+    },
+    {
+      "id": 48,
+      "start": 155.6,
+      "end": 160.18,
+      "ts": "02:35.600 -> 02:40.180",
+      "jp": "だけどちょっと寂しいですね",
+      "jp_html": "だけどちょっと<ruby>寂しい<rt>さびしい</rt></ruby>ですね",
+      "zh": "但是有点寂寞呢",
+      "en": "But it's a little lonely, isn't it?"
+    },
+    {
+      "id": 49,
+      "start": 160.18,
+      "end": 163.9,
+      "ts": "02:40.180 -> 02:43.900",
+      "jp": "自分の大好きなピザの店で",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>の<ruby>大好き<rt>だいすき</rt></ruby>なピザの<ruby>店<rt>みせ</rt></ruby>で",
+      "zh": "在自己非常喜欢的比萨店",
+      "en": "At my own favorite pizza place"
+    },
+    {
+      "id": 50,
+      "start": 163.9,
+      "end": 168.26,
+      "ts": "02:43.900 -> 02:48.260",
+      "jp": "もうピザを食べることができない",
+      "jp_html": "もうピザを<ruby>食べ<rt>たべ</rt></ruby>ることができない",
+      "zh": "现在已经不能吃披萨了",
+      "en": "I can't eat pizza anymore."
+    },
+    {
+      "id": 51,
+      "start": 168.26,
+      "end": 171.38,
+      "ts": "02:48.260 -> 02:51.380",
+      "jp": "もしかしたら高くなるかもしれない",
+      "jp_html": "もしかしたら<ruby>高く<rt>たかく</rt></ruby>なるかもしれない",
+      "zh": "可能会上涨",
+      "en": "It might possibly become more expensive."
+    },
+    {
+      "id": 52,
+      "start": 172.08,
+      "end": 176.72,
+      "ts": "02:52.080 -> 02:56.720",
+      "jp": "もしかしたらオーナーが変わるかもしれない",
+      "jp_html": "もしかしたらオーナーが<ruby>変わ<rt>かわ</rt></ruby>るかもしれない",
+      "zh": "也许业主可能会改变",
+      "en": "Maybe the owner might change."
+    },
+    {
+      "id": 53,
+      "start": 176.72,
+      "end": 180.58,
+      "ts": "02:56.720 -> 03:00.580",
+      "jp": "まあいろいろなことがありますね",
+      "jp_html": "まあいろいろなことがありますね",
+      "zh": "确实有很多事情呢",
+      "en": "There are various things, you know."
+    },
+    {
+      "id": 54,
+      "start": 180.58,
+      "end": 185.17,
+      "ts": "03:00.580 -> 03:05.170",
+      "jp": "僕もそういう経験がたくさんありますね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>もそういう<ruby>経験<rt>けいけん</rt></ruby>がたくさんありますね",
+      "zh": "我也有过很多这样的经历呢",
+      "en": "I have had plenty of such experiences as well."
+    },
+    {
+      "id": 55,
+      "start": 185.17,
+      "end": 187.35,
+      "ts": "03:05.170 -> 03:07.350",
+      "jp": "自分が好きなカフェ",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>なカフェ",
+      "zh": "自己喜欢的咖啡馆",
+      "en": "The café I like"
+    },
+    {
+      "id": 56,
+      "start": 187.35,
+      "end": 192.21,
+      "ts": "03:07.350 -> 03:12.210",
+      "jp": "だけどインスタグラムとかで",
+      "jp_html": "だけどインスタグラムとかで",
+      "zh": "但是Instagram之类的平台上",
+      "en": "But on Instagram or something like that"
+    },
+    {
+      "id": 57,
+      "start": 192.21,
+      "end": 196.99,
+      "ts": "03:12.210 -> 03:16.990",
+      "jp": "インフルエンサーがポストしてしまって",
+      "jp_html": "インフルエンサーがポストしてしまって",
+      "zh": "网红发了帖子getting",
+      "en": "An influencer posted accidentally"
+    },
+    {
+      "id": 58,
+      "start": 196.99,
+      "end": 200.31,
+      "ts": "03:16.990 -> 03:20.310",
+      "jp": "たくさんの人が来るようになりました",
+      "jp_html": "たくさんの<ruby>人<rt>にん</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>ようになりました",
+      "zh": "来的人变多了",
+      "en": "More people have started coming."
+    },
+    {
+      "id": 59,
+      "start": 201.07,
+      "end": 204.95,
+      "ts": "03:21.070 -> 03:24.950",
+      "jp": "そうすると僕が行くのは難しくなった",
+      "jp_html": "そうすると<ruby>僕<rt>ぼく</rt></ruby>が<ruby>行く<rt>いく</rt></ruby>のは<ruby>難しく<rt>むずかしく</rt></ruby>なった",
+      "zh": "这样一来我去就变得困难了",
+      "en": "Then it became difficult for me to go."
+    },
+    {
+      "id": 60,
+      "start": 204.95,
+      "end": 210.65,
+      "ts": "03:24.950 -> 03:30.650",
+      "jp": "子供トークさんと3人でよく行っていたカフェ",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>トークさんと3<ruby>人<rt>にん</rt></ruby>でよく<ruby>行って<rt>いって</rt></ruby>いたカフェ",
+      "zh": "经常和子供トーク一起去的三家咖啡馆",
+      "en": "We often went to a cafe with ChildTalk and three others."
+    },
+    {
+      "id": 61,
+      "start": 210.65,
+      "end": 214.29,
+      "ts": "03:30.650 -> 03:34.290",
+      "jp": "もう今では全然入れません",
+      "jp_html": "もう<ruby>今<rt>いま</rt></ruby>では<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>入れ<rt>いれ</rt></ruby>ません",
+      "zh": "现在完全进不去了",
+      "en": "Now I can't enter at all."
+    },
+    {
+      "id": 62,
+      "start": 214.29,
+      "end": 219.77,
+      "ts": "03:34.290 -> 03:39.770",
+      "jp": "いつもいつもたくさんの人が列を作っている",
+      "jp_html": "いつもいつもたくさんの<ruby>人<rt>にん</rt></ruby>が<ruby>列<rt>れつ</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>ている",
+      "zh": "总是有很多人排成队",
+      "en": "People always form a line here all the time."
+    },
+    {
+      "id": 63,
+      "start": 219.77,
+      "end": 221.41,
+      "ts": "03:39.770 -> 03:41.410",
+      "jp": "並んでいる",
+      "jp_html": "<ruby>並ん<rt>ならん</rt></ruby>でいる",
+      "zh": "排着队",
+      "en": "lining up"
+    },
+    {
+      "id": 64,
+      "start": 221.41,
+      "end": 225.53,
+      "ts": "03:41.410 -> 03:45.530",
+      "jp": "いいのかな悪いのかな",
+      "jp_html": "いいのかな<ruby>悪い<rt>わるい</rt></ruby>のかな",
+      "zh": "是好还是坏呢",
+      "en": "I wonder if it's good or bad."
+    },
+    {
+      "id": 65,
+      "start": 225.53,
+      "end": 229.83,
+      "ts": "03:45.530 -> 03:49.830",
+      "jp": "僕が行った今日のラーメン屋",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>行った<rt>いった</rt></ruby><ruby>今日<rt>きょう</rt></ruby>のラーメン<ruby>屋<rt>や</rt></ruby>",
+      "zh": "我今天去的拉面店",
+      "en": "The ramen shop I went to today"
+    },
+    {
+      "id": 66,
+      "start": 229.83,
+      "end": 234.19,
+      "ts": "03:49.830 -> 03:54.190",
+      "jp": "まあ有名になってほしいかな",
+      "jp_html": "まあ<ruby>有名<rt>ゆうめい</rt></ruby>になってほしいかな",
+      "zh": "希望你能够成名呢",
+      "en": "I wonder if you'd like to become famous."
+    },
+    {
+      "id": 67,
+      "start": 234.19,
+      "end": 236.41,
+      "ts": "03:54.190 -> 03:56.410",
+      "jp": "欲しくないかな",
+      "jp_html": "<ruby>欲し<rt>ほっし</rt></ruby>くないかな",
+      "zh": "不想吧",
+      "en": "Don't you want it?"
+    },
+    {
+      "id": 68,
+      "start": 236.41,
+      "end": 238.83,
+      "ts": "03:56.410 -> 03:58.830",
+      "jp": "難しい質問ですね",
+      "jp_html": "<ruby>難しい<rt>むずかしい</rt></ruby><ruby>質問<rt>しつもん</rt></ruby>ですね",
+      "zh": "这个问题确实很难回答。",
+      "en": "It's a difficult question, doesn't it?"
+    },
+    {
+      "id": 69,
+      "start": 238.83,
+      "end": 240.31,
+      "ts": "03:58.830 -> 04:00.310",
+      "jp": "はい",
+      "jp_html": "はい",
+      "zh": "好",
+      "en": "Yes"
+    },
+    {
+      "id": 70,
+      "start": 240.31,
+      "end": 242.43,
+      "ts": "04:00.310 -> 04:02.430",
+      "jp": "まあまあまあ",
+      "jp_html": "まあまあまあ",
+      "zh": "嘛嘛嘛",
+      "en": "Well well well"
+    },
+    {
+      "id": 71,
+      "start": 242.43,
+      "end": 244.79,
+      "ts": "04:02.430 -> 04:04.790",
+      "jp": "そのラーメン屋は",
+      "jp_html": "そのラーメン<ruby>屋<rt>や</rt></ruby>は",
+      "zh": "那个拉面店是",
+      "en": "That ramen shop is"
+    },
+    {
+      "id": 72,
+      "start": 244.79,
+      "end": 247.31,
+      "ts": "04:04.790 -> 04:07.310",
+      "jp": "お茶の水にあります",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>にあります",
+      "zh": "在御器所",
+      "en": "It is located in Ochanomizu."
+    },
+    {
+      "id": 73,
+      "start": 247.31,
+      "end": 249.31,
+      "ts": "04:07.310 -> 04:09.310",
+      "jp": "まあまあ",
+      "jp_html": "まあまあ",
+      "zh": "嘛嘛嘛",
+      "en": "Well, okay."
+    },
+    {
+      "id": 74,
+      "start": 249.31,
+      "end": 251.91,
+      "ts": "04:09.310 -> 04:11.910",
+      "jp": "お茶の水にたくさんのラーメン屋があるから",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>にたくさんのラーメン<ruby>屋<rt>や</rt></ruby>があるから",
+      "zh": "东京御茶水有很多拉面店",
+      "en": "There are many ramen shops in Ochanomizu."
+    },
+    {
+      "id": 75,
+      "start": 251.91,
+      "end": 253.07,
+      "ts": "04:11.910 -> 04:13.070",
+      "jp": "多分",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>",
+      "zh": "大概",
+      "en": "Probably"
+    },
+    {
+      "id": 76,
+      "start": 253.07,
+      "end": 254.61,
+      "ts": "04:13.070 -> 04:14.610",
+      "jp": "わからないし",
+      "jp_html": "わからないし",
+      "zh": "不懂得,application is not providing additional text for this response.",
+      "en": "Don't understand."
+    },
+    {
+      "id": 77,
+      "start": 254.61,
+      "end": 255.67,
+      "ts": "04:14.610 -> 04:15.670",
+      "jp": "まあ皆さんは",
+      "jp_html": "まあ<ruby>皆さん<rt>みなさん</rt></ruby>は",
+      "zh": "好吧，大家都是",
+      "en": "Well, everyone is"
+    },
+    {
+      "id": 78,
+      "start": 255.67,
+      "end": 259.33,
+      "ts": "04:15.670 -> 04:19.330",
+      "jp": "日本に住んでない人がほとんどだしね",
+      "jp_html": "<ruby>日本<rt>にっぽん</rt></ruby>に<ruby>住ん<rt>すん</rt></ruby>でない<ruby>人<rt>にん</rt></ruby>がほとんどだしね",
+      "zh": "大部分人都不住在日本呢",
+      "en": "Most people don't live in Japan, you know."
+    },
+    {
+      "id": 79,
+      "start": 259.33,
+      "end": 260.55,
+      "ts": "04:19.330 -> 04:20.550",
+      "jp": "お茶の水",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>",
+      "zh": "涩谷",
+      "en": "Ochanomizu"
+    },
+    {
+      "id": 80,
+      "start": 260.55,
+      "end": 263.31,
+      "ts": "04:20.550 -> 04:23.310",
+      "jp": "お茶の水はいいところですよ",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>はいいところですよ",
+      "zh": "御茶ノ水是个好地方啊",
+      "en": "Ochanomizu is a good place, though."
+    },
+    {
+      "id": 81,
+      "start": 263.31,
+      "end": 268.59,
+      "ts": "04:23.310 -> 04:28.590",
+      "jp": "お茶の水はたくさんの楽器屋がありますね",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>はたくさんの<ruby>楽器屋<rt>がっきや</rt></ruby>がありますね",
+      "zh": "御茶ノ水有很多乐器店呢",
+      "en": "Ochanomizu has many music stores, doesn't it?"
+    },
+    {
+      "id": 82,
+      "start": 268.59,
+      "end": 275.07,
+      "ts": "04:28.590 -> 04:35.070",
+      "jp": "ギターとかギターショップとかピアノショップとか楽器屋があります",
+      "jp_html": "ギターとかギターショップとかピアノショップとか<ruby>楽器屋<rt>がっきや</rt></ruby>があります",
+      "zh": "有吉他店、吉他商店、钢琴店和乐器店",
+      "en": "There are guitar shops, guitar stores, piano shops, and music instrument stores."
+    },
+    {
+      "id": 83,
+      "start": 275.07,
+      "end": 279.19,
+      "ts": "04:35.070 -> 04:39.190",
+      "jp": "そして大学がたくさんありますね",
+      "jp_html": "そして<ruby>大学<rt>だいがく</rt></ruby>がたくさんありますね",
+      "zh": "而且有很多大学呢",
+      "en": "And there are many universities, right?"
+    },
+    {
+      "id": 84,
+      "start": 279.19,
+      "end": 285.39,
+      "ts": "04:39.190 -> 04:45.390",
+      "jp": "明治大学とか中央大学とか大学が多いです",
+      "jp_html": "<ruby>明治大学<rt>めいじだいがく</rt></ruby>とか<ruby>中央大学<rt>ちゅうおうだいがく</rt></ruby>とか<ruby>大学<rt>だいがく</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>です",
+      "zh": "明治大学或者中央大学等大学很多",
+      "en": "There are many universities like Meiji University and Chaoyang University of Technology."
+    },
+    {
+      "id": 85,
+      "start": 285.39,
+      "end": 289.53,
+      "ts": "04:45.390 -> 04:49.530",
+      "jp": "そして本ですね本がたくさんある",
+      "jp_html": "そして<ruby>本<rt>ほん</rt></ruby>ですね<ruby>本<rt>ほん</rt></ruby>がたくさんある",
+      "zh": "然后是书，有很多书",
+      "en": "And books, there are many books."
+    },
+    {
+      "id": 86,
+      "start": 289.53,
+      "end": 292.67,
+      "ts": "04:49.530 -> 04:52.670",
+      "jp": "お茶の水から人望町",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>から<ruby>人望<rt>じんぼう</rt></ruby><ruby>町<rt>まち</rt></ruby>",
+      "zh": "从御器所到人气町",
+      "en": "From Otemachi to Nihonbashi"
+    },
+    {
+      "id": 87,
+      "start": 292.67,
+      "end": 297.21,
+      "ts": "04:52.670 -> 04:57.210",
+      "jp": "そのエリアに歩くと本がたくさんあります",
+      "jp_html": "そのエリアに<ruby>歩く<rt>あるく</rt></ruby>と<ruby>本<rt>ほん</rt></ruby>がたくさんあります",
+      "zh": "在那里走一走就会看到很多书",
+      "en": "When I walk in that area, there are many books available."
+    },
+    {
+      "id": 88,
+      "start": 297.21,
+      "end": 299.39,
+      "ts": "04:57.210 -> 04:59.390",
+      "jp": "あとはカレーですね",
+      "jp_html": "あとはカレーですね",
+      "zh": "剩下的就是咖喱了",
+      "en": "The rest is curry, though."
+    },
+    {
+      "id": 89,
+      "start": 299.39,
+      "end": 300.99,
+      "ts": "04:59.390 -> 05:00.990",
+      "jp": "カレーがたくさんある",
+      "jp_html": "カレーがたくさんある",
+      "zh": "咖喱有很多",
+      "en": "There is plenty of curry."
+    },
+    {
+      "id": 90,
+      "start": 300.99,
+      "end": 302.25,
+      "ts": "05:00.990 -> 05:02.250",
+      "jp": "カレーライスの店",
+      "jp_html": "カレーライスの<ruby>店<rt>みせ</rt></ruby>",
+      "zh": "咖喱饭店",
+      "en": "Curry rice restaurant"
+    },
+    {
+      "id": 91,
+      "start": 302.25,
+      "end": 306.29,
+      "ts": "05:02.250 -> 05:06.290",
+      "jp": "そしてカフェですね",
+      "jp_html": "そしてカフェですね",
+      "zh": "然后是咖啡店吧",
+      "en": "And then there's the cafe."
+    },
+    {
+      "id": 92,
+      "start": 306.29,
+      "end": 307.89,
+      "ts": "05:06.290 -> 05:07.890",
+      "jp": "たくさんの喫茶店",
+      "jp_html": "たくさんの<ruby>喫茶店<rt>きっさてん</rt></ruby>",
+      "zh": "很多咖啡馆",
+      "en": "Many coffee shops"
+    },
+    {
+      "id": 93,
+      "start": 307.89,
+      "end": 310.59,
+      "ts": "05:07.890 -> 05:10.590",
+      "jp": "いいエリアです",
+      "jp_html": "いいエリアです",
+      "zh": "这是一个好区域",
+      "en": "It's a good area."
+    },
+    {
+      "id": 94,
+      "start": 310.59,
+      "end": 313.29,
+      "ts": "05:10.590 -> 05:13.290",
+      "jp": "そこに僕の好きなラーメン屋があります",
+      "jp_html": "そこに<ruby>僕<rt>ぼく</rt></ruby>の<ruby>好き<rt>すき</rt></ruby>なラーメン<ruby>屋<rt>や</rt></ruby>があります",
+      "zh": "那里有我最喜欢的拉面店",
+      "en": "There is my favorite ramen shop there."
+    },
+    {
+      "id": 95,
+      "start": 313.29,
+      "end": 318.09,
+      "ts": "05:13.290 -> 05:18.090",
+      "jp": "今日は隣の席ですね",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>隣<rt>となり</rt></ruby>の<ruby>席<rt>せき</rt></ruby>ですね",
+      "zh": "今天是旁边座位呢",
+      "en": "Today it's the seat next to mine."
+    },
+    {
+      "id": 96,
+      "start": 318.09,
+      "end": 321.39,
+      "ts": "05:18.090 -> 05:21.390",
+      "jp": "僕と奥さんと子供で食べていて",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>と<ruby>奥さん<rt>おくさん</rt></ruby>と<ruby>子供<rt>こども</rt></ruby>で<ruby>食べて<rt>たべて</rt></ruby>いて",
+      "zh": "我和妻子孩子在那里吃饭",
+      "en": "My wife and I and our child are eating."
+    },
+    {
+      "id": 97,
+      "start": 321.39,
+      "end": 325.29,
+      "ts": "05:21.390 -> 05:25.290",
+      "jp": "隣の席に観光客がいましたね",
+      "jp_html": "<ruby>隣<rt>となり</rt></ruby>の<ruby>席<rt>せき</rt></ruby>に<ruby>観光客<rt>かんこうきゃく</rt></ruby>がいましたね",
+      "zh": "旁边坐着一个游客吧",
+      "en": "There was a tourist in the next seat, wasn't there?"
+    },
+    {
+      "id": 98,
+      "start": 325.29,
+      "end": 327.49,
+      "ts": "05:25.290 -> 05:27.490",
+      "jp": "多分イタリア人かな",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>イタリア<ruby>人<rt>にん</rt></ruby>かな",
+      "zh": "可能是意大利人吧",
+      "en": "Probably Italian, right?"
+    },
+    {
+      "id": 99,
+      "start": 327.49,
+      "end": 329.49,
+      "ts": "05:27.490 -> 05:29.490",
+      "jp": "フランス人かな",
+      "jp_html": "フランス<ruby>人<rt>にん</rt></ruby>かな",
+      "zh": "是不是法国人呢？",
+      "en": "French, maybe?"
+    },
+    {
+      "id": 100,
+      "start": 329.49,
+      "end": 330.99,
+      "ts": "05:29.490 -> 05:30.990",
+      "jp": "ちょっとわからない",
+      "jp_html": "ちょっとわからない",
+      "zh": "有点不明白",
+      "en": "I don't quite understand."
+    },
+    {
+      "id": 101,
+      "start": 330.99,
+      "end": 333.29,
+      "ts": "05:30.990 -> 05:33.290",
+      "jp": "話してなかったかな",
+      "jp_html": "<ruby>話し<rt>はなし</rt></ruby>てなかったかな",
+      "zh": "说没说过呢",
+      "en": "Didn't talk about it, right?"
+    },
+    {
+      "id": 102,
+      "start": 333.29,
+      "end": 335.57,
+      "ts": "05:33.290 -> 05:35.570",
+      "jp": "ちょっと声は聞こえなかった",
+      "jp_html": "ちょっと<ruby>声<rt>こえ</rt></ruby>は<ruby>聞こ<rt>きこ</rt></ruby>えなかった",
+      "zh": "声音稍微听不太清楚",
+      "en": "I couldn't quite hear the voice."
+    },
+    {
+      "id": 103,
+      "start": 335.57,
+      "end": 340.11,
+      "ts": "05:35.570 -> 05:40.110",
+      "jp": "多分ヨーロッパの若いカップル",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>ヨーロッパの<ruby>若い<rt>わかい</rt></ruby>カップル",
+      "zh": "大概欧洲的年轻情侣",
+      "en": "Probably European young couples"
+    },
+    {
+      "id": 104,
+      "start": 340.11,
+      "end": 344.45,
+      "ts": "05:40.110 -> 05:44.450",
+      "jp": "そしてラーメンを注文してましたけど",
+      "jp_html": "そしてラーメンを<ruby>注文<rt>ちゅうもん</rt></ruby>してましたけど",
+      "zh": "然后他点了份拉面",
+      "en": "And I was ordering ramen, but"
+    },
+    {
+      "id": 105,
+      "start": 344.45,
+      "end": 346.99,
+      "ts": "05:44.450 -> 05:46.990",
+      "jp": "どうなのかな",
+      "jp_html": "どうなのかな",
+      "zh": "到底是怎么回事呢",
+      "en": "I wonder how it is going."
+    },
+    {
+      "id": 106,
+      "start": 346.99,
+      "end": 353.27,
+      "ts": "05:46.990 -> 05:53.270",
+      "jp": "ちょっとなんか心配しているように見えましたね",
+      "jp_html": "ちょっとなんか<ruby>心配<rt>しんぱい</rt></ruby>しているように<ruby>見え<rt>みえ</rt></ruby>ましたね",
+      "zh": "看起来你好像有些担心呢",
+      "en": "It seemed like you were a bit worried."
+    },
+    {
+      "id": 107,
+      "start": 353.27,
+      "end": 356.27,
+      "ts": "05:53.270 -> 05:56.270",
+      "jp": "ここのラーメンは美味しいのかな",
+      "jp_html": "ここのラーメンは<ruby>美味しい<rt>おいしい</rt></ruby>のかな",
+      "zh": "这里的拉面好吃吗",
+      "en": "Is this ramen good here?"
+    },
+    {
+      "id": 108,
+      "start": 356.27,
+      "end": 361.27,
+      "ts": "05:56.270 -> 06:01.270",
+      "jp": "お客さんがたくさんいないなと思ったかもしれない",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんがたくさんいないなと<ruby>思った<rt>おもった</rt></ruby>かもしれない",
+      "zh": "可能觉得客人不多",
+      "en": "You might have thought that there aren't many customers."
+    },
+    {
+      "id": 109,
+      "start": 361.27,
+      "end": 365.01,
+      "ts": "06:01.270 -> 06:05.010",
+      "jp": "まあまあそれはランチタイムじゃないんですね",
+      "jp_html": "まあまあそれはランチタイムじゃないんですね",
+      "zh": "原来那不是午餐时间啊",
+      "en": "Well, it's not lunchtime, huh?"
+    },
+    {
+      "id": 110,
+      "start": 365.01,
+      "end": 367.83,
+      "ts": "06:05.010 -> 06:07.830",
+      "jp": "ちょっと遅かった2時ぐらいだった",
+      "jp_html": "ちょっと<ruby>遅か<rt>おそか</rt></ruby>った2<ruby>時<rt>とき</rt></ruby>ぐらいだった",
+      "zh": "大约两点钟，稍微晚了一些",
+      "en": "It was around 2 o'clock and it was a bit late."
+    },
+    {
+      "id": 111,
+      "start": 367.83,
+      "end": 371.91,
+      "ts": "06:07.830 -> 06:11.910",
+      "jp": "僕と奥さんと子供がラーメンを食べたのは",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>と<ruby>奥さん<rt>おくさん</rt></ruby>と<ruby>子供<rt>こども</rt></ruby>がラーメンを<ruby>食べた<rt>たべた</rt></ruby>のは",
+      "zh": "我和妻子孩子吃了拉面",
+      "en": "My wife and I and our child ate ramen."
+    },
+    {
+      "id": 112,
+      "start": 371.91,
+      "end": 374.99,
+      "ts": "06:11.910 -> 06:14.990",
+      "jp": "2時ぐらいだったから午後2時ですよね",
+      "jp_html": "2<ruby>時<rt>とき</rt></ruby>ぐらいだったから<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>とき</rt></ruby>ですよね",
+      "zh": "大概是2点左右，所以是下午2点吧",
+      "en": "It was around 2 o'clock, so it's PM 2:00, right?"
+    },
+    {
+      "id": 113,
+      "start": 374.99,
+      "end": 378.81,
+      "ts": "06:14.990 -> 06:18.810",
+      "jp": "多分ランチタイムじゃなかったんで",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>ランチタイムじゃなかったんで",
+      "zh": "大概是不在午餐时间吧",
+      "en": "Probably wasn't lunchtime then."
+    },
+    {
+      "id": 114,
+      "start": 378.81,
+      "end": 381.19,
+      "ts": "06:18.810 -> 06:21.190",
+      "jp": "ちょっとお客さんは少なかった",
+      "jp_html": "ちょっとお<ruby>客<rt>きゃく</rt></ruby>さんは<ruby>少なか<rt>すくなか</rt></ruby>った",
+      "zh": "客人不多",
+      "en": "There weren't many customers."
+    },
+    {
+      "id": 115,
+      "start": 381.19,
+      "end": 385.89,
+      "ts": "06:21.190 -> 06:25.890",
+      "jp": "でも有名な店はいつでもたくさん人がいます",
+      "jp_html": "でも<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>はいつでもたくさん<ruby>人<rt>にん</rt></ruby>がいます",
+      "zh": "但是有名的店总是有很多人。",
+      "en": "But famous stores are always crowded with many people."
+    },
+    {
+      "id": 116,
+      "start": 385.89,
+      "end": 387.43,
+      "ts": "06:25.890 -> 06:27.430",
+      "jp": "いつでも",
+      "jp_html": "いつでも",
+      "zh": "随时",
+      "en": "Anytime"
+    },
+    {
+      "id": 117,
+      "start": 387.43,
+      "end": 392.11,
+      "ts": "06:27.430 -> 06:32.110",
+      "jp": "だから多分そのカップルは心配したかもしれない",
+      "jp_html": "だから<ruby>多分<rt>たぶん</rt></ruby>そのカップルは<ruby>心配<rt>しんぱい</rt></ruby>したかもしれない",
+      "zh": "所以那对夫妇可能担心过",
+      "en": "So maybe that couple might have been worried."
+    },
+    {
+      "id": 118,
+      "start": 392.11,
+      "end": 394.79,
+      "ts": "06:32.110 -> 06:34.790",
+      "jp": "ここは美味しいのかな",
+      "jp_html": "ここは<ruby>美味しい<rt>おいしい</rt></ruby>のかな",
+      "zh": "这里好吃吗",
+      "en": "Is it tasty here?"
+    },
+    {
+      "id": 119,
+      "start": 394.79,
+      "end": 398.61,
+      "ts": "06:34.790 -> 06:38.610",
+      "jp": "お客さんが多くないけど美味しいのかな",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>多く<rt>おおく</rt></ruby>ないけど<ruby>美味しい<rt>おいしい</rt></ruby>のかな",
+      "zh": "客人不多吧，但味道应该不错吧",
+      "en": "There aren't many customers, but it must be delicious, right?"
+    },
+    {
+      "id": 120,
+      "start": 398.61,
+      "end": 403.95,
+      "ts": "06:38.610 -> 06:43.950",
+      "jp": "キッチンには女の人が一人だけ美味しいのかな",
+      "jp_html": "キッチンには<ruby>女の人<rt>おんなのひと</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>だけ<ruby>美味しい<rt>おいしい</rt></ruby>のかな",
+      "zh": "厨房里只有一个女人，她在做美味的食物吗？",
+      "en": "Is there only one woman in the kitchen making it delicious?"
+    },
+    {
+      "id": 121,
+      "start": 403.95,
+      "end": 406.79,
+      "ts": "06:43.950 -> 06:46.790",
+      "jp": "それも珍しいですよね",
+      "jp_html": "それも<ruby>珍しい<rt>めずらしい</rt></ruby>ですよね",
+      "zh": "这也挺稀奇的吧",
+      "en": "Isn't that also rare?"
+    },
+    {
+      "id": 122,
+      "start": 406.79,
+      "end": 411.39,
+      "ts": "06:46.790 -> 06:51.390",
+      "jp": "普通ラーメン屋は男の人が多いかな",
+      "jp_html": "<ruby>普通<rt>ふつう</rt></ruby>ラーメン<ruby>屋<rt>や</rt></ruby>は<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>にん</rt></ruby>が<ruby>多い<rt>おおい</rt></ruby>かな",
+      "zh": "普通的拉面店男性比较多吧",
+      "en": "I think there are more men at ordinary ramen shops."
+    },
+    {
+      "id": 123,
+      "start": 411.39,
+      "end": 413.39,
+      "ts": "06:51.390 -> 06:53.390",
+      "jp": "男のシェフ",
+      "jp_html": "<ruby>男<rt>おとこ</rt></ruby>のシェフ",
+      "zh": "男厨师",
+      "en": "Male chef"
+    },
+    {
+      "id": 124,
+      "start": 413.39,
+      "end": 419.25,
+      "ts": "06:53.390 -> 06:59.250",
+      "jp": "男が2人とか3人とか4人とかで作っていることが多いですよね",
+      "jp_html": "<ruby>男<rt>おとこ</rt></ruby>が2<ruby>人<rt>にん</rt></ruby>とか3<ruby>人<rt>にん</rt></ruby>とか4<ruby>人<rt>にん</rt></ruby>とかで<ruby>作っ<rt>つくっ</rt></ruby>ていることが<ruby>多い<rt>おおい</rt></ruby>ですよね",
+      "zh": "通常，都是由二三四个男人一起做的吧",
+      "en": "It's often done by two guys, three guys, or four guys, right?"
+    },
+    {
+      "id": 125,
+      "start": 419.25,
+      "end": 423.71,
+      "ts": "06:59.250 -> 07:03.710",
+      "jp": "でもそこはおばさんみたいな人かな",
+      "jp_html": "でもそこはおばさんみたいな<ruby>人<rt>にん</rt></ruby>かな",
+      "zh": "但那可能是像大妈那样的人吧",
+      "en": "But maybe it's someone like an old lady, though."
+    },
+    {
+      "id": 126,
+      "start": 423.71,
+      "end": 425.81,
+      "ts": "07:03.710 -> 07:05.810",
+      "jp": "50歳ぐらいかな",
+      "jp_html": "50<ruby>歳<rt>とし</rt></ruby>ぐらいかな",
+      "zh": "大概五十岁左右吧",
+      "en": "About 50 years old, I suppose."
+    },
+    {
+      "id": 127,
+      "start": 425.81,
+      "end": 428.97,
+      "ts": "07:05.810 -> 07:08.970",
+      "jp": "60ぐらいなのかな",
+      "jp_html": "60ぐらいなのかな",
+      "zh": "大概有60左右吧",
+      "en": "It's around 60, I suppose."
+    },
+    {
+      "id": 128,
+      "start": 428.97,
+      "end": 430.25,
+      "ts": "07:08.970 -> 07:10.250",
+      "jp": "ちょっとわかんないな",
+      "jp_html": "ちょっとわかんないな",
+      "zh": "有点不太明白呢",
+      "en": "I don't quite understand."
+    },
+    {
+      "id": 129,
+      "start": 430.25,
+      "end": 436.83,
+      "ts": "07:10.250 -> 07:16.830",
+      "jp": "50歳60歳ぐらいの女の人が一人でラーメンを作っている",
+      "jp_html": "50<ruby>歳<rt>とし</rt></ruby>60<ruby>歳<rt>とし</rt></ruby>ぐらいの<ruby>女の人<rt>おんなのひと</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>でラーメンを<ruby>作っ<rt>つくっ</rt></ruby>ている",
+      "zh": "大约50岁到60岁的女人一个人在做拉面",
+      "en": "A woman in her 50s or 60s is making ramen by herself."
+    },
+    {
+      "id": 130,
+      "start": 436.83,
+      "end": 439.9,
+      "ts": "07:16.830 -> 07:19.900",
+      "jp": "僕は思いましたね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>思い<rt>おもい</rt></ruby>ましたね",
+      "zh": "我想起来了呢",
+      "en": "I thought that."
+    },
+    {
+      "id": 131,
+      "start": 439.9,
+      "end": 441.82,
+      "ts": "07:19.900 -> 07:21.820",
+      "jp": "心配しないでください",
+      "jp_html": "<ruby>心配<rt>しんぱい</rt></ruby>しないでください",
+      "zh": "不要担心",
+      "en": "Don't worry about it."
+    },
+    {
+      "id": 132,
+      "start": 441.82,
+      "end": 445.04,
+      "ts": "07:21.820 -> 07:25.040",
+      "jp": "ここはめちゃめちゃ美味しいです",
+      "jp_html": "ここはめちゃめちゃ<ruby>美味しい<rt>おいしい</rt></ruby>です",
+      "zh": "这里非常好吃",
+      "en": "This is really delicious."
+    },
+    {
+      "id": 133,
+      "start": 445.04,
+      "end": 448.52,
+      "ts": "07:25.040 -> 07:28.520",
+      "jp": "あなたたちは本当にラッキーな旅人",
+      "jp_html": "あなたたちは<ruby>本当<rt>ほんとう</rt></ruby>にラッキーな<ruby>旅人<rt>たびびと</rt></ruby>",
+      "zh": "你们真是幸运的旅客",
+      "en": "You guys are really lucky travelers."
+    },
+    {
+      "id": 134,
+      "start": 448.52,
+      "end": 451.96,
+      "ts": "07:28.520 -> 07:31.960",
+      "jp": "ラーメンを楽しんでください",
+      "jp_html": "ラーメンを<ruby>楽し<rt>たのし</rt></ruby>んでください",
+      "zh": "请尽情享受拉面吧",
+      "en": "Please enjoy the ramen."
+    },
+    {
+      "id": 135,
+      "start": 451.96,
+      "end": 455.62,
+      "ts": "07:31.960 -> 07:35.620",
+      "jp": "と言おうと思ったけど何も言わなかった",
+      "jp_html": "と<ruby>言お<rt>いお</rt></ruby>うと<ruby>思った<rt>おもった</rt></ruby>けど<ruby>何も<rt>なにも</rt></ruby><ruby>言わ<rt>いわ</rt></ruby>なかった",
+      "zh": "我想说出口的却是 nothing said",
+      "en": "I wanted to say it, but I didn't say anything."
+    },
+    {
+      "id": 136,
+      "start": 455.62,
+      "end": 458.66,
+      "ts": "07:35.620 -> 07:38.660",
+      "jp": "何も言いませんでしたが",
+      "jp_html": "<ruby>何も<rt>なにも</rt></ruby><ruby>言い<rt>いい</rt></ruby>ませんでしたが",
+      "zh": "我什么也没说，但",
+      "en": "I didn't say anything, but"
+    },
+    {
+      "id": 137,
+      "start": 458.66,
+      "end": 461.32,
+      "ts": "07:38.660 -> 07:41.320",
+      "jp": "めちゃめちゃ美味しいラーメンを",
+      "jp_html": "めちゃめちゃ<ruby>美味しい<rt>おいしい</rt></ruby>ラーメンを",
+      "zh": "超好吃的拉面",
+      "en": "Super delicious ramen"
+    },
+    {
+      "id": 138,
+      "start": 461.32,
+      "end": 464.5,
+      "ts": "07:41.320 -> 07:44.500",
+      "jp": "彼らは喜んでいたと思います",
+      "jp_html": "<ruby>彼ら<rt>かれら</rt></ruby>は<ruby>喜んで<rt>よろこんで</rt></ruby>いたと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "他们很高兴吧",
+      "en": "I think they were happy."
+    },
+    {
+      "id": 139,
+      "start": 464.5,
+      "end": 468.82,
+      "ts": "07:44.500 -> 07:48.820",
+      "jp": "皆さんはどうですか",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>はどうですか",
+      "zh": "您怎么样？",
+      "en": "How about you all?"
+    },
+    {
+      "id": 140,
+      "start": 468.82,
+      "end": 470.68,
+      "ts": "07:48.820 -> 07:50.680",
+      "jp": "ラーメン食べたいですか",
+      "jp_html": "ラーメン<ruby>食べた<rt>たべた</rt></ruby>いですか",
+      "zh": "你想吃拉面吗？",
+      "en": "Do you want to eat ramen?"
+    },
+    {
+      "id": 141,
+      "start": 470.68,
+      "end": 473.76,
+      "ts": "07:50.680 -> 07:53.760",
+      "jp": "寒いとラーメンが美味しいですよね",
+      "jp_html": "<ruby>寒い<rt>さむい</rt></ruby>とラーメンが<ruby>美味しい<rt>おいしい</rt></ruby>ですよね",
+      "zh": "寒冷的话，拉面味道不错吧",
+      "en": "Don't you think ramen tastes better when it's cold?"
+    },
+    {
+      "id": 142,
+      "start": 473.76,
+      "end": 475.7,
+      "ts": "07:53.760 -> 07:55.700",
+      "jp": "寒いからね",
+      "jp_html": "<ruby>寒い<rt>さむい</rt></ruby>からね",
+      "zh": "因为冷啊",
+      "en": "It's cold, you know."
+    },
+    {
+      "id": 143,
+      "start": 475.7,
+      "end": 478.06,
+      "ts": "07:55.700 -> 07:58.060",
+      "jp": "最近急に寒くなって",
+      "jp_html": "<ruby>最近<rt>さいきん</rt></ruby><ruby>急に<rt>きゅうに</rt></ruby><ruby>寒く<rt>さむく</rt></ruby>なって",
+      "zh": "最近突然变冷了",
+      "en": "It suddenly got cold recently."
+    },
+    {
+      "id": 144,
+      "start": 478.06,
+      "end": 481.7,
+      "ts": "07:58.060 -> 08:01.700",
+      "jp": "ラーメンが美味しい季節になりましたね",
+      "jp_html": "ラーメンが<ruby>美味しい<rt>おいしい</rt></ruby><ruby>季節<rt>きせつ</rt></ruby>になりましたね",
+      "zh": "现在是拉面味道很好的季节呢",
+      "en": "It's becoming a great season for ramen, isn't it?"
+    },
+    {
+      "id": 145,
+      "start": 481.7,
+      "end": 486.76,
+      "ts": "08:01.700 -> 08:06.760",
+      "jp": "僕が今日食べたのは醤油ラーメンです",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>食べた<rt>たべた</rt></ruby>のは<ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンです",
+      "zh": "我今天吃了酱油拉面",
+      "en": "I ate soy sauce ramen today."
+    },
+    {
+      "id": 146,
+      "start": 486.76,
+      "end": 490.82,
+      "ts": "08:06.760 -> 08:10.820",
+      "jp": "醤油ラーメンいいですね",
+      "jp_html": "<ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンいいですね",
+      "zh": "酱油拉面不错呢",
+      "en": "Shoyu ramen sounds good."
+    },
+    {
+      "id": 147,
+      "start": 490.82,
+      "end": 495.84,
+      "ts": "08:10.820 -> 08:15.840",
+      "jp": "豚骨ラーメンは美味しいけどちょっと重いですよね",
+      "jp_html": "<ruby>豚骨<rt>とんこつ</rt></ruby>ラーメンは<ruby>美味しい<rt>おいしい</rt></ruby>けどちょっと<ruby>重い<rt>おもい</rt></ruby>ですよね",
+      "zh": "豚骨拉面很好吃，不过稍微有点重口吧",
+      "en": "Tonkotsu ramen is delicious but a bit heavy, isn't it?"
+    },
+    {
+      "id": 148,
+      "start": 495.84,
+      "end": 499.92,
+      "ts": "08:15.840 -> 08:19.920",
+      "jp": "醤油ラーメンはねちょうどいいんですよ",
+      "jp_html": "<ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンはねちょうどいいんですよ",
+      "zh": "酱油拉面正好合适啊",
+      "en": "Shoyu ramen is just right, you know?"
+    },
+    {
+      "id": 149,
+      "start": 499.92,
+      "end": 505.2,
+      "ts": "08:19.920 -> 08:25.200",
+      "jp": "美味しい醤油ラーメンは本当に美味しいですよ",
+      "jp_html": "<ruby>美味しい<rt>おいしい</rt></ruby><ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>美味しい<rt>おいしい</rt></ruby>ですよ",
+      "zh": "真的很好吃的味道鲜美的酱油拉面",
+      "en": "Delicious soy sauce ramen is really delicious, you know?"
+    },
+    {
+      "id": 150,
+      "start": 505.2,
+      "end": 509.08,
+      "ts": "08:25.200 -> 08:29.080",
+      "jp": "もちろん美味しい豚骨ラーメンも美味しいし",
+      "jp_html": "もちろん<ruby>美味しい<rt>おいしい</rt></ruby><ruby>豚骨<rt>とんこつ</rt></ruby>ラーメンも<ruby>美味しい<rt>おいしい</rt></ruby>し",
+      "zh": "当然，美味的猪骨拉面也很棒",
+      "en": "Of course, the delicious pork bone ramen is also delicious."
+    },
+    {
+      "id": 151,
+      "start": 509.08,
+      "end": 510.92,
+      "ts": "08:29.080 -> 08:30.920",
+      "jp": "美味しい味噌ラーメンも美味しいんですけど",
+      "jp_html": "<ruby>美味しい<rt>おいしい</rt></ruby><ruby>味噌<rt>みそ</rt></ruby>ラーメンも<ruby>美味しい<rt>おいしい</rt></ruby>んですけど",
+      "zh": "虽然美味的味噌拉面也很美味",
+      "en": "The tasty miso ramen is also delicious but"
+    },
+    {
+      "id": 152,
+      "start": 510.92,
+      "end": 513.9,
+      "ts": "08:30.920 -> 08:33.900",
+      "jp": "美味しい醤油ラーメンを食べると",
+      "jp_html": "<ruby>美味しい<rt>おいしい</rt></ruby><ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンを<ruby>食べ<rt>たべ</rt></ruby>ると",
+      "zh": "吃美味的酱油拉面会",
+      "en": "Eating delicious soy sauce ramen makes me feel"
+    },
+    {
+      "id": 153,
+      "start": 513.9,
+      "end": 519.64,
+      "ts": "08:33.900 -> 08:39.640",
+      "jp": "ああ俺は東京にいるなぁと思いますね",
+      "jp_html": "ああ<ruby>俺<rt>おれ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>にいるなぁと<ruby>思い<rt>おもい</rt></ruby>ますね",
+      "zh": "啊，我想我是住在东京呢。",
+      "en": "Ah, I think I'm in Tokyo."
+    },
+    {
+      "id": 154,
+      "start": 519.64,
+      "end": 521.62,
+      "ts": "08:39.640 -> 08:41.620",
+      "jp": "まあまあ東京っぽいですね",
+      "jp_html": "まあまあ<ruby>東京<rt>とうきょう</rt></ruby>っぽいですね",
+      "zh": "嗯嗯，有点东京的感觉呢",
+      "en": "It's kind of Tokyo-like, huh?"
+    },
+    {
+      "id": 155,
+      "start": 521.62,
+      "end": 524.84,
+      "ts": "08:41.620 -> 08:44.840",
+      "jp": "醤油ラーメンは東京っぽいです",
+      "jp_html": "<ruby>醤油<rt>しょうゆ</rt></ruby>ラーメンは<ruby>東京<rt>とうきょう</rt></ruby>っぽいです",
+      "zh": "酱油拉面有点东京的味道",
+      "en": "The soy sauce ramen is Tokyo-like."
+    },
+    {
+      "id": 156,
+      "start": 524.84,
+      "end": 527.44,
+      "ts": "08:44.840 -> 08:47.440",
+      "jp": "まあまあまあ",
+      "jp_html": "まあまあまあ",
+      "zh": "嘛嘛嘛",
+      "en": "Well well well"
+    },
+    {
+      "id": 157,
+      "start": 527.44,
+      "end": 530.24,
+      "ts": "08:47.440 -> 08:50.240",
+      "jp": "というわけでそろそろ時間ですね",
+      "jp_html": "というわけでそろそろ<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "所以现在该收工了",
+      "en": "So it's probably time now."
+    },
+    {
+      "id": 158,
+      "start": 530.24,
+      "end": 533.28,
+      "ts": "08:50.240 -> 08:53.280",
+      "jp": "皆さんもおいしいラーメン食べてください",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>もおいしいラーメン<ruby>食べて<rt>たべて</rt></ruby>ください",
+      "zh": "请大家也尝一尝好吃的拉面",
+      "en": "I hope you all also enjoy some delicious ramen."
+    },
+    {
+      "id": 159,
+      "start": 533.28,
+      "end": 534.76,
+      "ts": "08:53.280 -> 08:54.760",
+      "jp": "それではまたね",
+      "jp_html": "それではまたね",
+      "zh": "那我们下次见",
+      "en": "See you later"
+    }
+  ]
+}
