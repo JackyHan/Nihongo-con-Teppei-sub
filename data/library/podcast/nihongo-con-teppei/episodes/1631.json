@@ -1,0 +1,1094 @@
+{
+  "id": "1631",
+  "title": "#1631「お腹がいっぱいだ〜！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1631.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1631.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/18/1631%e3%80%8c%e3%81%8a%e8%85%b9%e3%81%8c%e3%81%84%e3%81%a3%e3%81%b1%e3%81%84%e3%81%a0%e3%80%9c%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.04,
+      "end": 5.28,
+      "ts": "00:01.040 -> 00:05.280",
+      "jp": "借金!今日はお腹がいっぱいだ!",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>!<ruby>今日は<rt>こんにちは</rt></ruby>お<ruby>腹<rt>はら</rt></ruby>がいっぱいだ!",
+      "zh": "借钱！今天我吃得很饱！",
+      "en": "Debt! I'm full today!"
+    },
+    {
+      "id": 1,
+      "start": 8.22,
+      "end": 9.78,
+      "ts": "00:08.220 -> 00:09.780",
+      "jp": "皆さん元気ですか?",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか?",
+      "zh": "你们好嗎？",
+      "en": "Are you all well?"
+    },
+    {
+      "id": 2,
+      "start": 11.22,
+      "end": 17.16,
+      "ts": "00:11.220 -> 00:17.160",
+      "jp": "僕はお腹がいっぱいで少し苦しいですね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>お<ruby>腹<rt>はら</rt></ruby>がいっぱいで<ruby>少し<rt>すこし</rt></ruby><ruby>苦しい<rt>くるしい</rt></ruby>ですね",
+      "zh": "我吃饱了有点不舒服",
+      "en": "I am a little uncomfortable because I am full."
+    },
+    {
+      "id": 3,
+      "start": 17.16,
+      "end": 26.22,
+      "ts": "00:17.160 -> 00:26.220",
+      "jp": "前回、前の回にラーメンの話をしました",
+      "jp_html": "<ruby>前回<rt>ぜんかい</rt></ruby>、<ruby>前<rt>まえ</rt></ruby>の<ruby>回<rt>かい</rt></ruby>にラーメンの<ruby>話<rt>はなし</rt></ruby>をしました",
+      "zh": "上次，我提到了拉面的事情",
+      "en": "Last time, I talked about ramen in the previous session."
+    },
+    {
+      "id": 4,
+      "start": 26.22,
+      "end": 31.8,
+      "ts": "00:26.220 -> 00:31.800",
+      "jp": "僕が美味しいラーメンを食べたという話",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>美味しい<rt>おいしい</rt></ruby>ラーメンを<ruby>食べた<rt>たべた</rt></ruby>という<ruby>話<rt>はなし</rt></ruby>",
+      "zh": "我吃了一顿美味的拉面的故事",
+      "en": "The story of me eating delicious ramen."
+    },
+    {
+      "id": 5,
+      "start": 31.8,
+      "end": 37.44,
+      "ts": "00:31.800 -> 00:37.440",
+      "jp": "お茶の水の美味しいラーメンを食べた話をしたんですが",
+      "jp_html": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>の<ruby>美味しい<rt>おいしい</rt></ruby>ラーメンを<ruby>食べた<rt>たべた</rt></ruby><ruby>話<rt>はなし</rt></ruby>をしたんですが",
+      "zh": "我讲了关于吃过的涩谷美味拉面的事情",
+      "en": "I told a story about eating delicious ramen in Otemachi."
+    },
+    {
+      "id": 6,
+      "start": 37.44,
+      "end": 40.78,
+      "ts": "00:37.440 -> 00:40.780",
+      "jp": "冬だからかな",
+      "jp_html": "<ruby>冬<rt>ふゆ</rt></ruby>だからかな",
+      "zh": "因为是冬天吧",
+      "en": "It's probably because of the winter."
+    },
+    {
+      "id": 7,
+      "start": 40.78,
+      "end": 42.86,
+      "ts": "00:40.780 -> 00:42.860",
+      "jp": "冬だからかな",
+      "jp_html": "<ruby>冬<rt>ふゆ</rt></ruby>だからかな",
+      "zh": "因为是冬天吧",
+      "en": "It's probably because of the winter."
+    },
+    {
+      "id": 8,
+      "start": 42.86,
+      "end": 49.72,
+      "ts": "00:42.860 -> 00:49.720",
+      "jp": "ちょっといつもよりたくさん食べてますね",
+      "jp_html": "ちょっといつもよりたくさん<ruby>食べて<rt>たべて</rt></ruby>ますね",
+      "zh": "你今天吃得比平时多呢",
+      "en": "You're eating a bit more than usual, huh?"
+    },
+    {
+      "id": 9,
+      "start": 49.72,
+      "end": 55.8,
+      "ts": "00:49.720 -> 00:55.800",
+      "jp": "ハイカロリーなものをたくさん食べてますね",
+      "jp_html": "ハイカロリーなものをたくさん<ruby>食べて<rt>たべて</rt></ruby>ますね",
+      "zh": "他吃得高热量的食物很多呢",
+      "en": "You're eating a lot of high-calorie foods, huh?"
+    },
+    {
+      "id": 10,
+      "start": 55.8,
+      "end": 62.52,
+      "ts": "00:55.800 -> 01:02.520",
+      "jp": "ラーメンを食べた日もラーメンの後ドーナッツを食べましたね",
+      "jp_html": "ラーメンを<ruby>食べた<rt>たべた</rt></ruby><ruby>日<rt>にち</rt></ruby>もラーメンの<ruby>後<rt>のち</rt></ruby>ドーナッツを<ruby>食べ<rt>たべ</rt></ruby>ましたね",
+      "zh": "吃了拉面的那天，之后也吃了甜甜圈吧",
+      "en": "I ate doughnuts the day after I had ramen, didn't I?"
+    },
+    {
+      "id": 11,
+      "start": 62.52,
+      "end": 65.78,
+      "ts": "01:02.520 -> 01:05.780",
+      "jp": "ラーメンドーナッツ",
+      "jp_html": "ラーメンドーナッツ",
+      "zh": "拉面甜甜圈",
+      "en": "Ramen doughnuts"
+    },
+    {
+      "id": 12,
+      "start": 65.78,
+      "end": 71.48,
+      "ts": "01:05.780 -> 01:11.480",
+      "jp": "そして今日はあの今日も実はドーナッツを食べたんですけど",
+      "jp_html": "そして<ruby>今日は<rt>こんにちは</rt></ruby>あの<ruby>今日<rt>きょう</rt></ruby>も<ruby>実は<rt>じつは</rt></ruby>ドーナッツを<ruby>食べた<rt>たべた</rt></ruby>んですけど",
+      "zh": "然后今天和往常一样其实吃了甜甜圈 (~(￣▽￣)~)",
+      "en": "And today, as usual, I ate donuts too."
+    },
+    {
+      "id": 13,
+      "start": 71.48,
+      "end": 76.54,
+      "ts": "01:11.480 -> 01:16.540",
+      "jp": "ラーメンの日は昼ご飯にラーメン",
+      "jp_html": "ラーメンの<ruby>日<rt>にち</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>にラーメン",
+      "zh": "面条日中午吃面条",
+      "en": "Noodle Day lunch is ramen"
+    },
+    {
+      "id": 14,
+      "start": 76.54,
+      "end": 80.68,
+      "ts": "01:16.540 -> 01:20.680",
+      "jp": "そしてその後3時ぐらいにドーナッツを食べました",
+      "jp_html": "そしてその<ruby>後<rt>のち</rt></ruby>3<ruby>時<rt>とき</rt></ruby>ぐらいにドーナッツを<ruby>食べ<rt>たべ</rt></ruby>ました",
+      "zh": "然后大约在下午3点吃了甜甜圈",
+      "en": "And then I ate donuts around 3 o'clock."
+    },
+    {
+      "id": 15,
+      "start": 80.68,
+      "end": 86.14,
+      "ts": "01:20.680 -> 01:26.140",
+      "jp": "今日は3時ぐらいにドーナツを食べて",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>3<ruby>時<rt>とき</rt></ruby>ぐらいにドーナツを<ruby>食べて<rt>たべて</rt></ruby>",
+      "zh": "今天大约三点吃了甜甜圈",
+      "en": "I ate donuts around 3 o'clock today"
+    },
+    {
+      "id": 16,
+      "start": 86.14,
+      "end": 89.96,
+      "ts": "01:26.140 -> 01:29.960",
+      "jp": "晩御飯にカレーライスを食べました",
+      "jp_html": "<ruby>晩御飯<rt>ばんごはん</rt></ruby>にカレーライスを<ruby>食べ<rt>たべ</rt></ruby>ました",
+      "zh": "晚餐吃了咖喱饭",
+      "en": "I had curry rice for dinner."
+    },
+    {
+      "id": 17,
+      "start": 89.96,
+      "end": 97.94,
+      "ts": "01:29.960 -> 01:37.940",
+      "jp": "なんかねテレビを見ていたんですね",
+      "jp_html": "なんかねテレビを<ruby>見て<rt>みて</rt></ruby>いたんですね",
+      "zh": "原来你是在看电视呢",
+      "en": "You know, I was watching TV."
+    },
+    {
+      "id": 18,
+      "start": 97.94,
+      "end": 105.86,
+      "ts": "01:37.940 -> 01:45.860",
+      "jp": "テレビを見ていたらカレーの番組だったんですね",
+      "jp_html": "テレビを<ruby>見て<rt>みて</rt></ruby>いたらカレーの<ruby>番組<rt>ばんぐみ</rt></ruby>だったんですね",
+      "zh": "我正在看电视，原来是个 curry 纪录片啊",
+      "en": "I was watching TV and it was a curry program, huh?"
+    },
+    {
+      "id": 19,
+      "start": 105.86,
+      "end": 107.24,
+      "ts": "01:45.860 -> 01:47.240",
+      "jp": "カレーについて",
+      "jp_html": "カレーについて",
+      "zh": "关于咖喱",
+      "en": "About curry"
+    },
+    {
+      "id": 20,
+      "start": 107.24,
+      "end": 114.34,
+      "ts": "01:47.240 -> 01:54.340",
+      "jp": "なんかあのまあ美味しいカレーを作るみたいな番組で",
+      "jp_html": "なんかあのまあ<ruby>美味しい<rt>おいしい</rt></ruby>カレーを<ruby>作る<rt>つくる</rt></ruby>みたいな<ruby>番組<rt>ばんぐみ</rt></ruby>で",
+      "zh": "好像那个啊，像做美味咖喱的节目一样",
+      "en": "Something like a show where they make delicious curry"
+    },
+    {
+      "id": 21,
+      "start": 114.34,
+      "end": 117.2,
+      "ts": "01:54.340 -> 01:57.200",
+      "jp": "まあ料理のテレビ番組ですよね",
+      "jp_html": "まあ<ruby>料理<rt>りょうり</rt></ruby>のテレビ<ruby>番組<rt>ばんぐみ</rt></ruby>ですよね",
+      "zh": "毕竟是一档烹饪电视节目吧",
+      "en": "Well, it's a TV show about cooking, right?"
+    },
+    {
+      "id": 22,
+      "start": 117.2,
+      "end": 122.1,
+      "ts": "01:57.200 -> 02:02.100",
+      "jp": "まあ日本にはたくさんの料理のテレビ番組がありますね",
+      "jp_html": "まあ<ruby>日本<rt>にっぽん</rt></ruby>にはたくさんの<ruby>料理<rt>りょうり</rt></ruby>のテレビ<ruby>番組<rt>ばんぐみ</rt></ruby>がありますね",
+      "zh": "日本确实有很多烹饪电视节目呢",
+      "en": "There are many cooking TV shows in Japan, you know?"
+    },
+    {
+      "id": 23,
+      "start": 122.1,
+      "end": 125.04,
+      "ts": "02:02.100 -> 02:05.040",
+      "jp": "料理とか食べ物とか",
+      "jp_html": "<ruby>料理<rt>りょうり</rt></ruby>とか<ruby>食べ物<rt>たべもの</rt></ruby>とか",
+      "zh": "料理或食物",
+      "en": "Cooking or food"
+    },
+    {
+      "id": 24,
+      "start": 125.04,
+      "end": 130.76,
+      "ts": "02:05.040 -> 02:10.760",
+      "jp": "毎日毎日食べ物食べ物食べ物食べ物",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎日<rt>まいにち</rt></ruby><ruby>食べ物<rt>たべもの</rt></ruby><ruby>食べ物<rt>たべもの</rt></ruby><ruby>食べ物<rt>たべもの</rt></ruby><ruby>食べ物<rt>たべもの</rt></ruby>",
+      "zh": "天天吃吃吃吃",
+      "en": "Day after day food food food food"
+    },
+    {
+      "id": 25,
+      "start": 130.76,
+      "end": 136.06,
+      "ts": "02:10.760 -> 02:16.060",
+      "jp": "まあそれを見ているとやっぱり食べたくなるんですよね",
+      "jp_html": "まあそれを<ruby>見て<rt>みて</rt></ruby>いるとやっぱり<ruby>食べた<rt>たべた</rt></ruby>くなるんですよね",
+      "zh": "看着确实还是想吃呢",
+      "en": "Well, seeing that makes me want to eat it anyway."
+    },
+    {
+      "id": 26,
+      "start": 136.06,
+      "end": 141.18,
+      "ts": "02:16.060 -> 02:21.180",
+      "jp": "カレーライスを1時間ぐらい見てました",
+      "jp_html": "カレーライスを1<ruby>時間<rt>じかん</rt></ruby>ぐらい<ruby>見て<rt>みて</rt></ruby>ました",
+      "zh": "我看了咖喱饭大约一个小时",
+      "en": "I was watching curry rice for about an hour."
+    },
+    {
+      "id": 27,
+      "start": 141.18,
+      "end": 147.14,
+      "ts": "02:21.180 -> 02:27.140",
+      "jp": "1時間ぐらいカレーライスを見てたらもちろん食べたくなるでしょ",
+      "jp_html": "1<ruby>時間<rt>じかん</rt></ruby>ぐらいカレーライスを<ruby>見て<rt>みて</rt></ruby>たらもちろん<ruby>食べた<rt>たべた</rt></ruby>くなるでしょ",
+      "zh": "看了一会儿咖喱饭当然就会想吃了吧",
+      "en": "If you look at curry rice for about an hour, of course you'll start to get hungry, right?"
+    },
+    {
+      "id": 28,
+      "start": 147.14,
+      "end": 155.5,
+      "ts": "02:27.140 -> 02:35.500",
+      "jp": "だから台所に行ってキッチンに行って作り始めました",
+      "jp_html": "だから<ruby>台所<rt>だいどころ</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>キッチンに<ruby>行って<rt>いって</rt></ruby><ruby>作り<rt>つくり</rt></ruby><ruby>始め<rt>はじめ</rt></ruby>ました",
+      "zh": "所以我去厨房开始做了起来",
+      "en": "So I went to the kitchen and started making it."
+    },
+    {
+      "id": 29,
+      "start": 156.98,
+      "end": 159.94,
+      "ts": "02:36.980 -> 02:39.940",
+      "jp": "幸いなことに幸いなことに",
+      "jp_html": "<ruby>幸い<rt>さいわい</rt></ruby>なことに<ruby>幸い<rt>さいわい</rt></ruby>なことに",
+      "zh": "幸亏幸亏",
+      "en": "Fortunately fortunately"
+    },
+    {
+      "id": 30,
+      "start": 159.94,
+      "end": 161.74,
+      "ts": "02:39.940 -> 02:41.740",
+      "jp": "いいことに",
+      "jp_html": "いいことに",
+      "zh": "好事",
+      "en": "Good thing"
+    },
+    {
+      "id": 31,
+      "start": 161.74,
+      "end": 164.8,
+      "ts": "02:41.740 -> 02:44.800",
+      "jp": "幸いなことにラッキーなことに",
+      "jp_html": "<ruby>幸い<rt>さいわい</rt></ruby>なことにラッキーなことに",
+      "zh": "幸亏幸运地",
+      "en": "Fortunately"
+    },
+    {
+      "id": 32,
+      "start": 164.8,
+      "end": 168.64,
+      "ts": "02:44.800 -> 02:48.640",
+      "jp": "カレーライスを作る材料がすべてありました",
+      "jp_html": "カレーライスを<ruby>作る<rt>つくる</rt></ruby><ruby>材料<rt>ざいりょう</rt></ruby>がすべてありました",
+      "zh": "咖喱饭的所有食材都齐全了",
+      "en": "All the ingredients for curry rice were there."
+    },
+    {
+      "id": 33,
+      "start": 168.64,
+      "end": 174.68,
+      "ts": "02:48.640 -> 02:54.680",
+      "jp": "冷蔵庫の中には鶏肉があった",
+      "jp_html": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>は<ruby>鶏肉<rt>とりにく</rt></ruby>があった",
+      "zh": "冰箱里有鸡肉",
+      "en": "There was chicken in the refrigerator."
+    },
+    {
+      "id": 34,
+      "start": 174.68,
+      "end": 178.26,
+      "ts": "02:54.680 -> 02:58.260",
+      "jp": "そして玉ねぎ",
+      "jp_html": "そして<ruby>玉<rt>たま</rt></ruby>ねぎ",
+      "zh": "然后是洋葱",
+      "en": "and the onion"
+    },
+    {
+      "id": 35,
+      "start": 178.26,
+      "end": 180.5,
+      "ts": "02:58.260 -> 03:00.500",
+      "jp": "じゃがいも",
+      "jp_html": "じゃがいも",
+      "zh": "土豆",
+      "en": "potato"
+    },
+    {
+      "id": 36,
+      "start": 180.5,
+      "end": 181.5,
+      "ts": "03:00.500 -> 03:01.500",
+      "jp": "人参",
+      "jp_html": "<ruby>人参<rt>にんじん</rt></ruby>",
+      "zh": "人参",
+      "en": "ginseng"
+    },
+    {
+      "id": 37,
+      "start": 181.5,
+      "end": 183.8,
+      "ts": "03:01.500 -> 03:03.800",
+      "jp": "あとカレー粉",
+      "jp_html": "あとカレー<ruby>粉<rt>こな</rt></ruby>",
+      "zh": "还有咖喱粉",
+      "en": "and curry powder"
+    },
+    {
+      "id": 38,
+      "start": 183.8,
+      "end": 188.46,
+      "ts": "03:03.800 -> 03:08.460",
+      "jp": "ゴールデンカレーの中辛がありました",
+      "jp_html": "ゴールデンカレーの<ruby>中辛<rt>ちゅうから</rt></ruby>がありました",
+      "zh": "金子 curry 中辣有",
+      "en": "The medium spice level Golden Curry was available."
+    },
+    {
+      "id": 39,
+      "start": 188.46,
+      "end": 191.9,
+      "ts": "03:08.460 -> 03:11.900",
+      "jp": "真ん中ぐらいの辛さね",
+      "jp_html": "<ruby>真ん中<rt>まんなか</rt></ruby>ぐらいの<ruby>辛さ<rt>つらさ</rt></ruby>ね",
+      "zh": "大概中间程度的辣度吧",
+      "en": "It's about the medium level of spiciness, right?"
+    },
+    {
+      "id": 40,
+      "start": 191.9,
+      "end": 197.58,
+      "ts": "03:11.900 -> 03:17.580",
+      "jp": "甘口じゃない辛口じゃない中辛があって",
+      "jp_html": "<ruby>甘口<rt>あまくち</rt></ruby>じゃない<ruby>辛口<rt>からくち</rt></ruby>じゃない<ruby>中辛<rt>ちゅうから</rt></ruby>があって",
+      "zh": "既不是甜口，也不是辣口，还有中辣的。",
+      "en": "There's a medium spicy option that's not sweet and not moderately spicy."
+    },
+    {
+      "id": 41,
+      "start": 197.58,
+      "end": 203.02,
+      "ts": "03:17.580 -> 03:23.020",
+      "jp": "作りましたねチキンカレー",
+      "jp_html": "<ruby>作り<rt>つくり</rt></ruby>ましたねチキンカレー",
+      "zh": "你做了鸡肉咖喱吧",
+      "en": "You made chicken curry, huh?"
+    },
+    {
+      "id": 42,
+      "start": 203.02,
+      "end": 207.14,
+      "ts": "03:23.020 -> 03:27.140",
+      "jp": "結果はというととても美味しくできました",
+      "jp_html": "<ruby>結果<rt>けっか</rt></ruby>はというととても<ruby>美味しく<rt>おいしく</rt></ruby>できました",
+      "zh": "结果做得非常好吃",
+      "en": "And the result was that it turned out very delicious."
+    },
+    {
+      "id": 43,
+      "start": 207.14,
+      "end": 210.5,
+      "ts": "03:27.140 -> 03:30.500",
+      "jp": "これが問題ですね",
+      "jp_html": "これが<ruby>問題<rt>もんだい</rt></ruby>ですね",
+      "zh": "这就是问题所在。",
+      "en": "This is the problem, huh?"
+    },
+    {
+      "id": 44,
+      "start": 210.5,
+      "end": 213.06,
+      "ts": "03:30.500 -> 03:33.060",
+      "jp": "夜8時",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>8<ruby>時<rt>とき</rt></ruby>",
+      "zh": "晚上8点",
+      "en": "Night 8 o'clock"
+    },
+    {
+      "id": 45,
+      "start": 213.06,
+      "end": 217.04,
+      "ts": "03:33.060 -> 03:37.040",
+      "jp": "子供と奥さんは",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>と<ruby>奥さん<rt>おくさん</rt></ruby>は",
+      "zh": "孩子和妻子",
+      "en": "The children and wife"
+    },
+    {
+      "id": 46,
+      "start": 217.04,
+      "end": 219.06,
+      "ts": "03:37.040 -> 03:39.060",
+      "jp": "なんかもっと早く食べた",
+      "jp_html": "なんかもっと<ruby>早く<rt>はやく</rt></ruby><ruby>食べた<rt>たべた</rt></ruby>",
+      "zh": "也不知道为什么吃得更快些",
+      "en": "Somebody should have eaten it earlier."
+    },
+    {
+      "id": 47,
+      "start": 219.06,
+      "end": 221.34,
+      "ts": "03:39.060 -> 03:41.340",
+      "jp": "僕だけね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>だけね",
+      "zh": "只有我才行",
+      "en": "It's just me."
+    },
+    {
+      "id": 48,
+      "start": 221.34,
+      "end": 225.46,
+      "ts": "03:41.340 -> 03:45.460",
+      "jp": "子供と奥さんは違うものを食べましたね",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>と<ruby>奥さん<rt>おくさん</rt></ruby>は<ruby>違う<rt>ちがう</rt></ruby>ものを<ruby>食べ<rt>たべ</rt></ruby>ましたね",
+      "zh": "你们夫妻俩吃的是不同的东西吧？",
+      "en": "You ate different things from your children, I presume?"
+    },
+    {
+      "id": 49,
+      "start": 225.46,
+      "end": 226.66,
+      "ts": "03:45.460 -> 03:46.660",
+      "jp": "スープとか",
+      "jp_html": "スープとか",
+      "zh": "汤类",
+      "en": "Soup and stuff."
+    },
+    {
+      "id": 50,
+      "start": 226.66,
+      "end": 230.66,
+      "ts": "03:46.660 -> 03:50.660",
+      "jp": "何食べてたかな",
+      "jp_html": "<ruby>何<rt>なに</rt></ruby><ruby>食べて<rt>たべて</rt></ruby>たかな",
+      "zh": "你吃什么呢",
+      "en": "What did you eat, though?"
+    },
+    {
+      "id": 51,
+      "start": 230.66,
+      "end": 234.54,
+      "ts": "03:50.660 -> 03:54.540",
+      "jp": "野菜とか結構健康的に食べてましたね",
+      "jp_html": "<ruby>野菜<rt>やさい</rt></ruby>とか<ruby>結構<rt>けっこう</rt></ruby><ruby>健康的<rt>けんこうてき</rt></ruby>に<ruby>食べて<rt>たべて</rt></ruby>ましたね",
+      "zh": "他挺注重吃些蔬菜，挺健康的做法。",
+      "en": "He was actually eating quite healthily with vegetables."
+    },
+    {
+      "id": 52,
+      "start": 234.54,
+      "end": 235.38,
+      "ts": "03:54.540 -> 03:55.380",
+      "jp": "納豆とか",
+      "jp_html": "<ruby>納豆<rt>なっとう</rt></ruby>とか",
+      "zh": "纳豆或者",
+      "en": "Natto or soybeans fermented into natto."
+    },
+    {
+      "id": 53,
+      "start": 235.38,
+      "end": 236.78,
+      "ts": "03:55.380 -> 03:56.780",
+      "jp": "僕だけ",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>だけ",
+      "zh": "只有我",
+      "en": "Just me"
+    },
+    {
+      "id": 54,
+      "start": 236.78,
+      "end": 241.64,
+      "ts": "03:56.780 -> 04:01.640",
+      "jp": "いや俺は今日カレーライスを食べるんだ",
+      "jp_html": "いや<ruby>俺<rt>おれ</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>カレーライスを<ruby>食べ<rt>たべ</rt></ruby>るんだ",
+      "zh": "我不，今天我要吃咖喱饭",
+      "en": "No, I am going to eat curry rice today."
+    },
+    {
+      "id": 55,
+      "start": 241.64,
+      "end": 247.04,
+      "ts": "04:01.640 -> 04:07.040",
+      "jp": "そう言って一人でカレーライスを準備して",
+      "jp_html": "そう<ruby>言って<rt>いって</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>でカレーライスを<ruby>準備<rt>じゅんび</rt></ruby>して",
+      "zh": "这么说后，自己准备了咖喱饭",
+      "en": "Saying that, they prepared curry rice alone."
+    },
+    {
+      "id": 56,
+      "start": 247.04,
+      "end": 250.28,
+      "ts": "04:07.040 -> 04:10.280",
+      "jp": "カレーだからたくさん作りました",
+      "jp_html": "カレーだからたくさん<ruby>作り<rt>つくり</rt></ruby>ました",
+      "zh": "因为是咖喱，所以做了很多",
+      "en": "I made a lot because it's curry."
+    },
+    {
+      "id": 57,
+      "start": 250.28,
+      "end": 253.98,
+      "ts": "04:10.280 -> 04:13.980",
+      "jp": "多分奥さんと子供は明日食べるんじゃないかな",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>奥さん<rt>おくさん</rt></ruby>と<ruby>子供<rt>こども</rt></ruby>は<ruby>明日<rt>あした</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>るんじゃないかな",
+      "zh": "大概夫人和孩子明天可能会吃吧",
+      "en": "Probably my wife and kids will eat tomorrow."
+    },
+    {
+      "id": 58,
+      "start": 253.98,
+      "end": 260.68,
+      "ts": "04:13.980 -> 04:20.680",
+      "jp": "とにかけカレーライスを作って夜8時めちゃめちゃ美味しいカレーライス",
+      "jp_html": "とにかけカレーライスを<ruby>作っ<rt>つくっ</rt></ruby>て<ruby>夜<rt>よる</rt></ruby>8<ruby>時<rt>とき</rt></ruby>めちゃめちゃ<ruby>美味しい<rt>おいしい</rt></ruby>カレーライス",
+      "zh": "到了晚上八点，我做了咖喱饭，真的超级好吃",
+      "en": "I made curry rice at 8 o'clock and it's really, really delicious!"
+    },
+    {
+      "id": 59,
+      "start": 260.68,
+      "end": 264.82,
+      "ts": "04:20.680 -> 04:24.820",
+      "jp": "だから食べましたねもぐもぐもぐもぐ",
+      "jp_html": "だから<ruby>食べ<rt>たべ</rt></ruby>ましたねもぐもぐもぐもぐ",
+      "zh": "所以你吃了吃吃吃",
+      "en": "So you ate, mmm mmm mmm mmm"
+    },
+    {
+      "id": 60,
+      "start": 264.82,
+      "end": 269.28,
+      "ts": "04:24.820 -> 04:29.280",
+      "jp": "そしておかわりしましたねもちろん",
+      "jp_html": "そしておかわりしましたねもちろん",
+      "zh": "然后又加了一份当然",
+      "en": "And I got an extra portion of course."
+    },
+    {
+      "id": 61,
+      "start": 269.28,
+      "end": 270.64,
+      "ts": "04:29.280 -> 04:30.640",
+      "jp": "もぐもぐもぐもぐ",
+      "jp_html": "もぐもぐもぐもぐ",
+      "zh": "咕噜咕噜咕噜咕噜",
+      "en": "Mugmugmugmug"
+    },
+    {
+      "id": 62,
+      "start": 270.64,
+      "end": 274.14,
+      "ts": "04:30.640 -> 04:34.140",
+      "jp": "たくさんのご飯とたくさんのカレー",
+      "jp_html": "たくさんのご<ruby>飯<rt>めし</rt></ruby>とたくさんのカレー",
+      "zh": "很多饭和很多咖喱",
+      "en": "Lots of rice and lots of curry"
+    },
+    {
+      "id": 63,
+      "start": 274.14,
+      "end": 278.44,
+      "ts": "04:34.140 -> 04:38.440",
+      "jp": "そしたら今お腹が苦しいですよ",
+      "jp_html": "そしたら<ruby>今<rt>いま</rt></ruby>お<ruby>腹<rt>はら</rt></ruby>が<ruby>苦しい<rt>くるしい</rt></ruby>ですよ",
+      "zh": "然后我现在肚子疼。",
+      "en": "Then my stomach is hurting now."
+    },
+    {
+      "id": 64,
+      "start": 278.44,
+      "end": 280.18,
+      "ts": "04:38.440 -> 04:40.180",
+      "jp": "食べ過ぎて",
+      "jp_html": "<ruby>食べ<rt>たべ</rt></ruby><ruby>過ぎ<rt>すぎ</rt></ruby>て",
+      "zh": "吃太多了",
+      "en": "Eaten too much"
+    },
+    {
+      "id": 65,
+      "start": 280.18,
+      "end": 282.18,
+      "ts": "04:40.180 -> 04:42.180",
+      "jp": "今8時30分",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>8<ruby>時<rt>とき</rt></ruby>30<ruby>分<rt>ふん</rt></ruby>",
+      "zh": "现在是8点30分",
+      "en": "It's 8:30 now"
+    },
+    {
+      "id": 66,
+      "start": 282.18,
+      "end": 285.18,
+      "ts": "04:42.180 -> 04:45.180",
+      "jp": "めっちゃお腹が苦しいです",
+      "jp_html": "めっちゃお<ruby>腹<rt>はら</rt></ruby>が<ruby>苦しい<rt>くるしい</rt></ruby>です",
+      "zh": "我的肚子好疼",
+      "en": "I really have a bad stomach ache."
+    },
+    {
+      "id": 67,
+      "start": 285.18,
+      "end": 287.82,
+      "ts": "04:45.180 -> 04:47.820",
+      "jp": "これは誰のせいでしょう",
+      "jp_html": "これは<ruby>誰<rt>だれ</rt></ruby>のせいでしょう",
+      "zh": "这是谁的错呢",
+      "en": "Whose fault is this?"
+    },
+    {
+      "id": 68,
+      "start": 287.82,
+      "end": 289.94,
+      "ts": "04:47.820 -> 04:49.940",
+      "jp": "テレビのせい",
+      "jp_html": "テレビのせい",
+      "zh": "电视的原因",
+      "en": "It's because of the TV."
+    },
+    {
+      "id": 69,
+      "start": 289.94,
+      "end": 292.2,
+      "ts": "04:49.940 -> 04:52.200",
+      "jp": "そして料理が得意な",
+      "jp_html": "そして<ruby>料理<rt>りょうり</rt></ruby>が<ruby>得意<rt>とくい</rt></ruby>な",
+      "zh": "然后烹饪很在行",
+      "en": "And they are skilled in cooking."
+    },
+    {
+      "id": 70,
+      "start": 292.2,
+      "end": 294.14,
+      "ts": "04:52.200 -> 04:54.140",
+      "jp": "まあまあ得意じゃないけど",
+      "jp_html": "まあまあ<ruby>得意<rt>とくい</rt></ruby>じゃないけど",
+      "zh": "还好啦，不是很擅长吧",
+      "en": "Well, I'm not particularly good at it, but..."
+    },
+    {
+      "id": 71,
+      "start": 294.14,
+      "end": 296.34,
+      "ts": "04:54.140 -> 04:56.340",
+      "jp": "まあまあ得意な",
+      "jp_html": "まあまあ<ruby>得意<rt>とくい</rt></ruby>な",
+      "zh": "还行，还算在行",
+      "en": "Pretty much in my comfort zone"
+    },
+    {
+      "id": 72,
+      "start": 296.34,
+      "end": 298.2,
+      "ts": "04:56.340 -> 04:58.200",
+      "jp": "自分のせいですね",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>のせいですね",
+      "zh": "这是你的错。",
+      "en": "It's my own fault."
+    },
+    {
+      "id": 73,
+      "start": 298.2,
+      "end": 302.04,
+      "ts": "04:58.200 -> 05:02.040",
+      "jp": "はい皆さんも気をつけてください",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby>も<ruby>気を<rt>きを</rt></ruby>つけてください",
+      "zh": "大家也要小心点",
+      "en": "Yes, please also be careful."
+    },
+    {
+      "id": 74,
+      "start": 302.04,
+      "end": 304.6,
+      "ts": "05:02.040 -> 05:04.600",
+      "jp": "カレーライスを食べるのはいいですよ",
+      "jp_html": "カレーライスを<ruby>食べ<rt>たべ</rt></ruby>るのはいいですよ",
+      "zh": "吃咖喱饭很好啊",
+      "en": "Eating curry rice is good."
+    },
+    {
+      "id": 75,
+      "start": 304.6,
+      "end": 308.74,
+      "ts": "05:04.600 -> 05:08.740",
+      "jp": "いいけどまあ食べすぎない方がいいんじゃないかな",
+      "jp_html": "いいけどまあ<ruby>食べ<rt>たべ</rt></ruby>すぎない<ruby>方が<rt>ほうが</rt></ruby>いいんじゃないかな",
+      "zh": "还不错，不过还是不要吃太多比较好吧",
+      "en": "It's good, but maybe it's better not to eat too much."
+    },
+    {
+      "id": 76,
+      "start": 308.74,
+      "end": 313.98,
+      "ts": "05:08.740 -> 05:13.980",
+      "jp": "特に夜はちょっと苦しくなるね",
+      "jp_html": "<ruby>特に<rt>とくに</rt></ruby><ruby>夜<rt>よる</rt></ruby>はちょっと<ruby>苦しく<rt>くるしく</rt></ruby>なるね",
+      "zh": "特别是晚上会有点难受呢",
+      "en": "Especially at night, it becomes a little tough, doesn't it?"
+    },
+    {
+      "id": 77,
+      "start": 313.98,
+      "end": 317.08,
+      "ts": "05:13.980 -> 05:17.080",
+      "jp": "まあこの後どうしようかな",
+      "jp_html": "まあこの<ruby>後ど<rt>あとど</rt></ruby>うしようかな",
+      "zh": "那之后怎么办呢",
+      "en": "Well, what should I do next?"
+    },
+    {
+      "id": 78,
+      "start": 317.08,
+      "end": 321.6,
+      "ts": "05:17.080 -> 05:21.600",
+      "jp": "外はちょっと寒いので散歩もしたくないし",
+      "jp_html": "<ruby>外<rt>そと</rt></ruby>はちょっと<ruby>寒い<rt>さむい</rt></ruby>ので<ruby>散歩<rt>さんぽ</rt></ruby>もしたくないし",
+      "zh": "外面有点冷，所以不想出去散步",
+      "en": "It's a little cold outside so I don't really want to go for a walk."
+    },
+    {
+      "id": 79,
+      "start": 321.6,
+      "end": 324.54,
+      "ts": "05:21.600 -> 05:24.540",
+      "jp": "まあ映画でも見るかな",
+      "jp_html": "まあ<ruby>映画<rt>えいが</rt></ruby>でも<ruby>見る<rt>みる</rt></ruby>かな",
+      "zh": "maybe 我去看电影吧",
+      "en": "I might watch a movie."
+    },
+    {
+      "id": 80,
+      "start": 324.54,
+      "end": 328.56,
+      "ts": "05:24.540 -> 05:28.560",
+      "jp": "あの食べ物の映画は見たくないですね",
+      "jp_html": "あの<ruby>食べ物<rt>たべもの</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>は<ruby>見た<rt>みた</rt></ruby>くないですね",
+      "zh": "那个食物的电影不想看",
+      "en": "I don't want to see a movie about that food."
+    },
+    {
+      "id": 81,
+      "start": 328.56,
+      "end": 331.84,
+      "ts": "05:28.560 -> 05:31.840",
+      "jp": "もう食べ物は見たくない",
+      "jp_html": "もう<ruby>食べ物<rt>たべもの</rt></ruby>は<ruby>見た<rt>みた</rt></ruby>くない",
+      "zh": "我已经不想看见食物了",
+      "en": "I don't want to see food anymore."
+    },
+    {
+      "id": 82,
+      "start": 331.84,
+      "end": 333.04,
+      "ts": "05:31.840 -> 05:33.040",
+      "jp": "何かこう",
+      "jp_html": "<ruby>何か<rt>なにか</rt></ruby>こう",
+      "zh": "好像有什么",
+      "en": "Something like this"
+    },
+    {
+      "id": 83,
+      "start": 333.04,
+      "end": 335.04,
+      "ts": "05:33.040 -> 05:35.040",
+      "jp": "何がいいかな",
+      "jp_html": "<ruby>何<rt>なに</rt></ruby>がいいかな",
+      "zh": "你觉得什么呢",
+      "en": "What's good?"
+    },
+    {
+      "id": 84,
+      "start": 335.04,
+      "end": 336.7,
+      "ts": "05:35.040 -> 05:36.700",
+      "jp": "ホラー映画",
+      "jp_html": "ホラー<ruby>映画<rt>えいが</rt></ruby>",
+      "zh": "恐怖电影",
+      "en": "Horror movie"
+    },
+    {
+      "id": 85,
+      "start": 336.7,
+      "end": 339.24,
+      "ts": "05:36.700 -> 05:39.240",
+      "jp": "ホラー映画はどうですかね",
+      "jp_html": "ホラー<ruby>映画<rt>えいが</rt></ruby>はどうですかね",
+      "zh": "恐怖电影怎么样呢？",
+      "en": "How about horror movies?"
+    },
+    {
+      "id": 86,
+      "start": 339.24,
+      "end": 342.44,
+      "ts": "05:39.240 -> 05:42.440",
+      "jp": "食べたものがこう出てきそうでちょっと",
+      "jp_html": "<ruby>食べた<rt>たべた</rt></ruby>ものがこう<ruby>出て<rt>でて</rt></ruby>きそうでちょっと",
+      "zh": "吃的东西好像都要出来了，有点儿",
+      "en": "It feels like what I ate is coming out, sort of awkwardly."
+    },
+    {
+      "id": 87,
+      "start": 342.44,
+      "end": 344.54,
+      "ts": "05:42.440 -> 05:44.540",
+      "jp": "それもやめた方がいいかな",
+      "jp_html": "それもやめた<ruby>方が<rt>ほうが</rt></ruby>いいかな",
+      "zh": "那 maybe 值得考虑停下了比较好呢",
+      "en": "Maybe it's better to stop that too."
+    },
+    {
+      "id": 88,
+      "start": 344.54,
+      "end": 348.56,
+      "ts": "05:44.540 -> 05:48.560",
+      "jp": "なんかねラブストーリーとか見たくないですね",
+      "jp_html": "なんかねラブストーリーとか<ruby>見た<rt>みた</rt></ruby>くないですね",
+      "zh": "嗯，我不想去看爱情故事了。",
+      "en": "I don't really want to watch love stories, though."
+    },
+    {
+      "id": 89,
+      "start": 348.56,
+      "end": 351.58,
+      "ts": "05:48.560 -> 05:51.580",
+      "jp": "なんかもうたくさん食べたら",
+      "jp_html": "なんかもうたくさん<ruby>食べた<rt>たべた</rt></ruby>ら",
+      "zh": "吃了很多东西",
+      "en": "Somewhere, after eating a lot..."
+    },
+    {
+      "id": 90,
+      "start": 351.58,
+      "end": 353.96,
+      "ts": "05:51.580 -> 05:53.960",
+      "jp": "もう満足してしまって",
+      "jp_html": "もう<ruby>満足<rt>まんぞく</rt></ruby>してしまって",
+      "zh": "我已经满意了",
+      "en": "I have already become satisfied."
+    },
+    {
+      "id": 91,
+      "start": 353.96,
+      "end": 356.0,
+      "ts": "05:53.960 -> 05:56.000",
+      "jp": "もうそういうのはいいな",
+      "jp_html": "もうそういうのはいいな",
+      "zh": "这种事算了好了",
+      "en": "Okay, let's move on."
+    },
+    {
+      "id": 92,
+      "start": 356.0,
+      "end": 358.2,
+      "ts": "05:56.000 -> 05:58.200",
+      "jp": "そういうのはもう見なくていいな",
+      "jp_html": "そういうのはもう<ruby>見な<rt>みな</rt></ruby>くていいな",
+      "zh": "这种东西就不要再看了吧",
+      "en": "I don't need to see that kind of thing anymore."
+    },
+    {
+      "id": 93,
+      "start": 358.2,
+      "end": 360.46,
+      "ts": "05:58.200 -> 06:00.460",
+      "jp": "やっぱりあれかな",
+      "jp_html": "やっぱりあれかな",
+      "zh": "果然可能是那个吧",
+      "en": "Probably that's it."
+    },
+    {
+      "id": 94,
+      "start": 360.46,
+      "end": 363.1,
+      "ts": "06:00.460 -> 06:03.100",
+      "jp": "サイエンスフィクションですかね",
+      "jp_html": "サイエンスフィクションですかね",
+      "zh": "这应该是科幻吧",
+      "en": "Is it science fiction, I guess?"
+    },
+    {
+      "id": 95,
+      "start": 363.1,
+      "end": 364.12,
+      "ts": "06:03.100 -> 06:04.120",
+      "jp": "SF",
+      "jp_html": "SF",
+      "zh": "SF",
+      "en": "San Francisco"
+    },
+    {
+      "id": 96,
+      "start": 364.12,
+      "end": 369.1,
+      "ts": "06:04.120 -> 06:09.100",
+      "jp": "SFは食べ物はほとんど出てこないからね",
+      "jp_html": "SFは<ruby>食べ物<rt>たべもの</rt></ruby>はほとんど<ruby>出て<rt>でて</rt></ruby>こないからね",
+      "zh": "SF是几乎没有食物出现啊",
+      "en": "SF is almost never about food."
+    },
+    {
+      "id": 97,
+      "start": 369.1,
+      "end": 371.1,
+      "ts": "06:09.100 -> 06:11.100",
+      "jp": "あれはいいですね",
+      "jp_html": "あれはいいですね",
+      "zh": "那真不错呢",
+      "en": "That's nice, isn't it?"
+    },
+    {
+      "id": 98,
+      "start": 371.1,
+      "end": 374.88,
+      "ts": "06:11.100 -> 06:14.880",
+      "jp": "じゃあ夜はSFでも見たいと思います",
+      "jp_html": "じゃあ<ruby>夜<rt>よる</rt></ruby>はSFでも<ruby>見た<rt>みた</rt></ruby>いと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "那我就想看看科幻电影了",
+      "en": "I'll also want to watch some SF at night."
+    },
+    {
+      "id": 99,
+      "start": 374.88,
+      "end": 377.8,
+      "ts": "06:14.880 -> 06:17.800",
+      "jp": "もちろんポップコーンは食べません",
+      "jp_html": "もちろんポップコーンは<ruby>食べ<rt>たべ</rt></ruby>ません",
+      "zh": "当然不吃爆米花",
+      "en": "Of course I don't eat popcorn."
+    },
+    {
+      "id": 100,
+      "start": 377.8,
+      "end": 380.0,
+      "ts": "06:17.800 -> 06:20.000",
+      "jp": "もう苦しいですからね",
+      "jp_html": "もう<ruby>苦しい<rt>くるしい</rt></ruby>ですからね",
+      "zh": "我已经受够了。",
+      "en": "It's painful anymore, you know?"
+    },
+    {
+      "id": 101,
+      "start": 380.0,
+      "end": 381.92,
+      "ts": "06:20.000 -> 06:21.920",
+      "jp": "何にしようかな",
+      "jp_html": "<ruby>何<rt>なに</rt></ruby>にしようかな",
+      "zh": "想做什么呢",
+      "en": "Let's see what we should do shall we?"
+    },
+    {
+      "id": 102,
+      "start": 381.92,
+      "end": 385.14,
+      "ts": "06:21.920 -> 06:25.140",
+      "jp": "カモミールティーかなんか飲みますかね",
+      "jp_html": "カモミールティーかなんか<ruby>飲み<rt>のみ</rt></ruby>ますかね",
+      "zh": "喝点百里香茶怎么样呢",
+      "en": "Would you like to drink chamomile tea or something like that?"
+    },
+    {
+      "id": 103,
+      "start": 385.14,
+      "end": 385.52,
+      "ts": "06:25.140 -> 06:25.520",
+      "jp": "はい",
+      "jp_html": "はい",
+      "zh": "好",
+      "en": "Yes"
+    },
+    {
+      "id": 104,
+      "start": 385.52,
+      "end": 386.86,
+      "ts": "06:25.520 -> 06:26.860",
+      "jp": "なんだこの音",
+      "jp_html": "なんだこの<ruby>音<rt>おと</rt></ruby>",
+      "zh": "这是什么声音",
+      "en": "What's this sound?"
+    },
+    {
+      "id": 105,
+      "start": 386.86,
+      "end": 388.5,
+      "ts": "06:26.860 -> 06:28.500",
+      "jp": "というわけで皆さん",
+      "jp_html": "というわけで<ruby>皆さん<rt>みなさん</rt></ruby>",
+      "zh": "因此各位",
+      "en": "So, everyone,"
+    },
+    {
+      "id": 106,
+      "start": 388.5,
+      "end": 391.88,
+      "ts": "06:28.500 -> 06:31.880",
+      "jp": "カレーライスを作るときは",
+      "jp_html": "カレーライスを<ruby>作る<rt>つくる</rt></ruby>ときは",
+      "zh": "做咖喱饭时",
+      "en": "When making curry rice"
+    },
+    {
+      "id": 107,
+      "start": 391.88,
+      "end": 393.44,
+      "ts": "06:31.880 -> 06:33.440",
+      "jp": "気をつけてくださいまたね",
+      "jp_html": "<ruby>気を<rt>きを</rt></ruby>つけてくださいまたね",
+      "zh": "请注意再见",
+      "en": "Be careful see you later"
+    }
+  ]
+}
