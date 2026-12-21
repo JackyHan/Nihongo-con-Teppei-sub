@@ -1,0 +1,1164 @@
+{
+  "id": "1633",
+  "title": "#1633「けっこういいカフェを見つけた話！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1633.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1633.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/21/1633%e3%80%8c%e3%81%91%e3%81%a3%e3%81%93%e3%81%86%e3%81%84%e3%81%84%e3%82%ab%e3%83%95%e3%82%a7%e3%82%92%e8%a6%8b%e3%81%a4%e3%81%91%e3%81%9f%e8%a9%b1%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.01,
+      "end": 2.77,
+      "ts": "00:01.010 -> 00:02.770",
+      "jp": "シャッキーン!",
+      "jp_html": "シャッキーン!",
+      "zh": "沙克钦！",
+      "en": "Shakkin!"
+    },
+    {
+      "id": 1,
+      "start": 3.33,
+      "end": 8.83,
+      "ts": "00:03.330 -> 00:08.830",
+      "jp": "今日は結構いいカフェを見つけた話",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby>いいカフェを<ruby>見つ<rt>みつ</rt></ruby>けた<ruby>話<rt>はなし</rt></ruby>",
+      "zh": "今天找到了一个不错的咖啡馆的故事",
+      "en": "I found a pretty good cafe today"
+    },
+    {
+      "id": 2,
+      "start": 8.83,
+      "end": 11.51,
+      "ts": "00:08.830 -> 00:11.510",
+      "jp": "はい皆さん元気ですか?",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか?",
+      "zh": "大家好，你们好吗？",
+      "en": "Hi everyone, are you all okay?"
+    },
+    {
+      "id": 3,
+      "start": 11.83,
+      "end": 13.79,
+      "ts": "00:11.830 -> 00:13.790",
+      "jp": "日本語コンテッペの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "日语 Conteppe 的时间呢",
+      "en": "It's time for Japanese conversation, huh?"
+    },
+    {
+      "id": 4,
+      "start": 13.79,
+      "end": 20.35,
+      "ts": "00:13.790 -> 00:20.350",
+      "jp": "あの今日は結構いいカフェで結構いいコーヒーを飲みました",
+      "jp_html": "あの<ruby>今日は<rt>こんにちは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby>いいカフェで<ruby>結構<rt>けっこう</rt></ruby>いいコーヒーを<ruby>飲み<rt>のみ</rt></ruby>ました",
+      "zh": "那天我在一个不错的咖啡馆喝了杯不错的咖啡",
+      "en": "On that day, I drank some pretty good coffee at a pretty good café."
+    },
+    {
+      "id": 5,
+      "start": 20.35,
+      "end": 24.59,
+      "ts": "00:20.350 -> 00:24.590",
+      "jp": "まああの僕はコーヒーが好きですね",
+      "jp_html": "まああの<ruby>僕は<rt>ぼくは</rt></ruby>コーヒーが<ruby>好き<rt>すき</rt></ruby>ですね",
+      "zh": "嗯，我喜欢咖啡。",
+      "en": "Well, I do like coffee, you know?"
+    },
+    {
+      "id": 6,
+      "start": 24.59,
+      "end": 34.13,
+      "ts": "00:24.590 -> 00:34.130",
+      "jp": "朝起きて1杯の2杯のコーヒーを飲んで",
+      "jp_html": "<ruby>朝起き<rt>あさおき</rt></ruby>て1<ruby>杯<rt>はい</rt></ruby>の2<ruby>杯<rt>はい</rt></ruby>のコーヒーを<ruby>飲ん<rt>のん</rt></ruby>で",
+      "zh": "早上起床喝一杯或两杯咖啡",
+      "en": "Get up in the morning and drink one cup of two cups of coffee."
+    },
+    {
+      "id": 7,
+      "start": 34.13,
+      "end": 39.51,
+      "ts": "00:34.130 -> 00:39.510",
+      "jp": "昼ご飯の後にもう1杯コーヒーを飲んで",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>の<ruby>後に<rt>のちに</rt></ruby>もう1<ruby>杯<rt>はい</rt></ruby>コーヒーを<ruby>飲ん<rt>のん</rt></ruby>で",
+      "zh": "午饭后又来一杯咖啡",
+      "en": "I had another cup of coffee after lunch."
+    },
+    {
+      "id": 8,
+      "start": 39.51,
+      "end": 42.47,
+      "ts": "00:39.510 -> 00:42.470",
+      "jp": "夕方にまたもう1杯飲んで",
+      "jp_html": "<ruby>夕方<rt>ゆうがた</rt></ruby>にまたもう1<ruby>杯<rt>はい</rt></ruby><ruby>飲ん<rt>のん</rt></ruby>で",
+      "zh": "晚上再喝一杯",
+      "en": "Drink another cup in the evening again."
+    },
+    {
+      "id": 9,
+      "start": 42.47,
+      "end": 47.73,
+      "ts": "00:42.470 -> 00:47.730",
+      "jp": "大体1日4杯ぐらいコーヒーを飲むんですが",
+      "jp_html": "<ruby>大体<rt>だいたい</rt></ruby>1<ruby>日<rt>にち</rt></ruby>4<ruby>杯<rt>はい</rt></ruby>ぐらいコーヒーを<ruby>飲む<rt>のむ</rt></ruby>んですが",
+      "zh": "我大概每天喝四杯左右咖啡。",
+      "en": "I drink about 4 cups of coffee per day."
+    },
+    {
+      "id": 10,
+      "start": 47.73,
+      "end": 51.93,
+      "ts": "00:47.730 -> 00:51.930",
+      "jp": "いつもは家で飲みます",
+      "jp_html": "いつもは<ruby>家<rt>いえ</rt></ruby>で<ruby>飲み<rt>のみ</rt></ruby>ます",
+      "zh": "我通常在家喝ndl",
+      "en": "I usually drink at home."
+    },
+    {
+      "id": 11,
+      "start": 51.93,
+      "end": 55.39,
+      "ts": "00:51.930 -> 00:55.390",
+      "jp": "でもたまに外で飲みます",
+      "jp_html": "でもたまに<ruby>外<rt>そと</rt></ruby>で<ruby>飲み<rt>のみ</rt></ruby>ます",
+      "zh": "但有时会在外面喝饮料",
+      "en": "But sometimes I drink outside."
+    },
+    {
+      "id": 12,
+      "start": 55.39,
+      "end": 57.55,
+      "ts": "00:55.390 -> 00:57.550",
+      "jp": "カフェで飲みます",
+      "jp_html": "カフェで<ruby>飲み<rt>のみ</rt></ruby>ます",
+      "zh": "在咖啡馆喝饮料",
+      "en": "We will drink at the cafe."
+    },
+    {
+      "id": 13,
+      "start": 57.55,
+      "end": 60.21,
+      "ts": "00:57.550 -> 01:00.210",
+      "jp": "特に週末ですね",
+      "jp_html": "<ruby>特に<rt>とくに</rt></ruby><ruby>週末<rt>しゅうまつ</rt></ruby>ですね",
+      "zh": "特别是周末呢",
+      "en": "Especially on weekends."
+    },
+    {
+      "id": 14,
+      "start": 60.21,
+      "end": 65.25,
+      "ts": "01:00.210 -> 01:05.250",
+      "jp": "週末実は今日は土曜日なので",
+      "jp_html": "<ruby>週末<rt>しゅうまつ</rt></ruby><ruby>実は<rt>じつは</rt></ruby><ruby>今日は<rt>こんにちは</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>なので",
+      "zh": "周末实际上今天是周六",
+      "en": "Weekend actually today is Saturday so"
+    },
+    {
+      "id": 15,
+      "start": 65.25,
+      "end": 69.41,
+      "ts": "01:05.250 -> 01:09.410",
+      "jp": "土曜日の昼ご飯の後に",
+      "jp_html": "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>の<ruby>後に<rt>のちに</rt></ruby>",
+      "zh": "星期六午饭后",
+      "en": "After lunch on Saturday"
+    },
+    {
+      "id": 16,
+      "start": 69.41,
+      "end": 74.35,
+      "ts": "01:09.410 -> 01:14.350",
+      "jp": "奥さんと子供と3人で近所のカフェに行きました",
+      "jp_html": "<ruby>奥さん<rt>おくさん</rt></ruby>と<ruby>子供<rt>こども</rt></ruby>と3<ruby>人<rt>にん</rt></ruby>で<ruby>近所<rt>きんじょ</rt></ruby>のカフェに<ruby>行き<rt>いき</rt></ruby>ました",
+      "zh": "我和妻子孩子三人去了附近的咖啡馆",
+      "en": "I went to a nearby cafe with my wife and child."
+    },
+    {
+      "id": 17,
+      "start": 74.35,
+      "end": 76.29,
+      "ts": "01:14.350 -> 01:16.290",
+      "jp": "まあ近所",
+      "jp_html": "まあ<ruby>近所<rt>きんじょ</rt></ruby>",
+      "zh": "哎，邻居",
+      "en": "Well, neighbors"
+    },
+    {
+      "id": 18,
+      "start": 76.29,
+      "end": 78.35,
+      "ts": "01:16.290 -> 01:18.350",
+      "jp": "歩いて",
+      "jp_html": "<ruby>歩い<rt>あるい</rt></ruby>て",
+      "zh": "走着",
+      "en": "walk"
+    },
+    {
+      "id": 19,
+      "start": 78.35,
+      "end": 87.39,
+      "ts": "01:18.350 -> 01:27.390",
+      "jp": "15分ぐらいかな歩いて15分ぐらいのところに新しいカフェができました",
+      "jp_html": "15<ruby>分<rt>ふん</rt></ruby>ぐらいかな<ruby>歩い<rt>あるい</rt></ruby>て15<ruby>分<rt>ふん</rt></ruby>ぐらいのところに<ruby>新しい<rt>あたらしい</rt></ruby>カフェができました",
+      "zh": "大约走了15分钟的地方开了一家新的咖啡馆，大概需要15分钟步行距离。",
+      "en": "It's about 15 minutes' walk from there, where a new cafe has opened up."
+    },
+    {
+      "id": 20,
+      "start": 87.39,
+      "end": 95.33,
+      "ts": "01:27.390 -> 01:35.330",
+      "jp": "そのカフェは実は前は他の場所でやってました",
+      "jp_html": "そのカフェは<ruby>実は<rt>じつは</rt></ruby><ruby>前<rt>まえ</rt></ruby>は<ruby>他の<rt>ほかの</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>でやってました",
+      "zh": "那个咖啡店其实之前是在其他地方经营的",
+      "en": "The cafe actually used to be in another location."
+    },
+    {
+      "id": 21,
+      "start": 95.33,
+      "end": 100.45,
+      "ts": "01:35.330 -> 01:40.450",
+      "jp": "僕の家から歩いて30分ぐらいかな",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>から<ruby>歩い<rt>あるい</rt></ruby>て30<ruby>分<rt>ふん</rt></ruby>ぐらいかな",
+      "zh": "从我家步行大约30分钟吧",
+      "en": "It's about 30 minutes' walk from my house."
+    },
+    {
+      "id": 22,
+      "start": 101.87,
+      "end": 104.97,
+      "ts": "01:41.870 -> 01:44.970",
+      "jp": "前は歩いて30分ぐらいの場所にあって",
+      "jp_html": "<ruby>前<rt>まえ</rt></ruby>は<ruby>歩い<rt>あるい</rt></ruby>て30<ruby>分<rt>ふん</rt></ruby>ぐらいの<ruby>場所<rt>ばしょ</rt></ruby>にあって",
+      "zh": "以前是在步行大约30分钟的地方",
+      "en": "It was about a 30-minute walk away previously."
+    },
+    {
+      "id": 23,
+      "start": 104.97,
+      "end": 109.11,
+      "ts": "01:44.970 -> 01:49.110",
+      "jp": "今は歩いて15分ぐらいの場所に変わりました",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>は<ruby>歩い<rt>あるい</rt></ruby>て15<ruby>分<rt>ふん</rt></ruby>ぐらいの<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>変わり<rt>かわり</rt></ruby>ました",
+      "zh": "现在它离这里大约步行15分钟的距离了",
+      "en": "It has changed to be about 15 minutes' walk away now."
+    },
+    {
+      "id": 24,
+      "start": 109.11,
+      "end": 111.57,
+      "ts": "01:49.110 -> 01:51.570",
+      "jp": "カフェが引っ越しをしました",
+      "jp_html": "カフェが<ruby>引っ越し<rt>ひっこし</rt></ruby>をしました",
+      "zh": "咖啡馆搬迁了",
+      "en": "The cafe moved to a new location."
+    },
+    {
+      "id": 25,
+      "start": 111.57,
+      "end": 118.59,
+      "ts": "01:51.570 -> 01:58.590",
+      "jp": "前歩いて30分ぐらいの時は行ったことがなかったんですね",
+      "jp_html": "<ruby>前<rt>まえ</rt></ruby><ruby>歩い<rt>あるい</rt></ruby>て30<ruby>分<rt>ふん</rt></ruby>ぐらいの<ruby>時<rt>とき</rt></ruby>は<ruby>行った<rt>いった</rt></ruby>ことがなかったんですね",
+      "zh": "以前，走路去需要大约30分钟的时候，从来没有去过呢",
+      "en": "I hadn't gone there when it was about 30 minutes' walk beforehand."
+    },
+    {
+      "id": 26,
+      "start": 118.59,
+      "end": 123.43,
+      "ts": "01:58.590 -> 02:03.430",
+      "jp": "歩いて30分はまあ遠くないけど近くない",
+      "jp_html": "<ruby>歩い<rt>あるい</rt></ruby>て30<ruby>分<rt>ふん</rt></ruby>はまあ<ruby>遠く<rt>とおく</rt></ruby>ないけど<ruby>近く<rt>ちかく</rt></ruby>ない",
+      "zh": "步行30分钟还算不远但也不近",
+      "en": "It's not too far to walk for 30 minutes, but it's not close either."
+    },
+    {
+      "id": 27,
+      "start": 123.43,
+      "end": 125.17,
+      "ts": "02:03.430 -> 02:05.170",
+      "jp": "だから行かなかった",
+      "jp_html": "だから<ruby>行か<rt>いか</rt></ruby>なかった",
+      "zh": "所以没有去",
+      "en": "That's why I didn't go."
+    },
+    {
+      "id": 28,
+      "start": 125.17,
+      "end": 130.67,
+      "ts": "02:05.170 -> 02:10.670",
+      "jp": "だけど歩いて15分ぐらいのところなんで",
+      "jp_html": "だけど<ruby>歩い<rt>あるい</rt></ruby>て15<ruby>分<rt>ふん</rt></ruby>ぐらいのところなんで",
+      "zh": "但是步行大约15分钟的地方",
+      "en": "But it's about 15 minutes' walk away."
+    },
+    {
+      "id": 29,
+      "start": 130.67,
+      "end": 133.01,
+      "ts": "02:10.670 -> 02:13.010",
+      "jp": "まあまあじゃあ行きましょうかと",
+      "jp_html": "まあまあじゃあ<ruby>行き<rt>いき</rt></ruby>ましょうかと",
+      "zh": "好吧，那我们走吧",
+      "en": "Let's go shall we?"
+    },
+    {
+      "id": 30,
+      "start": 133.01,
+      "end": 134.29,
+      "ts": "02:13.010 -> 02:14.290",
+      "jp": "行きました",
+      "jp_html": "<ruby>行き<rt>いき</rt></ruby>ました",
+      "zh": "去了",
+      "en": "I went."
+    },
+    {
+      "id": 31,
+      "start": 134.29,
+      "end": 137.63,
+      "ts": "02:14.290 -> 02:17.630",
+      "jp": "小さいカフェですね",
+      "jp_html": "<ruby>小さい<rt>ちーさい</rt></ruby>カフェですね",
+      "zh": "这是一个小咖啡馆吧",
+      "en": "It's a small cafe, right?"
+    },
+    {
+      "id": 32,
+      "start": 137.63,
+      "end": 146.53,
+      "ts": "02:17.630 -> 02:26.530",
+      "jp": "席は1,2,3,4,5,6,7,8,9,10,11,12,13,14ぐらいかな",
+      "jp_html": "<ruby>席<rt>せき</rt></ruby>は1,2,3,4,5,6,7,8,9,10,11,12,13,14ぐらいかな",
+      "zh": "桌子大概是一到二、三、四、五、六、七、八、九、十、十一、十二、十三、十四人左右吧",
+      "en": "There are about 1 to 2 to 3 to 4 to 5 to 6 to 7 to 8 to 9 to 10 to 11 to 12 to 13 to 14 seats."
+    },
+    {
+      "id": 33,
+      "start": 146.53,
+      "end": 149.39,
+      "ts": "02:26.530 -> 02:29.390",
+      "jp": "まあ14,15席ぐらい",
+      "jp_html": "まあ14,15<ruby>席<rt>せき</rt></ruby>ぐらい",
+      "zh": "大概14到15个座位左右",
+      "en": "About 14 to 15 seats左右"
+    },
+    {
+      "id": 34,
+      "start": 149.39,
+      "end": 153.03,
+      "ts": "02:29.390 -> 02:33.030",
+      "jp": "でも本当に狭いです",
+      "jp_html": "でも<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>狭い<rt>せまい</rt></ruby>です",
+      "zh": "但是真的很小很窄",
+      "en": "But it's really narrow."
+    },
+    {
+      "id": 35,
+      "start": 153.03,
+      "end": 154.41,
+      "ts": "02:33.030 -> 02:34.410",
+      "jp": "小さいです",
+      "jp_html": "<ruby>小さい<rt>ちーさい</rt></ruby>です",
+      "zh": "很小",
+      "en": "It is small."
+    },
+    {
+      "id": 36,
+      "start": 154.41,
+      "end": 162.25,
+      "ts": "02:34.410 -> 02:42.250",
+      "jp": "すごく小さい店の中に席が14,15ぐらいあるんですが",
+      "jp_html": "すごく<ruby>小さい<rt>ちーさい</rt></ruby><ruby>店<rt>みせ</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby><ruby>席<rt>せき</rt></ruby>が14,15ぐらいあるんですが",
+      "zh": "店里很小，大概有14、15个座位左右",
+      "en": "There are about 14 or 15 seats in this very small store."
+    },
+    {
+      "id": 37,
+      "start": 162.25,
+      "end": 164.09,
+      "ts": "02:42.250 -> 02:44.090",
+      "jp": "本当に狭いです",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>狭い<rt>せまい</rt></ruby>です",
+      "zh": "真的好窄",
+      "en": "It's really narrow."
+    },
+    {
+      "id": 38,
+      "start": 164.09,
+      "end": 165.53,
+      "ts": "02:44.090 -> 02:45.530",
+      "jp": "本当に小さいです",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>小さい<rt>ちーさい</rt></ruby>です",
+      "zh": "真的很小",
+      "en": "It's really small."
+    },
+    {
+      "id": 39,
+      "start": 165.53,
+      "end": 168.05,
+      "ts": "02:45.530 -> 02:48.050",
+      "jp": "東京っぽいですよね",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>っぽいですよね",
+      "zh": "东京的感觉吧？",
+      "en": "Doesn't it look Tokyo-like?"
+    },
+    {
+      "id": 40,
+      "start": 168.05,
+      "end": 171.53,
+      "ts": "02:48.050 -> 02:51.530",
+      "jp": "東京にはそういう小さいカフェがたくさんあります",
+      "jp_html": "<ruby>東京<rt>とうきょう</rt></ruby>にはそういう<ruby>小さい<rt>ちーさい</rt></ruby>カフェがたくさんあります",
+      "zh": "东京有很多这样的小咖啡馆",
+      "en": "There are many such small cafes in Tokyo."
+    },
+    {
+      "id": 41,
+      "start": 171.53,
+      "end": 178.63,
+      "ts": "02:51.530 -> 02:58.630",
+      "jp": "今日は土曜日だったからお客さんは満席でした",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>だったからお<ruby>客<rt>きゃく</rt></ruby>さんは<ruby>満席<rt>まんせき</rt></ruby>でした",
+      "zh": "因为今天是周六，所以客人满席了。",
+      "en": "It was Saturday, so the customers were fully seated."
+    },
+    {
+      "id": 42,
+      "start": 178.63,
+      "end": 179.73,
+      "ts": "02:58.630 -> 02:59.730",
+      "jp": "満席",
+      "jp_html": "<ruby>満席<rt>まんせき</rt></ruby>",
+      "zh": "满座",
+      "en": "Full"
+    },
+    {
+      "id": 43,
+      "start": 179.73,
+      "end": 182.75,
+      "ts": "02:59.730 -> 03:02.750",
+      "jp": "全ての席にお客さんがいる",
+      "jp_html": "<ruby>全て<rt>すべて</rt></ruby>の<ruby>席<rt>せき</rt></ruby>にお<ruby>客<rt>きゃく</rt></ruby>さんがいる",
+      "zh": "所有的座位上都有客人",
+      "en": "All seats are occupied."
+    },
+    {
+      "id": 44,
+      "start": 182.75,
+      "end": 187.01,
+      "ts": "03:02.750 -> 03:07.010",
+      "jp": "でも全然問題なかったですね",
+      "jp_html": "でも<ruby>全然問題<rt>ぜんぜんもんだい</rt></ruby>なかったですね",
+      "zh": "但完全没有问题呢",
+      "en": "But it wasn't at all a problem, right?"
+    },
+    {
+      "id": 45,
+      "start": 187.01,
+      "end": 192.79,
+      "ts": "03:07.010 -> 03:12.790",
+      "jp": "そのカフェは小さいけど",
+      "jp_html": "そのカフェは<ruby>小さい<rt>ちーさい</rt></ruby>けど",
+      "zh": "那个咖啡店很小但",
+      "en": "That cafe is small but"
+    },
+    {
+      "id": 46,
+      "start": 192.79,
+      "end": 197.33,
+      "ts": "03:12.790 -> 03:17.330",
+      "jp": "なんかこういい感じなんですよね",
+      "jp_html": "なんかこういい<ruby>感じ<rt>かんじ</rt></ruby>なんですよね",
+      "zh": "感觉挺好的呢",
+      "en": "It feels nice, doesn't it?"
+    },
+    {
+      "id": 47,
+      "start": 197.33,
+      "end": 199.53,
+      "ts": "03:17.330 -> 03:19.530",
+      "jp": "温かい感じがする",
+      "jp_html": "<ruby>温かい<rt>あたたかい</rt></ruby><ruby>感じ<rt>かんじ</rt></ruby>がする",
+      "zh": "有一种温暖的感觉",
+      "en": "It feels warm."
+    },
+    {
+      "id": 48,
+      "start": 199.53,
+      "end": 206.23,
+      "ts": "03:19.530 -> 03:26.230",
+      "jp": "いいオーディオがあっていい音楽が流れていて",
+      "jp_html": "いいオーディオがあっていい<ruby>音楽<rt>おんがく</rt></ruby>が<ruby>流れ<rt>ながれ</rt></ruby>ていて",
+      "zh": "有好的音响和播放着好听的音乐",
+      "en": "Good audio and nice music are playing."
+    },
+    {
+      "id": 49,
+      "start": 206.23,
+      "end": 207.75,
+      "ts": "03:26.230 -> 03:27.750",
+      "jp": "ジャズでしたね",
+      "jp_html": "ジャズでしたね",
+      "zh": "那是爵士乐吧",
+      "en": "It was jazz, right?"
+    },
+    {
+      "id": 50,
+      "start": 207.75,
+      "end": 209.71,
+      "ts": "03:27.750 -> 03:29.710",
+      "jp": "ジャズが流れていて",
+      "jp_html": "ジャズが<ruby>流れ<rt>ながれ</rt></ruby>ていて",
+      "zh": "爵士音乐在播放",
+      "en": "Jazz music is playing."
+    },
+    {
+      "id": 51,
+      "start": 209.71,
+      "end": 213.85,
+      "ts": "03:29.710 -> 03:33.850",
+      "jp": "壁には映画のポスターとかがあって",
+      "jp_html": "<ruby>壁<rt>かべ</rt></ruby>には<ruby>映画<rt>えいが</rt></ruby>のポスターとかがあって",
+      "zh": "墙上挂着一些电影海报",
+      "en": "There are movie posters hanging on the wall."
+    },
+    {
+      "id": 52,
+      "start": 213.85,
+      "end": 217.13,
+      "ts": "03:33.850 -> 03:37.130",
+      "jp": "誰だったかな",
+      "jp_html": "<ruby>誰<rt>だれ</rt></ruby>だったかな",
+      "zh": "是谁来着？",
+      "en": "Who was that, anyway?"
+    },
+    {
+      "id": 53,
+      "start": 217.13,
+      "end": 220.65,
+      "ts": "03:37.130 -> 03:40.650",
+      "jp": "ジムジャームシュか",
+      "jp_html": "ジムジャームシュか",
+      "zh": "吉姆·贾木许",
+      "en": "Gimje Jamshu"
+    },
+    {
+      "id": 54,
+      "start": 220.65,
+      "end": 222.75,
+      "ts": "03:40.650 -> 03:42.750",
+      "jp": "ジム・ジャムシュの映画とか",
+      "jp_html": "ジム・ジャムシュの<ruby>映画<rt>えいが</rt></ruby>とか",
+      "zh": "吉姆·贾木许的电影之类的",
+      "en": "Jim Jarmusch的电影之类的"
+    },
+    {
+      "id": 55,
+      "start": 222.75,
+      "end": 226.91,
+      "ts": "03:42.750 -> 03:46.910",
+      "jp": "マイルス・デイビスのレコードとか",
+      "jp_html": "マイルス・デイビスのレコードとか",
+      "zh": "迈尔斯·戴维斯的唱片或者录音制品",
+      "en": "Miles Davis's records or albums"
+    },
+    {
+      "id": 56,
+      "start": 226.91,
+      "end": 230.15,
+      "ts": "03:46.910 -> 03:50.150",
+      "jp": "いろいろジャズと音楽",
+      "jp_html": "いろいろジャズと<ruby>音楽<rt>おんがく</rt></ruby>",
+      "zh": "各种爵士乐和音乐",
+      "en": "Various jazz and music"
+    },
+    {
+      "id": 57,
+      "start": 230.15,
+      "end": 233.67,
+      "ts": "03:50.150 -> 03:53.670",
+      "jp": "そしてオーナーの人ですね",
+      "jp_html": "そしてオーナーの<ruby>人<rt>にん</rt></ruby>ですね",
+      "zh": "然后是主人本人呢",
+      "en": "And the owner himself/herself."
+    },
+    {
+      "id": 58,
+      "start": 233.67,
+      "end": 235.91,
+      "ts": "03:53.670 -> 03:55.910",
+      "jp": "男の人が一人だけ",
+      "jp_html": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>にん</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>だけ",
+      "zh": "只有一个男人",
+      "en": "A man alone."
+    },
+    {
+      "id": 59,
+      "start": 235.91,
+      "end": 237.05,
+      "ts": "03:55.910 -> 03:57.050",
+      "jp": "一人です",
+      "jp_html": "<ruby>一人<rt>ひとり</rt></ruby>です",
+      "zh": "我是一个人。",
+      "en": "I am alone."
+    },
+    {
+      "id": 60,
+      "start": 237.05,
+      "end": 239.91,
+      "ts": "03:57.050 -> 03:59.910",
+      "jp": "多分僕と同じくらいの歳かな",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>と<ruby>同じ<rt>おなじ</rt></ruby>くらいの<ruby>歳<rt>とし</rt></ruby>かな",
+      "zh": "大概和我差不多的岁数吧",
+      "en": "Probably around my age or the same age as me."
+    },
+    {
+      "id": 61,
+      "start": 239.91,
+      "end": 242.43,
+      "ts": "03:59.910 -> 04:02.430",
+      "jp": "40代くらいなのかな",
+      "jp_html": "40<ruby>代<rt>だい</rt></ruby>くらいなのかな",
+      "zh": "大概是四十几岁吧",
+      "en": "Is it around 40 years old?"
+    },
+    {
+      "id": 62,
+      "start": 242.43,
+      "end": 244.53,
+      "ts": "04:02.430 -> 04:04.530",
+      "jp": "一人でやってました",
+      "jp_html": "<ruby>一人<rt>ひとり</rt></ruby>でやってました",
+      "zh": "我一个人做的。",
+      "en": "I was doing it alone."
+    },
+    {
+      "id": 63,
+      "start": 244.53,
+      "end": 248.31,
+      "ts": "04:04.530 -> 04:08.310",
+      "jp": "コーヒーはいろいろあります",
+      "jp_html": "コーヒーはいろいろあります",
+      "zh": "咖啡有很多种",
+      "en": "There are various coffees available."
+    },
+    {
+      "id": 64,
+      "start": 248.31,
+      "end": 255.17,
+      "ts": "04:08.310 -> 04:15.170",
+      "jp": "とても強くて苦いコーヒーもあるし",
+      "jp_html": "とても<ruby>強く<rt>つよく</rt></ruby>て<ruby>苦い<rt>にがい</rt></ruby>コーヒーもあるし",
+      "zh": "有的非常强劲且苦涩",
+      "en": "There are also very strong and bitter coffee."
+    },
+    {
+      "id": 65,
+      "start": 255.17,
+      "end": 259.09,
+      "ts": "04:15.170 -> 04:19.090",
+      "jp": "軽くて飲みやすいコーヒーもありました",
+      "jp_html": "<ruby>軽く<rt>かるく</rt></ruby>て<ruby>飲み<rt>のみ</rt></ruby>やすいコーヒーもありました",
+      "zh": "也有轻巧好喝的咖啡",
+      "en": "There was also a light and easy-to-drink coffee."
+    },
+    {
+      "id": 66,
+      "start": 259.09,
+      "end": 263.67,
+      "ts": "04:19.090 -> 04:23.670",
+      "jp": "僕の奥さんが注文したのは",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>奥さん<rt>おくさん</rt></ruby>が<ruby>注文<rt>ちゅうもん</rt></ruby>したのは",
+      "zh": "我妻子订的是",
+      "en": "My wife ordered"
+    },
+    {
+      "id": 67,
+      "start": 263.67,
+      "end": 265.71,
+      "ts": "04:23.670 -> 04:25.710",
+      "jp": "どこだったかな",
+      "jp_html": "どこだったかな",
+      "zh": "是在哪里来着？",
+      "en": "Where was it, anyway?"
+    },
+    {
+      "id": 68,
+      "start": 265.71,
+      "end": 266.61,
+      "ts": "04:25.710 -> 04:26.610",
+      "jp": "ホンジュラス",
+      "jp_html": "ホンジュラス",
+      "zh": "洪都拉斯",
+      "en": "Honduras"
+    },
+    {
+      "id": 69,
+      "start": 266.61,
+      "end": 267.49,
+      "ts": "04:26.610 -> 04:27.490",
+      "jp": "グアテマラ",
+      "jp_html": "グアテマラ",
+      "zh": "危地马拉",
+      "en": "Guatemala"
+    },
+    {
+      "id": 70,
+      "start": 267.49,
+      "end": 268.47,
+      "ts": "04:27.490 -> 04:28.470",
+      "jp": "どこだったかな",
+      "jp_html": "どこだったかな",
+      "zh": "是在哪里来着？",
+      "en": "Where was it, anyway?"
+    },
+    {
+      "id": 71,
+      "start": 268.47,
+      "end": 269.15,
+      "ts": "04:28.470 -> 04:29.150",
+      "jp": "ホンジュラス",
+      "jp_html": "ホンジュラス",
+      "zh": "洪都拉斯",
+      "en": "Honduras"
+    },
+    {
+      "id": 72,
+      "start": 269.15,
+      "end": 270.31,
+      "ts": "04:29.150 -> 04:30.310",
+      "jp": "ホンジュラスかな",
+      "jp_html": "ホンジュラスかな",
+      "zh": "洪都拉斯吗？",
+      "en": "Honduras?"
+    },
+    {
+      "id": 73,
+      "start": 270.31,
+      "end": 276.73,
+      "ts": "04:30.310 -> 04:36.730",
+      "jp": "バランスのいいコーヒーでしたね",
+      "jp_html": "バランスのいいコーヒーでしたね",
+      "zh": "这咖啡味道不错呢",
+      "en": "It was a well-balanced coffee."
+    },
+    {
+      "id": 74,
+      "start": 276.73,
+      "end": 281.75,
+      "ts": "04:36.730 -> 04:41.750",
+      "jp": "僕が注文したのはちょっと珍しい東ティモール",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>注文<rt>ちゅうもん</rt></ruby>したのはちょっと<ruby>珍しい<rt>めずらしい</rt></ruby><ruby>東<rt>ひがし</rt></ruby>ティモール",
+      "zh": "我订的是稍微有点特殊的东帝汶咖啡",
+      "en": "I ordered a bit rare East Timor"
+    },
+    {
+      "id": 75,
+      "start": 281.75,
+      "end": 287.61,
+      "ts": "04:41.750 -> 04:47.610",
+      "jp": "イーストティモール東ティモールのコーヒーで",
+      "jp_html": "イーストティモール<ruby>東<rt>ひがし</rt></ruby>ティモールのコーヒーで",
+      "zh": "东帝汶的咖啡",
+      "en": "East Timor's coffee"
+    },
+    {
+      "id": 76,
+      "start": 287.61,
+      "end": 289.21,
+      "ts": "04:47.610 -> 04:49.210",
+      "jp": "それも良かったですね",
+      "jp_html": "それも<ruby>良か<rt>よか</rt></ruby>ったですね",
+      "zh": "这也很好呢",
+      "en": "That was also good, wasn't it?"
+    },
+    {
+      "id": 77,
+      "start": 289.21,
+      "end": 292.07,
+      "ts": "04:49.210 -> 04:52.070",
+      "jp": "バランスの良いコーヒーでした",
+      "jp_html": "バランスの<ruby>良い<rt>よい</rt></ruby>コーヒーでした",
+      "zh": "平衡良好的咖啡",
+      "en": "The coffee was well-balanced."
+    },
+    {
+      "id": 78,
+      "start": 292.07,
+      "end": 297.69,
+      "ts": "04:52.070 -> 04:57.690",
+      "jp": "僕の子供はぶどうジュースグレープジュース",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>子供<rt>こども</rt></ruby>はぶどうジュースグレープジュース",
+      "zh": "我的孩子喝葡萄汁",
+      "en": "My child drank grape juice."
+    },
+    {
+      "id": 79,
+      "start": 297.69,
+      "end": 301.47,
+      "ts": "04:57.690 -> 05:01.470",
+      "jp": "そしてケーキを2つ",
+      "jp_html": "そしてケーキを2つ",
+      "zh": "然后蛋糕有两个",
+      "en": "And I got two cakes."
+    },
+    {
+      "id": 80,
+      "start": 301.47,
+      "end": 303.19,
+      "ts": "05:01.470 -> 05:03.190",
+      "jp": "1つはチーズケーキ",
+      "jp_html": "1つはチーズケーキ",
+      "zh": "一个是奶酪蛋糕",
+      "en": "One is cheesecake"
+    },
+    {
+      "id": 81,
+      "start": 303.19,
+      "end": 305.31,
+      "ts": "05:03.190 -> 05:05.310",
+      "jp": "もう1つはバナナケーキ",
+      "jp_html": "もう1つはバナナケーキ",
+      "zh": "还有一个是香蕉蛋糕",
+      "en": "Another one is banana cake"
+    },
+    {
+      "id": 82,
+      "start": 305.31,
+      "end": 308.05,
+      "ts": "05:05.310 -> 05:08.050",
+      "jp": "そしてビスコッティを2つ",
+      "jp_html": "そしてビスコッティを2つ",
+      "zh": "然后吃两根饼干",
+      "en": "And I'll have two biscotti."
+    },
+    {
+      "id": 83,
+      "start": 308.05,
+      "end": 313.85,
+      "ts": "05:08.050 -> 05:13.850",
+      "jp": "コーヒーとケーキとかビスコッティとか食べながら",
+      "jp_html": "コーヒーとケーキとかビスコッティとか<ruby>食べ<rt>たべ</rt></ruby>ながら",
+      "zh": "一边吃着咖啡、蛋糕还有饼干!!\");",
+      "en": "While eating coffee and cake or biscotti"
+    },
+    {
+      "id": 84,
+      "start": 313.85,
+      "end": 315.85,
+      "ts": "05:13.850 -> 05:15.850",
+      "jp": "ゆっくりしましたね",
+      "jp_html": "ゆっくりしましたね",
+      "zh": "您慢点了呢",
+      "en": "You went slow, didn't you?"
+    },
+    {
+      "id": 85,
+      "start": 315.85,
+      "end": 321.03,
+      "ts": "05:15.850 -> 05:21.030",
+      "jp": "時間は40分ぐらいだったかな",
+      "jp_html": "<ruby>時間<rt>じかん</rt></ruby>は40<ruby>分<rt>ふん</rt></ruby>ぐらいだったかな",
+      "zh": "时间大概有40分钟吧",
+      "en": "It was about 40 minutes, I think."
+    },
+    {
+      "id": 86,
+      "start": 321.03,
+      "end": 323.45,
+      "ts": "05:21.030 -> 05:23.450",
+      "jp": "1時間もいないと思う",
+      "jp_html": "1<ruby>時間<rt>じかん</rt></ruby>もいないと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "我觉得没有一个小时。",
+      "en": "I think there's no time for one hour."
+    },
+    {
+      "id": 87,
+      "start": 323.45,
+      "end": 326.55,
+      "ts": "05:23.450 -> 05:26.550",
+      "jp": "でも30分以上いたと思う",
+      "jp_html": "でも30<ruby>分<rt>ふん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>いたと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "但我认为他待了超过30分钟。",
+      "en": "But I think I was there for more than 30 minutes."
+    },
+    {
+      "id": 88,
+      "start": 326.55,
+      "end": 330.19,
+      "ts": "05:26.550 -> 05:30.190",
+      "jp": "そこの店主と言いますね",
+      "jp_html": "そこの<ruby>店主<rt>てんしゅ</rt></ruby>と<ruby>言い<rt>いい</rt></ruby>ますね",
+      "zh": "你说的是那个店主吧？",
+      "en": "So you're saying that's the owner of that place?"
+    },
+    {
+      "id": 89,
+      "start": 330.19,
+      "end": 333.89,
+      "ts": "05:30.190 -> 05:33.890",
+      "jp": "店主というのはお店のオーナーの人ですね",
+      "jp_html": "<ruby>店主<rt>てんしゅ</rt></ruby>というのはお<ruby>店<rt>みせ</rt></ruby>のオーナーの<ruby>人<rt>にん</rt></ruby>ですね",
+      "zh": "店主就是店铺的所有者的人。",
+      "en": "A storekeeper is the owner of the shop, right?"
+    },
+    {
+      "id": 90,
+      "start": 333.89,
+      "end": 341.21,
+      "ts": "05:33.890 -> 05:41.210",
+      "jp": "店主の人はゆっくりいっぱいいっぱいコーヒーを入れました",
+      "jp_html": "<ruby>店主<rt>てんしゅ</rt></ruby>の<ruby>人<rt>にん</rt></ruby>はゆっくりいっぱいいっぱいコーヒーを<ruby>入れ<rt>いれ</rt></ruby>ました",
+      "zh": "店主的人慢慢倒满了咖啡。",
+      "en": "The store owner carefully brewed the coffee满满地。"
+    },
+    {
+      "id": 91,
+      "start": 341.21,
+      "end": 345.73,
+      "ts": "05:41.210 -> 05:45.730",
+      "jp": "コーヒーを入れると言いますねコーヒーを入れましたコーヒーを作りました",
+      "jp_html": "コーヒーを<ruby>入れ<rt>いれ</rt></ruby>ると<ruby>言い<rt>いい</rt></ruby>ますねコーヒーを<ruby>入れ<rt>いれ</rt></ruby>ましたコーヒーを<ruby>作り<rt>つくり</rt></ruby>ました",
+      "zh": "他说要泡咖啡，然后泡了咖啡，又说做了咖啡",
+      "en": "He said he would make coffee.He made the coffee.He prepared the coffee."
+    },
+    {
+      "id": 92,
+      "start": 345.73,
+      "end": 348.01,
+      "ts": "05:45.730 -> 05:48.010",
+      "jp": "ゆっくり時間をかけて",
+      "jp_html": "ゆっくり<ruby>時間<rt>じかん</rt></ruby>をかけて",
+      "zh": "慢慢花费时间",
+      "en": "Take your time slowly"
+    },
+    {
+      "id": 93,
+      "start": 348.01,
+      "end": 350.87,
+      "ts": "05:48.010 -> 05:50.870",
+      "jp": "お客さんはたくさんいるけど",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんはたくさんいるけど",
+      "zh": "客人很多但是",
+      "en": "There are many customers but"
+    },
+    {
+      "id": 94,
+      "start": 350.87,
+      "end": 356.09,
+      "ts": "05:50.870 -> 05:56.090",
+      "jp": "そして店主の人は忙しいはずだけど",
+      "jp_html": "そして<ruby>店主<rt>てんしゅ</rt></ruby>の<ruby>人<rt>にん</rt></ruby>は<ruby>忙しい<rt>いそがしい</rt></ruby>はずだけど",
+      "zh": "而店主应该很忙吧",
+      "en": "And the store owner should be busy, right?"
+    },
+    {
+      "id": 95,
+      "start": 357.17,
+      "end": 359.25,
+      "ts": "05:57.170 -> 05:59.250",
+      "jp": "でもそのコンセプトですね",
+      "jp_html": "でもそのコンセプトですね",
+      "zh": "但那个概念呢",
+      "en": "But that concept, though."
+    },
+    {
+      "id": 96,
+      "start": 359.25,
+      "end": 366.89,
+      "ts": "05:59.250 -> 06:06.890",
+      "jp": "そのカフェのコンセプトはゆっくり時間を過ごすというコンセプトでしょうね",
+      "jp_html": "そのカフェのコンセプトはゆっくり<ruby>時間<rt>じかん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>すというコンセプトでしょうね",
+      "zh": "那个咖啡馆的概念应该是慢慢享受时间的概念吧",
+      "en": "The concept of that cafe seems to be about spending time slowly."
+    },
+    {
+      "id": 97,
+      "start": 366.89,
+      "end": 374.29,
+      "ts": "06:06.890 -> 06:14.290",
+      "jp": "お客さんもそうだしお店の人もそうだしみんなでこういい時間を過ごす",
+      "jp_html": "お<ruby>客<rt>きゃく</rt></ruby>さんもそうだしお<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>にん</rt></ruby>もそうだしみんなでこういい<ruby>時間<rt>じかん</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>す",
+      "zh": "顾客也是这样，店里的工作人员也是这样，大家一起度过这样的好时光",
+      "en": "Both customers and shop staff should spend time like this together."
+    },
+    {
+      "id": 98,
+      "start": 374.29,
+      "end": 380.15,
+      "ts": "06:14.290 -> 06:20.150",
+      "jp": "それが理想的なカフェですよね理想的なカフェ",
+      "jp_html": "それが<ruby>理想的<rt>りそうてき</rt></ruby>なカフェですよね<ruby>理想的<rt>りそうてき</rt></ruby>なカフェ",
+      "zh": "那不就是理想的咖啡馆吗？理想的咖啡馆",
+      "en": "Is that an ideal café, right? Ideal café"
+    },
+    {
+      "id": 99,
+      "start": 380.15,
+      "end": 385.63,
+      "ts": "06:20.150 -> 06:25.630",
+      "jp": "だって今日は週末ですから土曜日だから急がなくていいんです",
+      "jp_html": "だって<ruby>今日は<rt>こんにちは</rt></ruby><ruby>週末<rt>しゅうまつ</rt></ruby>ですから<ruby>土曜日<rt>どようび</rt></ruby>だから<ruby>急が<rt>いそが</rt></ruby>なくていいんです",
+      "zh": "因为今天是周末，是星期六，所以不用着急。",
+      "en": "Because today is the weekend, it's Saturday, so there's no need to hurry."
+    },
+    {
+      "id": 100,
+      "start": 385.63,
+      "end": 389.45,
+      "ts": "06:25.630 -> 06:29.450",
+      "jp": "今日は月曜日の朝じゃないからね",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>じゃないからね",
+      "zh": "因为今天不是周一的早晨",
+      "en": "It's not Monday morning anymore."
+    },
+    {
+      "id": 101,
+      "start": 389.45,
+      "end": 393.43,
+      "ts": "06:29.450 -> 06:33.430",
+      "jp": "土曜日の午後2時だったな",
+      "jp_html": "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>とき</rt></ruby>だったな",
+      "zh": "那是星期六下午2点吧",
+      "en": "It was around 2 PM on Saturday afternoon."
+    },
+    {
+      "id": 102,
+      "start": 393.43,
+      "end": 396.83,
+      "ts": "06:33.430 -> 06:36.830",
+      "jp": "土曜日の午後2時ですよ",
+      "jp_html": "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>とき</rt></ruby>ですよ",
+      "zh": "星期六下午2点",
+      "en": "It's 2 PM on Saturday."
+    },
+    {
+      "id": 103,
+      "start": 396.83,
+      "end": 398.77,
+      "ts": "06:36.830 -> 06:38.770",
+      "jp": "ゆっくりするでしょ",
+      "jp_html": "ゆっくりするでしょ",
+      "zh": "你慢慢来吧",
+      "en": "You should go slow, right?"
+    },
+    {
+      "id": 104,
+      "start": 398.77,
+      "end": 400.33,
+      "ts": "06:38.770 -> 06:40.330",
+      "jp": "ゆっくりしたいでしょ",
+      "jp_html": "ゆっくりしたいでしょ",
+      "zh": "你想慢慢来吧",
+      "en": "Don't you want to go slow?"
+    },
+    {
+      "id": 105,
+      "start": 400.33,
+      "end": 408.14,
+      "ts": "06:40.330 -> 06:48.140",
+      "jp": "その後僕たちは文房具屋に行きましたね",
+      "jp_html": "その<ruby>後<rt>のち</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>たちは<ruby>文房具屋<rt>ぶんぼうぐや</rt></ruby>に<ruby>行き<rt>いき</rt></ruby>ましたね",
+      "zh": "然后我们去了文具店吧",
+      "en": "Then we went to the stationery store, right?"
+    },
+    {
+      "id": 106,
+      "start": 408.14,
+      "end": 409.28,
+      "ts": "06:48.140 -> 06:49.280",
+      "jp": "ステーショナリーですね",
+      "jp_html": "ステーショナリーですね",
+      "zh": "文具哦",
+      "en": "It's stationary, right?"
+    },
+    {
+      "id": 107,
+      "start": 409.28,
+      "end": 414.28,
+      "ts": "06:49.280 -> 06:54.280",
+      "jp": "文房具屋に行ってちょっとペンとか紙とかノートとかをチェックして",
+      "jp_html": "<ruby>文房具屋<rt>ぶんぼうぐや</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>ちょっとペンとか<ruby>紙<rt>かみ</rt></ruby>とかノートとかをチェックして",
+      "zh": "去文具店检查一下钢笔、纸张和笔记本等",
+      "en": "I went to the stationery store to check on pens, paper, and notebooks, etc."
+    },
+    {
+      "id": 108,
+      "start": 414.28,
+      "end": 418.78,
+      "ts": "06:54.280 -> 06:58.780",
+      "jp": "また歩いて家に帰ってきました",
+      "jp_html": "また<ruby>歩い<rt>あるい</rt></ruby>て<ruby>家<rt>いえ</rt></ruby>に<ruby>帰っ<rt>かえっ</rt></ruby>てきました",
+      "zh": "我又步行回家了",
+      "en": "I walked back home again."
+    },
+    {
+      "id": 109,
+      "start": 418.78,
+      "end": 422.76,
+      "ts": "06:58.780 -> 07:02.760",
+      "jp": "とてもいい土曜日の午後でしたね",
+      "jp_html": "とてもいい<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>でしたね",
+      "zh": "那个星期日下午很好呢",
+      "en": "It was a very nice Saturday afternoon, wasn't it?"
+    },
+    {
+      "id": 110,
+      "start": 422.76,
+      "end": 426.68,
+      "ts": "07:02.760 -> 07:06.680",
+      "jp": "カフェに行ってその後文房具屋に行く",
+      "jp_html": "カフェに<ruby>行って<rt>いって</rt></ruby>その<ruby>後文<rt>こうぶん</rt></ruby><ruby>房<rt>ぼう</rt></ruby><ruby>具<rt>ぐ</rt></ruby><ruby>屋<rt>や</rt></ruby>に<ruby>行く<rt>いく</rt></ruby>",
+      "zh": "去咖啡店，然后去文具店",
+      "en": "Go to the cafe and then go to the stationery store."
+    },
+    {
+      "id": 111,
+      "start": 426.68,
+      "end": 427.72,
+      "ts": "07:06.680 -> 07:07.720",
+      "jp": "いいですね",
+      "jp_html": "いいですね",
+      "zh": "不错呢",
+      "en": "It's good, isn't it?"
+    },
+    {
+      "id": 112,
+      "start": 427.72,
+      "end": 428.72,
+      "ts": "07:07.720 -> 07:08.720",
+      "jp": "いい",
+      "jp_html": "いい",
+      "zh": "好",
+      "en": "Good"
+    },
+    {
+      "id": 113,
+      "start": 428.72,
+      "end": 432.42,
+      "ts": "07:08.720 -> 07:12.420",
+      "jp": "皆さんもいい週末を過ごしてください",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>もいい<ruby>週末<rt>しゅうまつ</rt></ruby>を<ruby>過ご<rt>すご</rt></ruby>してください",
+      "zh": "大家也度过一个好周末",
+      "en": "I hope you all have a good weekend."
+    },
+    {
+      "id": 114,
+      "start": 432.42,
+      "end": 433.84,
+      "ts": "07:12.420 -> 07:13.840",
+      "jp": "それではまたね",
+      "jp_html": "それではまたね",
+      "zh": "那我们下次见",
+      "en": "See you later"
+    }
+  ]
+}
