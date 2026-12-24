@@ -1,0 +1,1154 @@
+{
+  "id": "1635",
+  "title": "#1635「青春について！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1635.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1635.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/24/1635%e3%80%8c%e9%9d%92%e6%98%a5%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.33,
+      "end": 7.33,
+      "ts": "00:01.330 -> 00:07.330",
+      "jp": "借金?今日は青春について",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>?<ruby>今日は<rt>こんにちは</rt></ruby><ruby>青春<rt>せいしゅん</rt></ruby>について",
+      "zh": "借钱？今天是关于青春的话题。",
+      "en": "Debt? Today is about youth."
+    },
+    {
+      "id": 1,
+      "start": 7.33,
+      "end": 13.25,
+      "ts": "00:07.330 -> 00:13.250",
+      "jp": "はいみなさんこんにちは日本語コンテッペの時間ですね",
+      "jp_html": "はいみなさんこんにちは<ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "大家好，欢迎来到日语课堂时间。",
+      "en": "Hello everyone, hello. It's time for Japanese conversation, right?"
+    },
+    {
+      "id": 2,
+      "start": 13.25,
+      "end": 18.75,
+      "ts": "00:13.250 -> 00:18.750",
+      "jp": "実は夜なのでこんばんは日本語コンテッペの時間ですね",
+      "jp_html": "<ruby>実は<rt>じつは</rt></ruby><ruby>夜<rt>よる</rt></ruby>なのでこんばんは<ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "其实晚上所以晚上是日语学习的时间呢",
+      "en": "Actually it's night time, so good evening, it must be Japanese conversation time."
+    },
+    {
+      "id": 3,
+      "start": 18.75,
+      "end": 23.45,
+      "ts": "00:18.750 -> 00:23.450",
+      "jp": "元気ですか夜ですよ怖いですか",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか<ruby>夜<rt>よる</rt></ruby>ですよ<ruby>怖い<rt>こわい</rt></ruby>ですか",
+      "zh": "你晚上好吗？怕吗？",
+      "en": "Are you okay at night? Are you scared?"
+    },
+    {
+      "id": 4,
+      "start": 23.45,
+      "end": 30.09,
+      "ts": "00:23.450 -> 00:30.090",
+      "jp": "まあまあまあ子供じゃないからね夜が怖いとかないでしょ",
+      "jp_html": "まあまあまあ<ruby>子供<rt>こども</rt></ruby>じゃないからね<ruby>夜<rt>よる</rt></ruby>が<ruby>怖い<rt>こわい</rt></ruby>とかないでしょ",
+      "zh": "毕竟不是孩子啊，不会怕黑吧",
+      "en": "Well, you're not a child after all, so you shouldn't be afraid of the dark, right?"
+    },
+    {
+      "id": 5,
+      "start": 31.33,
+      "end": 33.47,
+      "ts": "00:31.330 -> 00:33.470",
+      "jp": "夜は楽しいですよね",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>は<ruby>楽しい<rt>たのしい</rt></ruby>ですよね",
+      "zh": "夜晚很有趣吧？",
+      "en": "Isn't night fun, though?"
+    },
+    {
+      "id": 6,
+      "start": 33.47,
+      "end": 35.83,
+      "ts": "00:33.470 -> 00:35.830",
+      "jp": "子供じゃないからね",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>じゃないからね",
+      "zh": "因为不是孩子了",
+      "en": "Because I'm not a child."
+    },
+    {
+      "id": 7,
+      "start": 35.83,
+      "end": 37.97,
+      "ts": "00:35.830 -> 00:37.970",
+      "jp": "大人の時間ですよね",
+      "jp_html": "<ruby>大人<rt>おとな</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>ですよね",
+      "zh": "这是大人的时光吧",
+      "en": "Isn't that time for adults?"
+    },
+    {
+      "id": 8,
+      "start": 37.97,
+      "end": 42.87,
+      "ts": "00:37.970 -> 00:42.870",
+      "jp": "僕は夜は好きですけど",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>夜<rt>よる</rt></ruby>は<ruby>好き<rt>すき</rt></ruby>ですけど",
+      "zh": "我喜欢晚上。",
+      "en": "I like night time but"
+    },
+    {
+      "id": 9,
+      "start": 42.87,
+      "end": 46.33,
+      "ts": "00:42.870 -> 00:46.330",
+      "jp": "今ね午後8時ぐらい",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby>ね<ruby>午後<rt>ごご</rt></ruby>8<ruby>時<rt>とき</rt></ruby>ぐらい",
+      "zh": "现在大约晚上8点",
+      "en": "It's around 8 PM now."
+    },
+    {
+      "id": 10,
+      "start": 46.33,
+      "end": 48.97,
+      "ts": "00:46.330 -> 00:48.970",
+      "jp": "悪くないですよね",
+      "jp_html": "<ruby>悪く<rt>わるく</rt></ruby>ないですよね",
+      "zh": "不好吗？",
+      "en": "Isn't it not bad?"
+    },
+    {
+      "id": 11,
+      "start": 48.97,
+      "end": 52.55,
+      "ts": "00:48.970 -> 00:52.550",
+      "jp": "でも午後10時ぐらいになると",
+      "jp_html": "でも<ruby>午後<rt>ごご</rt></ruby>10<ruby>時<rt>とき</rt></ruby>ぐらいになると",
+      "zh": "但到了晚上10点左右",
+      "en": "But around 10 PM"
+    },
+    {
+      "id": 12,
+      "start": 52.55,
+      "end": 55.45,
+      "ts": "00:52.550 -> 00:55.450",
+      "jp": "もうね眠いですね少し",
+      "jp_html": "もうね<ruby>眠い<rt>ねむい</rt></ruby>ですね<ruby>少し<rt>すこし</rt></ruby>",
+      "zh": "现在已经困了，稍微早点睡吧",
+      "en": "I'm so sleepy, let's go to bed soon."
+    },
+    {
+      "id": 13,
+      "start": 55.45,
+      "end": 58.83,
+      "ts": "00:55.450 -> 00:58.830",
+      "jp": "まあ僕も45歳だから",
+      "jp_html": "まあ<ruby>僕<rt>ぼく</rt></ruby>も45<ruby>歳<rt>とし</rt></ruby>だから",
+      "zh": "我也是45岁了",
+      "en": "Well, I'm also 45 years old."
+    },
+    {
+      "id": 14,
+      "start": 58.83,
+      "end": 64.05,
+      "ts": "00:58.830 -> 01:04.050",
+      "jp": "ちょっとね夜が弱くなってきた",
+      "jp_html": "ちょっとね<ruby>夜<rt>よる</rt></ruby>が<ruby>弱く<rt>よわく</rt></ruby>なってきた",
+      "zh": "NIGHT渐渐变弱了",
+      "en": "It seems that night is getting weaker."
+    },
+    {
+      "id": 15,
+      "start": 64.05,
+      "end": 66.07,
+      "ts": "01:04.050 -> 01:06.070",
+      "jp": "夜が弱い",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>が<ruby>弱い<rt>よわい</rt></ruby>",
+      "zh": "夜晚很弱",
+      "en": "The night is weak."
+    },
+    {
+      "id": 16,
+      "start": 66.07,
+      "end": 71.41,
+      "ts": "01:06.070 -> 01:11.410",
+      "jp": "なんかねもちろん若い時はね",
+      "jp_html": "なんかねもちろん<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>はね",
+      "zh": "嗯，当然年轻的时候呢",
+      "en": "Well, of course when you're young,"
+    },
+    {
+      "id": 17,
+      "start": 71.41,
+      "end": 72.69,
+      "ts": "01:11.410 -> 01:12.690",
+      "jp": "もっともっと若い時ね",
+      "jp_html": "もっともっと<ruby>若い<rt>わかい</rt></ruby><ruby>時ね<rt>ときね</rt></ruby>",
+      "zh": "更年轻的时候呢",
+      "en": "Back when I was even younger."
+    },
+    {
+      "id": 18,
+      "start": 72.69,
+      "end": 75.75,
+      "ts": "01:12.690 -> 01:15.750",
+      "jp": "まだ若いけどもっともっと若い時は",
+      "jp_html": "まだ<ruby>若い<rt>わかい</rt></ruby>けどもっともっと<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>は",
+      "zh": "还年轻，但那时更年轻",
+      "en": "Still young, but even younger back then."
+    },
+    {
+      "id": 19,
+      "start": 75.75,
+      "end": 77.79,
+      "ts": "01:15.750 -> 01:17.790",
+      "jp": "夜が好きでした",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>でした",
+      "zh": "我喜欢夜晚",
+      "en": "I liked the night."
+    },
+    {
+      "id": 20,
+      "start": 77.79,
+      "end": 79.41,
+      "ts": "01:17.790 -> 01:19.410",
+      "jp": "夜型でした",
+      "jp_html": "<ruby>夜型<rt>よるがた</rt></ruby>でした",
+      "zh": "是夜猫子",
+      "en": "We were night owls."
+    },
+    {
+      "id": 21,
+      "start": 79.41,
+      "end": 81.05,
+      "ts": "01:19.410 -> 01:21.050",
+      "jp": "夜10時",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>とき</rt></ruby>",
+      "zh": "晚上10点",
+      "en": "10 PM"
+    },
+    {
+      "id": 22,
+      "start": 81.05,
+      "end": 84.69,
+      "ts": "01:21.050 -> 01:24.690",
+      "jp": "夜10時はね一番元気でしたよね",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>とき</rt></ruby>はね<ruby>一番<rt>いちばん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>でしたよね",
+      "zh": "晚上10点你最精神了吧",
+      "en": "Didn't you have the most energy at 10 PM at night?"
+    },
+    {
+      "id": 23,
+      "start": 84.69,
+      "end": 88.81,
+      "ts": "01:24.690 -> 01:28.810",
+      "jp": "よしじゃあどこか行こうかみたいなね",
+      "jp_html": "よしじゃあどこか<ruby>行こ<rt>いこ</rt></ruby>うかみたいなね",
+      "zh": "好了嘛，要去哪里玩呢像这样的呢",
+      "en": "Let's go somewhere, you know?"
+    },
+    {
+      "id": 24,
+      "start": 88.81,
+      "end": 91.85,
+      "ts": "01:28.810 -> 01:31.850",
+      "jp": "カラオケに行こうかとかね",
+      "jp_html": "カラオケに<ruby>行こ<rt>いこ</rt></ruby>うかとかね",
+      "zh": "去唱卡拉OK怎么样",
+      "en": "Shall we go to karaoke?"
+    },
+    {
+      "id": 25,
+      "start": 91.85,
+      "end": 95.45,
+      "ts": "01:31.850 -> 01:35.450",
+      "jp": "友達と会おうかとかね",
+      "jp_html": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>会お<rt>あお</rt></ruby>うかとかね",
+      "zh": "要不要和朋友见个面呢",
+      "en": "Shall I meet up with friends?"
+    },
+    {
+      "id": 26,
+      "start": 95.45,
+      "end": 96.67,
+      "ts": "01:35.450 -> 01:36.670",
+      "jp": "夜10時ですよ",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>とき</rt></ruby>ですよ",
+      "zh": "晚上10点ですよ",
+      "en": "It's 10 o'clock at night."
+    },
+    {
+      "id": 27,
+      "start": 96.67,
+      "end": 100.63,
+      "ts": "01:36.670 -> 01:40.630",
+      "jp": "夜10時に友達に電話をしてね",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>10<ruby>時に<rt>ときに</rt></ruby><ruby>友達<rt>ともだち</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>をしてね",
+      "zh": "晚上10点给朋友打电话吧",
+      "en": "Call your friend at 10 PM tonight."
+    },
+    {
+      "id": 28,
+      "start": 100.63,
+      "end": 105.29,
+      "ts": "01:40.630 -> 01:45.290",
+      "jp": "スタジオに行ってギターを弾こうとかね",
+      "jp_html": "スタジオに<ruby>行って<rt>いって</rt></ruby>ギターを<ruby>弾こ<rt>ひこ</rt></ruby>うとかね",
+      "zh": "去音乐室弹吉他吧",
+      "en": "I went to the studio to play guitar, I think."
+    },
+    {
+      "id": 29,
+      "start": 105.29,
+      "end": 108.01,
+      "ts": "01:45.290 -> 01:48.010",
+      "jp": "夜10時ですよ",
+      "jp_html": "<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>とき</rt></ruby>ですよ",
+      "zh": "晚上10点ですよ",
+      "en": "It's 10 o'clock at night."
+    },
+    {
+      "id": 30,
+      "start": 108.01,
+      "end": 110.77,
+      "ts": "01:48.010 -> 01:50.770",
+      "jp": "全然元気だった",
+      "jp_html": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>だった",
+      "zh": "全然有精神",
+      "en": "Completely fine"
+    },
+    {
+      "id": 31,
+      "start": 110.77,
+      "end": 113.35,
+      "ts": "01:50.770 -> 01:53.350",
+      "jp": "でも今はもう夜10時はね",
+      "jp_html": "でも<ruby>今<rt>いま</rt></ruby>はもう<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>とき</rt></ruby>はね",
+      "zh": "但是现在已经是晚上10点了睡觉了",
+      "en": "But now it's already 10 o'clock at night."
+    },
+    {
+      "id": 32,
+      "start": 113.35,
+      "end": 114.69,
+      "ts": "01:53.350 -> 01:54.690",
+      "jp": "眠いんですね",
+      "jp_html": "<ruby>眠い<rt>ねむい</rt></ruby>んですね",
+      "zh": "好困啊",
+      "en": "You're sleepy, right?"
+    },
+    {
+      "id": 33,
+      "start": 114.69,
+      "end": 119.05,
+      "ts": "01:54.690 -> 01:59.050",
+      "jp": "45歳だからしょうがないね",
+      "jp_html": "45<ruby>歳<rt>とし</rt></ruby>だからしょうがないね",
+      "zh": "45岁了，也就没有办法了 neh",
+      "en": "At 45 years old, there you go."
+    },
+    {
+      "id": 34,
+      "start": 119.05,
+      "end": 123.45,
+      "ts": "01:59.050 -> 02:03.450",
+      "jp": "でも夜8時は悪くないまだまだ元気です",
+      "jp_html": "でも<ruby>夜<rt>よる</rt></ruby>8<ruby>時<rt>とき</rt></ruby>は<ruby>悪く<rt>わるく</rt></ruby>ないまだまだ<ruby>元気<rt>げんき</rt></ruby>です",
+      "zh": "但是晚上8点还不算晚，他还很精神。",
+      "en": "But 8 PM isn't bad yet. I'm still full of energy."
+    },
+    {
+      "id": 35,
+      "start": 123.45,
+      "end": 130.59,
+      "ts": "02:03.450 -> 02:10.590",
+      "jp": "今日はですね青春についてちょっと話したいと思います",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>ですね<ruby>青春<rt>せいしゅん</rt></ruby>についてちょっと<ruby>話し<rt>はなし</rt></ruby>たいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "今天我想稍微谈谈青春的话题",
+      "en": "Today, I'd like to talk a little about youth."
+    },
+    {
+      "id": 36,
+      "start": 130.59,
+      "end": 135.83,
+      "ts": "02:10.590 -> 02:15.830",
+      "jp": "青春聞いたことがありますかこの言葉青春",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby><ruby>聞い<rt>きい</rt></ruby>たことがありますかこの<ruby>言葉<rt>ことば</rt></ruby><ruby>青春<rt>せいしゅん</rt></ruby>",
+      "zh": "你听说过这个词语“青春”吗？",
+      "en": "Have you heard the word青春?"
+    },
+    {
+      "id": 37,
+      "start": 135.83,
+      "end": 142.47,
+      "ts": "02:15.830 -> 02:22.470",
+      "jp": "青春という言葉は青い春と書きます青春",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>という<ruby>言葉<rt>ことば</rt></ruby>は<ruby>青い<rt>あおい</rt></ruby><ruby>春<rt>はる</rt></ruby>と<ruby>書き<rt>かき</rt></ruby>ます<ruby>青春<rt>せいしゅん</rt></ruby>",
+      "zh": "青春这个单词写成青春",
+      "en": "The word 青春 is written as \"seishun\" and means youth."
+    },
+    {
+      "id": 38,
+      "start": 142.47,
+      "end": 148.21,
+      "ts": "02:22.470 -> 02:28.210",
+      "jp": "なんとなく若いイメージがありますね",
+      "jp_html": "なんとなく<ruby>若い<rt>わかい</rt></ruby>イメージがありますね",
+      "zh": "总觉得你给人年轻的印象呢",
+      "en": "It has a somewhat young image, doesn't it?"
+    },
+    {
+      "id": 39,
+      "start": 148.21,
+      "end": 151.39,
+      "ts": "02:28.210 -> 02:31.390",
+      "jp": "青とか春とかね",
+      "jp_html": "<ruby>青<rt>あお</rt></ruby>とか<ruby>春<rt>はる</rt></ruby>とかね",
+      "zh": "青或者春天或者",
+      "en": "Blue or spring or so"
+    },
+    {
+      "id": 40,
+      "start": 151.39,
+      "end": 162.01,
+      "ts": "02:31.390 -> 02:42.010",
+      "jp": "まあその通りで青春というのは普通は若い人に使います",
+      "jp_html": "まあその<ruby>通り<rt>とうり</rt></ruby>で<ruby>青春<rt>せいしゅん</rt></ruby>というのは<ruby>普通<rt>ふつう</rt></ruby>は<ruby>若い<rt>わかい</rt></ruby><ruby>人<rt>にん</rt></ruby>に<ruby>使い<rt>つかい</rt></ruby>ます",
+      "zh": "没错你说得对，通常青春都是给年轻人使用的。",
+      "en": "Well, that's true, and youth is usually used by young people."
+    },
+    {
+      "id": 41,
+      "start": 162.01,
+      "end": 168.53,
+      "ts": "02:42.010 -> 02:48.530",
+      "jp": "例えば僕が初めて青春を感じたのは",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>が<ruby>初めて<rt>はじめて</rt></ruby><ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>感じ<rt>かんじ</rt></ruby>たのは",
+      "zh": "比如我第一次感受到青春的是",
+      "en": "For example, I first felt青春was when"
+    },
+    {
+      "id": 42,
+      "start": 168.53,
+      "end": 173.35,
+      "ts": "02:48.530 -> 02:53.350",
+      "jp": "まあ14歳ぐらいかな",
+      "jp_html": "まあ14<ruby>歳<rt>とし</rt></ruby>ぐらいかな",
+      "zh": "大概14岁左右吧",
+      "en": "Well, probably around 14 years old."
+    },
+    {
+      "id": 43,
+      "start": 173.35,
+      "end": 179.83,
+      "ts": "02:53.350 -> 02:59.830",
+      "jp": "14歳ぐらいの時にバンドを始めました",
+      "jp_html": "14<ruby>歳<rt>とし</rt></ruby>ぐらいの<ruby>時に<rt>ときに</rt></ruby>バンドを<ruby>始め<rt>はじめ</rt></ruby>ました",
+      "zh": "大约14岁的时候我开始组建乐队。",
+      "en": "I started the band when I was about 14 years old."
+    },
+    {
+      "id": 44,
+      "start": 179.83,
+      "end": 181.49,
+      "ts": "02:59.830 -> 03:01.490",
+      "jp": "初めてのバンド",
+      "jp_html": "<ruby>初めて<rt>はじめて</rt></ruby>のバンド",
+      "zh": "第一次的乐队",
+      "en": "First band experience"
+    },
+    {
+      "id": 45,
+      "start": 181.49,
+      "end": 184.41,
+      "ts": "03:01.490 -> 03:04.410",
+      "jp": "中学生の時ね",
+      "jp_html": "<ruby>中学生<rt>ちゅうがくせい</rt></ruby>の<ruby>時ね<rt>ときね</rt></ruby>",
+      "zh": "初中的时候",
+      "en": "When I was in middle school"
+    },
+    {
+      "id": 46,
+      "start": 184.41,
+      "end": 188.09,
+      "ts": "03:04.410 -> 03:08.090",
+      "jp": "中学3年生の時にギターを買って",
+      "jp_html": "<ruby>中学<rt>ちゅうがく</rt></ruby>3<ruby>年生<rt>ねんせい</rt></ruby>の<ruby>時に<rt>ときに</rt></ruby>ギターを<ruby>買っ<rt>かっ</rt></ruby>て",
+      "zh": "在初中三年级时买了把吉他",
+      "en": "When I bought a guitar in my third year of junior high school."
+    },
+    {
+      "id": 47,
+      "start": 188.09,
+      "end": 192.41,
+      "ts": "03:08.090 -> 03:12.410",
+      "jp": "僕と友達がギターを買って",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>と<ruby>友達<rt>ともだち</rt></ruby>がギターを<ruby>買っ<rt>かっ</rt></ruby>て",
+      "zh": "我和朋友买了吉他",
+      "en": "My friend and I bought a guitar."
+    },
+    {
+      "id": 48,
+      "start": 192.41,
+      "end": 193.21,
+      "ts": "03:12.410 -> 03:13.210",
+      "jp": "2人ですね",
+      "jp_html": "2<ruby>人<rt>にん</rt></ruby>ですね",
+      "zh": "是两个人呢",
+      "en": "There are 2 people."
+    },
+    {
+      "id": 49,
+      "start": 193.21,
+      "end": 197.13,
+      "ts": "03:13.210 -> 03:17.130",
+      "jp": "あともう一人がベースギターを買って",
+      "jp_html": "あともう<ruby>一人<rt>ひとり</rt></ruby>がベースギターを<ruby>買っ<rt>かっ</rt></ruby>て",
+      "zh": "另外一个人买了把贝斯吉他",
+      "en": "The other one bought a bass guitar."
+    },
+    {
+      "id": 50,
+      "start": 197.13,
+      "end": 199.93,
+      "ts": "03:17.130 -> 03:19.930",
+      "jp": "もう一人はキーボードを買って",
+      "jp_html": "もう<ruby>一人<rt>ひとり</rt></ruby>はキーボードを<ruby>買っ<rt>かっ</rt></ruby>て",
+      "zh": "另一个买了键盘",
+      "en": "The other one bought a keyboard."
+    },
+    {
+      "id": 51,
+      "start": 199.93,
+      "end": 202.39,
+      "ts": "03:19.930 -> 03:22.390",
+      "jp": "そしてもう一人はドラム",
+      "jp_html": "そしてもう<ruby>一人<rt>ひとり</rt></ruby>はドラム",
+      "zh": "而另一个人是鼓手",
+      "en": "And the other one is the drummer."
+    },
+    {
+      "id": 52,
+      "start": 202.39,
+      "end": 206.23,
+      "ts": "03:22.390 -> 03:26.230",
+      "jp": "でバンドをやりました",
+      "jp_html": "でバンドをやりました",
+      "zh": "我组过乐队",
+      "en": "I played in a band."
+    },
+    {
+      "id": 53,
+      "start": 206.23,
+      "end": 208.57,
+      "ts": "03:26.230 -> 03:28.570",
+      "jp": "たくさん練習しました",
+      "jp_html": "たくさん<ruby>練習<rt>れんしゅう</rt></ruby>しました",
+      "zh": "我练习了很多次",
+      "en": "I practiced a lot."
+    },
+    {
+      "id": 54,
+      "start": 208.57,
+      "end": 212.49,
+      "ts": "03:28.570 -> 03:32.490",
+      "jp": "毎日毎日学校が終わったら",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎日<rt>まいにち</rt></ruby><ruby>学校<rt>がっこう</rt></ruby>が<ruby>終わ<rt>おわ</rt></ruby>ったら",
+      "zh": "每天放学后",
+      "en": "Day after day, as soon as school is over"
+    },
+    {
+      "id": 55,
+      "start": 212.49,
+      "end": 216.13,
+      "ts": "03:32.490 -> 03:36.130",
+      "jp": "まあ僕の家かなほとんど僕の家でしたね",
+      "jp_html": "まあ<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>かなほとんど<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>でしたね",
+      "zh": "大概就是我家吧，几乎就是我家。",
+      "en": "Well, it was almost like my own home."
+    },
+    {
+      "id": 56,
+      "start": 216.13,
+      "end": 221.89,
+      "ts": "03:36.130 -> 03:41.890",
+      "jp": "僕の家に集まってギターを弾いて練習しました",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に<ruby>集ま<rt>あつま</rt></ruby>ってギターを<ruby>弾い<rt>ひい</rt></ruby>て<ruby>練習<rt>れんしゅう</rt></ruby>しました",
+      "zh": "我们聚在我的家里弹吉他练习",
+      "en": "I gathered at my house to play guitar and practice together."
+    },
+    {
+      "id": 57,
+      "start": 221.89,
+      "end": 224.77,
+      "ts": "03:41.890 -> 03:44.770",
+      "jp": "そしてコンサートをしました",
+      "jp_html": "そしてコンサートをしました",
+      "zh": "然后举行了音乐会",
+      "en": "And we held a concert."
+    },
+    {
+      "id": 58,
+      "start": 224.77,
+      "end": 227.31,
+      "ts": "03:44.770 -> 03:47.310",
+      "jp": "学校でコンサートをしました",
+      "jp_html": "<ruby>学校<rt>がっこう</rt></ruby>でコンサートをしました",
+      "zh": "我们在学校举行了音乐会",
+      "en": "We held a concert at school."
+    },
+    {
+      "id": 59,
+      "start": 227.31,
+      "end": 228.95,
+      "ts": "03:47.310 -> 03:48.950",
+      "jp": "ライブをしました",
+      "jp_html": "ライブをしました",
+      "zh": "进行了直播",
+      "en": "We held a live event."
+    },
+    {
+      "id": 60,
+      "start": 228.95,
+      "end": 231.53,
+      "ts": "03:48.950 -> 03:51.530",
+      "jp": "青春でしたね青春",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>でしたね<ruby>青春<rt>せいしゅん</rt></ruby>",
+      "zh": "青春呢青春",
+      "en": "It was youth, huh? Youth."
+    },
+    {
+      "id": 61,
+      "start": 231.53,
+      "end": 240.63,
+      "ts": "03:51.530 -> 04:00.630",
+      "jp": "次は高校生の時もバンドをやって青春を感じた",
+      "jp_html": "<ruby>次<rt>つぎ</rt></ruby>は<ruby>高校生<rt>こうこうせい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>もバンドをやって<ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>感じ<rt>かんじ</rt></ruby>た",
+      "zh": "接着是高中时也组了乐队，感受到了青春的气息",
+      "en": "Next, even in high school, I played in a band and felt the spirit of youth."
+    },
+    {
+      "id": 62,
+      "start": 240.63,
+      "end": 244.79,
+      "ts": "04:00.630 -> 04:04.790",
+      "jp": "大学生ですね大学生の時もバンドをやった",
+      "jp_html": "<ruby>大学生<rt>だいがくせい</rt></ruby>ですね<ruby>大学生<rt>だいがくせい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>もバンドをやった",
+      "zh": "你是大学生吧，大学的时候也组过乐队。",
+      "en": "You're a college student, right? I also played in a band when I was in college."
+    },
+    {
+      "id": 63,
+      "start": 244.79,
+      "end": 249.57,
+      "ts": "04:04.790 -> 04:09.570",
+      "jp": "その時は青春を感じなかったけど",
+      "jp_html": "その<ruby>時<rt>とき</rt></ruby>は<ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>感じ<rt>かんじ</rt></ruby>なかったけど",
+      "zh": "那时候我没有感觉到青春",
+      "en": "I didn't feel the youthfulness at that time."
+    },
+    {
+      "id": 64,
+      "start": 249.57,
+      "end": 256.95,
+      "ts": "04:09.570 -> 04:16.950",
+      "jp": "今考えるとね今思い出すとやっぱりあれも青春だったんですね",
+      "jp_html": "<ruby>今<rt>いま</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>るとね<ruby>今<rt>いま</rt></ruby><ruby>思い出す<rt>おもいだす</rt></ruby>とやっぱりあれも<ruby>青春<rt>せいしゅん</rt></ruby>だったんですね",
+      "zh": "现在回想起来，当时确实也是青春啊",
+      "en": "Now thinking back, whenever I recall those times, they were definitely part of my youth."
+    },
+    {
+      "id": 65,
+      "start": 256.95,
+      "end": 263.45,
+      "ts": "04:16.950 -> 04:23.450",
+      "jp": "そしてその後僕はロンドンに行きましたね",
+      "jp_html": "そしてその<ruby>後<rt>のち</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby>ロンドンに<ruby>行き<rt>いき</rt></ruby>ましたね",
+      "zh": "然后我后来去了伦敦呢",
+      "en": "And then I went to London."
+    },
+    {
+      "id": 66,
+      "start": 263.45,
+      "end": 265.45,
+      "ts": "04:23.450 -> 04:25.450",
+      "jp": "大学が終わってロンドンに行った",
+      "jp_html": "<ruby>大学<rt>だいがく</rt></ruby>が<ruby>終わ<rt>おわ</rt></ruby>ってロンドンに<ruby>行った<rt>いった</rt></ruby>",
+      "zh": "大学毕业后去了伦敦",
+      "en": "I finished university and went to London."
+    },
+    {
+      "id": 67,
+      "start": 265.45,
+      "end": 269.63,
+      "ts": "04:25.450 -> 04:29.630",
+      "jp": "それも今考えると青春だったんですよね",
+      "jp_html": "それも<ruby>今<rt>いま</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>ると<ruby>青春<rt>せいしゅん</rt></ruby>だったんですよね",
+      "zh": "现在回想起来，那也是青春的一部分呢",
+      "en": "Now that I think about it, those were the days of my youth."
+    },
+    {
+      "id": 68,
+      "start": 269.63,
+      "end": 273.27,
+      "ts": "04:29.630 -> 04:33.270",
+      "jp": "ロンドンから帰ってきて",
+      "jp_html": "ロンドンから<ruby>帰っ<rt>かえっ</rt></ruby>てきて",
+      "zh": "从伦敦回来之后",
+      "en": "I've come back from London."
+    },
+    {
+      "id": 69,
+      "start": 273.27,
+      "end": 277.95,
+      "ts": "04:33.270 -> 04:37.950",
+      "jp": "下北沢で学校を作りました",
+      "jp_html": "<ruby>下北沢<rt>しもきたざわ</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>ました",
+      "zh": "我在下北泽创办了学校",
+      "en": "I created a school in Shimokitaza."
+    },
+    {
+      "id": 70,
+      "start": 277.95,
+      "end": 282.05,
+      "ts": "04:37.950 -> 04:42.050",
+      "jp": "いろいろな言語を勉強できる学校を作りました",
+      "jp_html": "いろいろな<ruby>言語<rt>げんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>できる<ruby>学校<rt>がっこう</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>ました",
+      "zh": "建立了一所可以学习各种语言的学校",
+      "en": "I created a school where you can study various languages."
+    },
+    {
+      "id": 71,
+      "start": 282.05,
+      "end": 283.83,
+      "ts": "04:42.050 -> 04:43.830",
+      "jp": "小さい教室を作りました",
+      "jp_html": "<ruby>小さい<rt>ちーさい</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>ました",
+      "zh": "我做了一个小教室。",
+      "en": "I made a small classroom."
+    },
+    {
+      "id": 72,
+      "start": 283.83,
+      "end": 289.23,
+      "ts": "04:43.830 -> 04:49.230",
+      "jp": "それも今考えると青春だったんですね",
+      "jp_html": "それも<ruby>今<rt>いま</rt></ruby><ruby>考え<rt>かんがえ</rt></ruby>ると<ruby>青春<rt>せいしゅん</rt></ruby>だったんですね",
+      "zh": "现在回想起来，那也是青春啊",
+      "en": "Now that I think about it, those were the days of my youth."
+    },
+    {
+      "id": 73,
+      "start": 289.23,
+      "end": 297.42,
+      "ts": "04:49.230 -> 04:57.420",
+      "jp": "なんか青春っていうのは思い出すと全部青春になりますね",
+      "jp_html": "なんか<ruby>青春<rt>せいしゅん</rt></ruby>っていうのは<ruby>思い出す<rt>おもいだす</rt></ruby>と<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>青春<rt>せいしゅん</rt></ruby>になりますね",
+      "zh": "一想到青春，好像所有的事情都是青春呢",
+      "en": "Something about youth is that everything becomes youth when you think back on it."
+    },
+    {
+      "id": 74,
+      "start": 297.42,
+      "end": 300.3,
+      "ts": "04:57.420 -> 05:00.300",
+      "jp": "若い時だけじゃないんですね",
+      "jp_html": "<ruby>若い<rt>わかい</rt></ruby><ruby>時<rt>とき</rt></ruby>だけじゃないんですね",
+      "zh": "不只是年轻的时候呢",
+      "en": "You're not just young for that, right?"
+    },
+    {
+      "id": 75,
+      "start": 300.3,
+      "end": 303.46,
+      "ts": "05:00.300 -> 05:03.460",
+      "jp": "大人になっても青春があるんですね",
+      "jp_html": "<ruby>大人<rt>おとな</rt></ruby>になっても<ruby>青春<rt>せいしゅん</rt></ruby>があるんですね",
+      "zh": "原来长大后 still 有 青春 啊",
+      "en": "It turns out that one can have youthfulness even as an adult."
+    },
+    {
+      "id": 76,
+      "start": 303.46,
+      "end": 310.76,
+      "ts": "05:03.460 -> 05:10.760",
+      "jp": "そこで思うのが多分これも僕の青春になるんだと思います",
+      "jp_html": "そこで<ruby>思う<rt>おもう</rt></ruby>のが<ruby>多分<rt>たぶん</rt></ruby>これも<ruby>僕<rt>ぼく</rt></ruby>の<ruby>青春<rt>せいしゅん</rt></ruby>になるんだと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "我想这 maybe 也会成为我的青春的一部分吧",
+      "en": "I think this will probably also become part of my youth."
+    },
+    {
+      "id": 77,
+      "start": 310.76,
+      "end": 321.08,
+      "ts": "05:10.760 -> 05:21.080",
+      "jp": "日本語コンテッペも多分時間が経ったらあれは青春だったんだなと思うんだと思うんですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペも<ruby>多分<rt>たぶん</rt></ruby><ruby>時間<rt>じかん</rt></ruby>が<ruby>経っ<rt>へっ</rt></ruby>たらあれは<ruby>青春<rt>せいしゅん</rt></ruby>だったんだなと<ruby>思う<rt>おもう</rt></ruby>んだと<ruby>思う<rt>おもう</rt></ruby>んですね",
+      "zh": "日语台词也是一样，我想过一段时间后我会觉得那都是青春啊。",
+      "en": "I think that over time, I'll probably think of those Japanese language contests as being our youth, right?"
+    },
+    {
+      "id": 78,
+      "start": 321.08,
+      "end": 327.34,
+      "ts": "05:21.080 -> 05:27.340",
+      "jp": "僕が歳をとって思い出した時に",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>歳<rt>とし</rt></ruby>をとって<ruby>思い出し<rt>おもいだし</rt></ruby>た<ruby>時に<rt>ときに</rt></ruby>",
+      "zh": "当我年老时回忆起来",
+      "en": "When I grow old and remember that time"
+    },
+    {
+      "id": 79,
+      "start": 327.34,
+      "end": 332.16,
+      "ts": "05:27.340 -> 05:32.160",
+      "jp": "日本語コンテッペは俺の青春だったんだなと",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペは<ruby>俺<rt>おれ</rt></ruby>の<ruby>青春<rt>せいしゅん</rt></ruby>だったんだなと",
+      "zh": "日语动漫是我青春的一部分呢",
+      "en": "Japanese anime was my youth, wasn't it?"
+    },
+    {
+      "id": 80,
+      "start": 333.38,
+      "end": 340.46,
+      "ts": "05:33.380 -> 05:40.460",
+      "jp": "そして皆さんはその青春を一緒に作ってるんですね",
+      "jp_html": "そして<ruby>皆さん<rt>みなさん</rt></ruby>はその<ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>作っ<rt>つくっ</rt></ruby>てるんですね",
+      "zh": "然后你们一起创造了那些青春呢",
+      "en": "And you are creating that youth together, ne?"
+    },
+    {
+      "id": 81,
+      "start": 340.46,
+      "end": 343.54,
+      "ts": "05:40.460 -> 05:43.540",
+      "jp": "皆さんと一緒に作っている青春",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>作っ<rt>つくっ</rt></ruby>ている<ruby>青春<rt>せいしゅん</rt></ruby>",
+      "zh": "和大家共同创造的青春",
+      "en": "We are creating our youth together"
+    },
+    {
+      "id": 82,
+      "start": 343.54,
+      "end": 346.92,
+      "ts": "05:43.540 -> 05:46.920",
+      "jp": "これが日本語コンテッペなんですね",
+      "jp_html": "これが<ruby>日本語<rt>にほんご</rt></ruby>コンテッペなんですね",
+      "zh": "这就是日语接头词呢",
+      "en": "This is Japanese context, huh?"
+    },
+    {
+      "id": 83,
+      "start": 346.92,
+      "end": 350.54,
+      "ts": "05:46.920 -> 05:50.540",
+      "jp": "僕一人じゃないですよ",
+      "jp_html": "<ruby>僕一人<rt>ぼくひとり</rt></ruby>じゃないですよ",
+      "zh": "我不是一个人。",
+      "en": "I'm not alone."
+    },
+    {
+      "id": 84,
+      "start": 350.54,
+      "end": 355.9,
+      "ts": "05:50.540 -> 05:55.900",
+      "jp": "これはたくさんの人と一緒に作る青春物語です",
+      "jp_html": "これはたくさんの<ruby>人<rt>にん</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>作る<rt>つくる</rt></ruby><ruby>青春物語<rt>せいしゅんものがたり</rt></ruby>です",
+      "zh": "这是和很多人一起创造的青春故事",
+      "en": "This is a coming-of-age story created with many people."
+    },
+    {
+      "id": 85,
+      "start": 355.9,
+      "end": 357.94,
+      "ts": "05:55.900 -> 05:57.940",
+      "jp": "青春なんです",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>なんです",
+      "zh": "青春呢",
+      "en": "It's youth."
+    },
+    {
+      "id": 86,
+      "start": 357.94,
+      "end": 362.34,
+      "ts": "05:57.940 -> 06:02.340",
+      "jp": "青春は大事なコンセプトが一つありますね",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>は<ruby>大事<rt>だいじ</rt></ruby>なコンセプトが<ruby>一つ<rt>ひとつ</rt></ruby>ありますね",
+      "zh": "青春有一个重要的概念呢",
+      "en": "There is one important concept in youth, though."
+    },
+    {
+      "id": 87,
+      "start": 362.34,
+      "end": 364.76,
+      "ts": "06:02.340 -> 06:04.760",
+      "jp": "青春に大事なことが一つある",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>に<ruby>大事<rt>だいじ</rt></ruby>なことが<ruby>一つ<rt>ひとつ</rt></ruby>ある",
+      "zh": "青春中很重要有一件事",
+      "en": "There is one important thing for youth."
+    },
+    {
+      "id": 88,
+      "start": 364.76,
+      "end": 368.86,
+      "ts": "06:04.760 -> 06:08.860",
+      "jp": "それは輝いているということですね",
+      "jp_html": "それは<ruby>輝い<rt>かがやい</rt></ruby>ているということですね",
+      "zh": "那意思是说它很耀眼吧",
+      "en": "That means it is shining, doesn't it?"
+    },
+    {
+      "id": 89,
+      "start": 368.86,
+      "end": 369.94,
+      "ts": "06:08.860 -> 06:09.940",
+      "jp": "輝いている",
+      "jp_html": "<ruby>輝い<rt>かがやい</rt></ruby>ている",
+      "zh": "发光",
+      "en": "Shining"
+    },
+    {
+      "id": 90,
+      "start": 369.94,
+      "end": 373.3,
+      "ts": "06:09.940 -> 06:13.300",
+      "jp": "あの目がキラキラしている",
+      "jp_html": "あの<ruby>目<rt>め</rt></ruby>がキラキラしている",
+      "zh": "那双眼睛闪闪发光",
+      "en": "Those eyes are sparkling."
+    },
+    {
+      "id": 91,
+      "start": 373.3,
+      "end": 376.58,
+      "ts": "06:13.300 -> 06:16.580",
+      "jp": "あのカービィみたいに",
+      "jp_html": "あのカービィみたいに",
+      "zh": "像那个卡比一样",
+      "en": "Like that Kirby"
+    },
+    {
+      "id": 92,
+      "start": 376.58,
+      "end": 379.0,
+      "ts": "06:16.580 -> 06:19.000",
+      "jp": "カービィみたいな目をしてるっていうことです",
+      "jp_html": "カービィみたいな<ruby>目<rt>め</rt></ruby>をしてるっていうことです",
+      "zh": "有着像卡比一样的眼睛",
+      "en": "It means they are looking with eyes like Kirby's."
+    },
+    {
+      "id": 93,
+      "start": 379.0,
+      "end": 383.72,
+      "ts": "06:19.000 -> 06:23.720",
+      "jp": "僕の目は今カービィみたいになってるんですよね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>目<rt>め</rt></ruby>は<ruby>今<rt>いま</rt></ruby>カービィみたいになってるんですよね",
+      "zh": "我的眼睛现在变得像卡比一样",
+      "en": "My eyes are kind of like Kirby right now."
+    },
+    {
+      "id": 94,
+      "start": 383.72,
+      "end": 386.68,
+      "ts": "06:23.720 -> 06:26.680",
+      "jp": "星のカービィみたいに",
+      "jp_html": "<ruby>星<rt>ほし</rt></ruby>のカービィみたいに",
+      "zh": "像星之卡比一样",
+      "en": "Like Kirby with stars"
+    },
+    {
+      "id": 95,
+      "start": 386.68,
+      "end": 388.42,
+      "ts": "06:26.680 -> 06:28.420",
+      "jp": "目がキラキラになってね",
+      "jp_html": "<ruby>目<rt>め</rt></ruby>がキラキラになってね",
+      "zh": "眼睛闪闪发光的呢",
+      "en": "Your eyes sparkled, you know."
+    },
+    {
+      "id": 96,
+      "start": 388.42,
+      "end": 390.1,
+      "ts": "06:28.420 -> 06:30.100",
+      "jp": "輝いている",
+      "jp_html": "<ruby>輝い<rt>かがやい</rt></ruby>ている",
+      "zh": "发光",
+      "en": "Shining"
+    },
+    {
+      "id": 97,
+      "start": 390.1,
+      "end": 391.84,
+      "ts": "06:30.100 -> 06:31.840",
+      "jp": "これが青春です",
+      "jp_html": "これが<ruby>青春<rt>せいしゅん</rt></ruby>です",
+      "zh": "这就是青春",
+      "en": "This is what youth is like"
+    },
+    {
+      "id": 98,
+      "start": 391.84,
+      "end": 393.52,
+      "ts": "06:31.840 -> 06:33.520",
+      "jp": "皆さんはどうですか",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>はどうですか",
+      "zh": "您怎么样？",
+      "en": "How about you all?"
+    },
+    {
+      "id": 99,
+      "start": 394.36,
+      "end": 396.74,
+      "ts": "06:34.360 -> 06:36.740",
+      "jp": "目はカービィになってますか",
+      "jp_html": "<ruby>目<rt>め</rt></ruby>はカービィになってますか",
+      "zh": "眼睛变成卡比了吗",
+      "en": "Are your eyes Kirby?"
+    },
+    {
+      "id": 100,
+      "start": 396.74,
+      "end": 400.62,
+      "ts": "06:36.740 -> 06:40.620",
+      "jp": "カービィはあのニンテンドーのねカービィです",
+      "jp_html": "カービィはあのニンテンドーのねカービィです",
+      "zh": "卡比就是那个任天堂的卡比",
+      "en": "Kirby is that Nintendo Kirby."
+    },
+    {
+      "id": 101,
+      "start": 400.62,
+      "end": 403.68,
+      "ts": "06:40.620 -> 06:43.680",
+      "jp": "カービィの目を見てください",
+      "jp_html": "カービィの<ruby>目<rt>め</rt></ruby>を<ruby>見て<rt>みて</rt></ruby>ください",
+      "zh": "请看看卡比的眼睛",
+      "en": "Please look at Kirby's eyes."
+    },
+    {
+      "id": 102,
+      "start": 403.68,
+      "end": 405.74,
+      "ts": "06:43.680 -> 06:45.740",
+      "jp": "あれが青春ですよ",
+      "jp_html": "あれが<ruby>青春<rt>せいしゅん</rt></ruby>ですよ",
+      "zh": "那是青春啊",
+      "en": "That's youthfulness."
+    },
+    {
+      "id": 103,
+      "start": 405.74,
+      "end": 409.72,
+      "ts": "06:45.740 -> 06:49.720",
+      "jp": "青春を青春の中にいる人の目です",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>青春<rt>せいしゅん</rt></ruby>の<ruby>中に<rt>なかに</rt></ruby>いる<ruby>人<rt>にん</rt></ruby>の<ruby>目で<rt>めで</rt></ruby>す",
+      "zh": "青春就在那些置身其中的人的眼中",
+      "en": "Youth is seen in the eyes of the person who is in their youth."
+    },
+    {
+      "id": 104,
+      "start": 409.72,
+      "end": 411.54,
+      "ts": "06:49.720 -> 06:51.540",
+      "jp": "僕の目はカービィです",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>の<ruby>目<rt>め</rt></ruby>はカービィです",
+      "zh": "我的眼睛是卡比",
+      "en": "My eyes are Kirby."
+    },
+    {
+      "id": 105,
+      "start": 411.54,
+      "end": 415.08,
+      "ts": "06:51.540 -> 06:55.080",
+      "jp": "皆さんの目もカービィになってますかちゃんと",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>の<ruby>目<rt>め</rt></ruby>もカービィになってますかちゃんと",
+      "zh": "你们的眼睛也变成卡比了吗好好看",
+      "en": "Are everyone's eyes also turning into Kirby? Properly?"
+    },
+    {
+      "id": 106,
+      "start": 415.08,
+      "end": 417.88,
+      "ts": "06:55.080 -> 06:57.880",
+      "jp": "キラキラしてますか輝いてますか",
+      "jp_html": "キラキラしてますか<ruby>輝い<rt>かがやい</rt></ruby>てますか",
+      "zh": "它们在闪闪发光吗？",
+      "en": "Do they shine? Do they glitter?"
+    },
+    {
+      "id": 107,
+      "start": 417.88,
+      "end": 420.82,
+      "ts": "06:57.880 -> 07:00.820",
+      "jp": "一緒に青春を作りましょう",
+      "jp_html": "<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>青春<rt>せいしゅん</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>ましょう",
+      "zh": "一起创造青春",
+      "en": "Let's create our youth together"
+    },
+    {
+      "id": 108,
+      "start": 420.82,
+      "end": 424.2,
+      "ts": "07:00.820 -> 07:04.200",
+      "jp": "青春は素晴らしい輝くからね",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby>は<ruby>素晴らしい<rt>すばらしい</rt></ruby><ruby>輝く<rt>かがやく</rt></ruby>からね",
+      "zh": "青春是如此美妙闪耀啊",
+      "en": "Youth is wonderful and shining, isn't it?"
+    },
+    {
+      "id": 109,
+      "start": 424.2,
+      "end": 425.84,
+      "ts": "07:04.200 -> 07:05.840",
+      "jp": "キラキラしてるから",
+      "jp_html": "キラキラしてるから",
+      "zh": "闪闪发光",
+      "en": "Shining brightly"
+    },
+    {
+      "id": 110,
+      "start": 425.84,
+      "end": 427.74,
+      "ts": "07:05.840 -> 07:07.740",
+      "jp": "カービィみたいな目だから",
+      "jp_html": "カービィみたいな<ruby>目だ<rt>めだ</rt></ruby>から",
+      "zh": "因为眼睛像卡比一样",
+      "en": "Because it has eyes like Kirby's"
+    },
+    {
+      "id": 111,
+      "start": 427.74,
+      "end": 430.24,
+      "ts": "07:07.740 -> 07:10.240",
+      "jp": "というわけで",
+      "jp_html": "というわけで",
+      "zh": "因此",
+      "en": "Therefore"
+    },
+    {
+      "id": 112,
+      "start": 430.24,
+      "end": 431.92,
+      "ts": "07:10.240 -> 07:11.920",
+      "jp": "青春楽しもう",
+      "jp_html": "<ruby>青春<rt>せいしゅん</rt></ruby><ruby>楽し<rt>たのし</rt></ruby>もう",
+      "zh": "让我们享受青春",
+      "en": "Let's enjoy our youth."
+    },
+    {
+      "id": 113,
+      "start": 431.92,
+      "end": 433.12,
+      "ts": "07:11.920 -> 07:13.120",
+      "jp": "またね",
+      "jp_html": "またね",
+      "zh": "再见",
+      "en": "See you later"
+    }
+  ]
+}
