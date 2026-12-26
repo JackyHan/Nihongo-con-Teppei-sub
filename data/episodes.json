@@ -1,5 +1,17 @@
 [
   {
+    "id": "1636",
+    "title": "#1636「健康診断（けんこうしんだん）に行ってきた！」",
+    "category_id": "podcast",
+    "category_title": "Podcast",
+    "media_type": "audio",
+    "source_url": "https://nihongoconteppei.com/2026/12/26/1636%e3%80%8c%e5%81%a5%e5%ba%b7%e8%a8%ba%e6%96%ad%ef%bc%88%e3%81%91%e3%82%93%e3%81%93%e3%81%86%e3%81%97%e3%82%93%e3%81%a0%e3%82%93%ef%bc%89%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f/",
+    "series_id": "nihongo-con-teppei",
+    "series_title": "Nihongo con Teppei",
+    "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1636.mp3",
+    "data_path": "library/podcast/nihongo-con-teppei/episodes/1636.json"
+  },
+  {
     "id": "1635",
     "title": "#1635「青春について！」",
     "category_id": "podcast",

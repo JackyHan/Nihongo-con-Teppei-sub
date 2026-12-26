@@ -1,0 +1,1434 @@
+{
+  "id": "1636",
+  "title": "#1636「健康診断（けんこうしんだん）に行ってきた！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1636.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1636.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/26/1636%e3%80%8c%e5%81%a5%e5%ba%b7%e8%a8%ba%e6%96%ad%ef%bc%88%e3%81%91%e3%82%93%e3%81%93%e3%81%86%e3%81%97%e3%82%93%e3%81%a0%e3%82%93%ef%bc%89%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.1,
+      "end": 8.04,
+      "ts": "00:01.100 -> 00:08.040",
+      "jp": "借金 今日は健康診断に行ってきた",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby> <ruby>今日は<rt>こんにちは</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>きた",
+      "zh": "今天我去做了体检",
+      "en": "I went for a health check-up today."
+    },
+    {
+      "id": 1,
+      "start": 8.04,
+      "end": 14.62,
+      "ts": "00:08.040 -> 00:14.620",
+      "jp": "はいみなさんこんにちは 日本語コンテッペの時間ですね",
+      "jp_html": "はいみなさんこんにちは <ruby>日本語<rt>にほんご</rt></ruby>コンテッペの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "大家好，欢迎来到日语课堂时间。",
+      "en": "Hello everyone, hello. It's time for Japanese pronunciation practice, isn't it?"
+    },
+    {
+      "id": 2,
+      "start": 14.62,
+      "end": 19.9,
+      "ts": "00:14.620 -> 00:19.900",
+      "jp": "元気ですか 僕は元気なんですけど",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか <ruby>僕は<rt>ぼくは</rt></ruby><ruby>元気<rt>げんき</rt></ruby>なんですけど",
+      "zh": "你精神好吗？我很好。",
+      "en": "Are you okay? I'm fine."
+    },
+    {
+      "id": 3,
+      "start": 19.9,
+      "end": 27.98,
+      "ts": "00:19.900 -> 00:27.980",
+      "jp": "あの健康診断に行ってきました 健康診断ね",
+      "jp_html": "あの<ruby>健康診断<rt>けんこうしんだん</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>きました <ruby>健康診断<rt>けんこうしんだん</rt></ruby>ね",
+      "zh": "我去做了健康检查 健检吧",
+      "en": "I went to the health check-up. Health check-up, right?"
+    },
+    {
+      "id": 4,
+      "start": 27.98,
+      "end": 30.78,
+      "ts": "00:27.980 -> 00:30.780",
+      "jp": "わかりますか健康診断",
+      "jp_html": "わかりますか<ruby>健康診断<rt>けんこうしんだん</rt></ruby>",
+      "zh": "您明白健康检查吧",
+      "en": "Do you understand health check-up?"
+    },
+    {
+      "id": 5,
+      "start": 30.78,
+      "end": 34.36,
+      "ts": "00:30.780 -> 00:34.360",
+      "jp": "これはですね",
+      "jp_html": "これはですね",
+      "zh": "这是呢",
+      "en": "This is uh"
+    },
+    {
+      "id": 6,
+      "start": 34.36,
+      "end": 40.34,
+      "ts": "00:34.360 -> 00:40.340",
+      "jp": "1年に1回ぐらい病院に行って",
+      "jp_html": "1<ruby>年<rt>ねん</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>ぐらい<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行って<rt>いって</rt></ruby>",
+      "zh": "一年去一次医院",
+      "en": "I go to the hospital about once a year."
+    },
+    {
+      "id": 7,
+      "start": 40.34,
+      "end": 43.42,
+      "ts": "00:40.340 -> 00:43.420",
+      "jp": "いろいろなチェックをします",
+      "jp_html": "いろいろなチェックをします",
+      "zh": "进行各种检查",
+      "en": "I will perform various checks."
+    },
+    {
+      "id": 8,
+      "start": 43.42,
+      "end": 50.32,
+      "ts": "00:43.420 -> 00:50.320",
+      "jp": "僕が住んでいる町では東京なんですけど",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>住ん<rt>すん</rt></ruby>でいる<ruby>町<rt>まち</rt></ruby>では<ruby>東京<rt>とうきょう</rt></ruby>なんですけど",
+      "zh": "我住的城市叫东京",
+      "en": "The town where I live is Tokyo, but"
+    },
+    {
+      "id": 9,
+      "start": 50.32,
+      "end": 53.62,
+      "ts": "00:50.320 -> 00:53.620",
+      "jp": "無料で受けられます",
+      "jp_html": "<ruby>無料<rt>むりょう</rt></ruby>で<ruby>受け<rt>うけ</rt></ruby>られます",
+      "zh": "可以免费参加",
+      "en": "It can be received for free."
+    },
+    {
+      "id": 10,
+      "start": 53.62,
+      "end": 60.58,
+      "ts": "00:53.620 -> 01:00.580",
+      "jp": "多分ほとんどの場所では無料で受けられると思うけど",
+      "jp_html": "<ruby>多分<rt>たぶん</rt></ruby>ほとんどの<ruby>場所<rt>ばしょ</rt></ruby>では<ruby>無料<rt>むりょう</rt></ruby>で<ruby>受け<rt>うけ</rt></ruby>られると<ruby>思う<rt>おもう</rt></ruby>けど",
+      "zh": "我想大多数地方都是免费提供的",
+      "en": "I think it's free in most places though."
+    },
+    {
+      "id": 11,
+      "start": 60.58,
+      "end": 62.7,
+      "ts": "01:00.580 -> 01:02.700",
+      "jp": "わかりません",
+      "jp_html": "わかりません",
+      "zh": "不明白",
+      "en": "I don't understand."
+    },
+    {
+      "id": 12,
+      "start": 62.7,
+      "end": 66.58,
+      "ts": "01:02.700 -> 01:06.580",
+      "jp": "僕が住んでいるところでは",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>が<ruby>住ん<rt>すん</rt></ruby>でいるところでは",
+      "zh": "我住的地方",
+      "en": "In the place where I live,"
+    },
+    {
+      "id": 13,
+      "start": 66.58,
+      "end": 72.42,
+      "ts": "01:06.580 -> 01:12.420",
+      "jp": "毎年無料で健康診断を受けることができます",
+      "jp_html": "<ruby>毎年<rt>まいとし</rt></ruby><ruby>無料<rt>むりょう</rt></ruby>で<ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受ける<rt>うける</rt></ruby>ことができます",
+      "zh": "每年都可以免费接受健康检查",
+      "en": "You can receive a free health examination every year."
+    },
+    {
+      "id": 14,
+      "start": 72.42,
+      "end": 77.89,
+      "ts": "01:12.420 -> 01:17.890",
+      "jp": "ちょっとめんどくさいんですけど",
+      "jp_html": "ちょっとめんどくさいんですけど",
+      "zh": "稍微麻烦一下啊",
+      "en": "It's a bit troublesome, but"
+    },
+    {
+      "id": 15,
+      "start": 77.89,
+      "end": 82.75,
+      "ts": "01:17.890 -> 01:22.750",
+      "jp": "大事なことなので毎年やってます",
+      "jp_html": "<ruby>大事<rt>だいじ</rt></ruby>なことなので<ruby>毎年<rt>まいとし</rt></ruby>やってます",
+      "zh": "因为很重要，所以每年都会做这件事。",
+      "en": "It's an important thing so we do it every year."
+    },
+    {
+      "id": 16,
+      "start": 82.75,
+      "end": 88.49,
+      "ts": "01:22.750 -> 01:28.490",
+      "jp": "まあやることが少しありますね",
+      "jp_html": "まあやることが<ruby>少し<rt>すこし</rt></ruby>ありますね",
+      "zh": "嗯，还有一些事情要做呢",
+      "en": "Well, there's a little something to do, I suppose."
+    },
+    {
+      "id": 17,
+      "start": 88.49,
+      "end": 92.47,
+      "ts": "01:28.490 -> 01:32.470",
+      "jp": "大事な話なのでしますけど",
+      "jp_html": "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>なのでしますけど",
+      "zh": "因为是重要的事情，所以要说一下。",
+      "en": "I will talk about an important matter."
+    },
+    {
+      "id": 18,
+      "start": 92.47,
+      "end": 95.19,
+      "ts": "01:32.470 -> 01:35.190",
+      "jp": "まあまあちょっと汚い話ですね",
+      "jp_html": "まあまあちょっと<ruby>汚い<rt>きたない</rt></ruby><ruby>話<rt>はなし</rt></ruby>ですね",
+      "zh": "嗯嗯，这真是有点dirty的话呢",
+      "en": "Well, it's kind of a dirty story, isn't it?"
+    },
+    {
+      "id": 19,
+      "start": 95.19,
+      "end": 100.85,
+      "ts": "01:35.190 -> 01:40.850",
+      "jp": "まずうんちを取ります",
+      "jp_html": "まずうんちを<ruby>取り<rt>とり</rt></ruby>ます",
+      "zh": "首先拉大便",
+      "en": "First, I'll take a poop."
+    },
+    {
+      "id": 20,
+      "start": 100.85,
+      "end": 108.31,
+      "ts": "01:40.850 -> 01:48.310",
+      "jp": "うんちはまあ毎日出ますね",
+      "jp_html": "うんちはまあ<ruby>毎日<rt>まいにち</rt></ruby><ruby>出ま<rt>でま</rt></ruby>すね",
+      "zh": "嗯，嗯倒是每天都有呢",
+      "en": "Well, you do have a bowel movement every day, huh?"
+    },
+    {
+      "id": 21,
+      "start": 108.31,
+      "end": 111.29,
+      "ts": "01:48.310 -> 01:51.290",
+      "jp": "まあまあ何の話をしている",
+      "jp_html": "まあまあ<ruby>何の<rt>なんの</rt></ruby><ruby>話<rt>はなし</rt></ruby>をしている",
+      "zh": "我们在聊什么来着",
+      "en": "Well, what are we talking about?"
+    },
+    {
+      "id": 22,
+      "start": 111.29,
+      "end": 118.87,
+      "ts": "01:51.290 -> 01:58.870",
+      "jp": "うんちは毎日出ます朝僕はね毎日朝うんちをします",
+      "jp_html": "うんちは<ruby>毎日<rt>まいにち</rt></ruby><ruby>出ま<rt>でま</rt></ruby>す<ruby>朝<rt>あさ</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby>ね<ruby>毎日<rt>まいにち</rt></ruby><ruby>朝<rt>あさ</rt></ruby>うんちをします",
+      "zh": "嗯，每天早上都有便便，我们每天早上都要上厕所",
+      "en": "I poop every day and in the morning we go to the bathroom every day."
+    },
+    {
+      "id": 23,
+      "start": 118.87,
+      "end": 123.01,
+      "ts": "01:58.870 -> 02:03.010",
+      "jp": "でまあ今皆さん食べてないですよね大丈夫ですか",
+      "jp_html": "でまあ<ruby>今<rt>いま</rt></ruby><ruby>皆さん<rt>みなさん</rt></ruby><ruby>食べて<rt>たべて</rt></ruby>ないですよね<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか",
+      "zh": "所以现在大家没吃对吧？没问题吧？",
+      "en": "So, I suppose you're not eating now, right? Are you okay with that?"
+    },
+    {
+      "id": 24,
+      "start": 123.01,
+      "end": 127.21,
+      "ts": "02:03.010 -> 02:07.210",
+      "jp": "昼ご飯食べてる人晩ご飯食べてる人",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯食<rt>はんしょく</rt></ruby>べてる<ruby>人<rt>にん</rt></ruby><ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯食<rt>はんしょく</rt></ruby>べてる<ruby>人<rt>にん</rt></ruby>",
+      "zh": "吃饭的人晚上也在吃饭的人",
+      "en": "People eating lunch people eating dinner"
+    },
+    {
+      "id": 25,
+      "start": 127.21,
+      "end": 132.03,
+      "ts": "02:07.210 -> 02:12.030",
+      "jp": "まあまあ朝ご飯食べてる人ちょっと気をつけてくださいね",
+      "jp_html": "まあまあ<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯食<rt>はんしょく</rt></ruby>べてる<ruby>人<rt>にん</rt></ruby>ちょっと<ruby>気を<rt>きを</rt></ruby>つけてくださいね",
+      "zh": "嗯嗯，吃早餐的人请稍微注意一下。",
+      "en": "Alright, please be a little careful of people having breakfast in the morning."
+    },
+    {
+      "id": 26,
+      "start": 132.03,
+      "end": 136.51,
+      "ts": "02:12.030 -> 02:16.510",
+      "jp": "僕は僕のうんちの話をしてますね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>僕<rt>ぼく</rt></ruby>のうんちの<ruby>話<rt>はなし</rt></ruby>をしてますね",
+      "zh": "我在讲我的大便的事情呢",
+      "en": "I am talking about my poop."
+    },
+    {
+      "id": 27,
+      "start": 136.51,
+      "end": 141.63,
+      "ts": "02:16.510 -> 02:21.630",
+      "jp": "うんちをしてそれをちょっとだけ取って",
+      "jp_html": "うんちをしてそれをちょっとだけ<ruby>取っ<rt>とっ</rt></ruby>て",
+      "zh": "拉了一点点feces并弄了一些回来",
+      "en": "I did a bowel movement and took a little bit of it."
+    },
+    {
+      "id": 28,
+      "start": 141.63,
+      "end": 145.03,
+      "ts": "02:21.630 -> 02:25.030",
+      "jp": "まあまあわかるでしょ",
+      "jp_html": "まあまあわかるでしょ",
+      "zh": "你懂了吧",
+      "en": "You get it, right?"
+    },
+    {
+      "id": 29,
+      "start": 145.03,
+      "end": 146.29,
+      "ts": "02:25.030 -> 02:26.290",
+      "jp": "わかるでしょ",
+      "jp_html": "わかるでしょ",
+      "zh": "懂吧",
+      "en": "Don't you understand?"
+    },
+    {
+      "id": 30,
+      "start": 146.29,
+      "end": 148.75,
+      "ts": "02:26.290 -> 02:28.750",
+      "jp": "言わなくてもわかりますよね",
+      "jp_html": "<ruby>言わ<rt>いわ</rt></ruby>なくてもわかりますよね",
+      "zh": "不说你也明白吧？",
+      "en": "Don't you understand without me saying it?"
+    },
+    {
+      "id": 31,
+      "start": 148.75,
+      "end": 152.63,
+      "ts": "02:28.750 -> 02:32.630",
+      "jp": "そうそれを検弁と言います検弁",
+      "jp_html": "そうそれを<ruby>検<rt>けん</rt></ruby><ruby>弁<rt>べん</rt></ruby>と<ruby>言い<rt>いい</rt></ruby>ます<ruby>検<rt>けん</rt></ruby><ruby>弁<rt>べん</rt></ruby>",
+      "zh": "他们称之为检辩，检辩",
+      "en": "They call it examination. Examination."
+    },
+    {
+      "id": 32,
+      "start": 152.63,
+      "end": 154.55,
+      "ts": "02:32.630 -> 02:34.550",
+      "jp": "弁というのはうんち",
+      "jp_html": "<ruby>弁<rt>べん</rt></ruby>というのはうんち",
+      "zh": "弁这是💩",
+      "en": "A便 is poop."
+    },
+    {
+      "id": 33,
+      "start": 154.55,
+      "end": 157.23,
+      "ts": "02:34.550 -> 02:37.230",
+      "jp": "で検というのは検査する",
+      "jp_html": "で<ruby>検<rt>けん</rt></ruby>というのは<ruby>検査<rt>けんさ</rt></ruby>する",
+      "zh": "检测就是检查",
+      "en": "\"で検\" means \"where inspection/check\" in this context. So the full sentence translates to: \"Where inspection is done.\""
+    },
+    {
+      "id": 34,
+      "start": 157.23,
+      "end": 160.33,
+      "ts": "02:37.230 -> 02:40.330",
+      "jp": "うんち検査ですねうんちチェックです",
+      "jp_html": "うんち<ruby>検査<rt>けんさ</rt></ruby>ですねうんちチェックです",
+      "zh": "嗯，是粪便检查嗯，是大便检查",
+      "en": "It's a fecal examination."
+    },
+    {
+      "id": 35,
+      "start": 160.33,
+      "end": 164.29,
+      "ts": "02:40.330 -> 02:44.290",
+      "jp": "でそれを2日分ですね",
+      "jp_html": "でそれを2<ruby>日分<rt>にちぶん</rt></ruby>ですね",
+      "zh": "那就两天的量吧",
+      "en": "That would be for two days, right?"
+    },
+    {
+      "id": 36,
+      "start": 164.29,
+      "end": 167.03,
+      "ts": "02:44.290 -> 02:47.030",
+      "jp": "2回分2日分",
+      "jp_html": "2<ruby>回分<rt>かいぶん</rt></ruby>2<ruby>日分<rt>にちぶん</rt></ruby>",
+      "zh": "2次2天",
+      "en": "2 portions for 2 days"
+    },
+    {
+      "id": 37,
+      "start": 167.03,
+      "end": 170.33,
+      "ts": "02:47.030 -> 02:50.330",
+      "jp": "ちょっとめんどくさいですよね",
+      "jp_html": "ちょっとめんどくさいですよね",
+      "zh": "确实有点麻烦吧？",
+      "en": "Isn't it a bit troublesome, though?"
+    },
+    {
+      "id": 38,
+      "start": 170.33,
+      "end": 174.71,
+      "ts": "02:50.330 -> 02:54.710",
+      "jp": "取ってそしておしっこですね",
+      "jp_html": "<ruby>取っ<rt>とっ</rt></ruby>てそしておしっこですね",
+      "zh": "取了然后就是尿尿吧",
+      "en": "Take it and then go potty, right?"
+    },
+    {
+      "id": 39,
+      "start": 174.71,
+      "end": 177.63,
+      "ts": "02:54.710 -> 02:57.630",
+      "jp": "今度おしっこは1日分",
+      "jp_html": "<ruby>今度<rt>こんど</rt></ruby>おしっこは1<ruby>日分<rt>にちぶん</rt></ruby>",
+      "zh": "这次尿布是一天份",
+      "en": "This time urinate 1 day's worth"
+    },
+    {
+      "id": 40,
+      "start": 177.63,
+      "end": 181.17,
+      "ts": "02:57.630 -> 03:01.170",
+      "jp": "おしっこを取って",
+      "jp_html": "おしっこを<ruby>取っ<rt>とっ</rt></ruby>て",
+      "zh": "尿走开",
+      "en": "Take care of the bathroom needs."
+    },
+    {
+      "id": 41,
+      "start": 181.17,
+      "end": 184.27,
+      "ts": "03:01.170 -> 03:04.270",
+      "jp": "うんちとおしっこを持っていきます",
+      "jp_html": "うんちとおしっこを<ruby>持っ<rt>もっ</rt></ruby>ていきます",
+      "zh": "我会带💩和pees去",
+      "en": "I will bring the feces and urine."
+    },
+    {
+      "id": 42,
+      "start": 184.27,
+      "end": 186.09,
+      "ts": "03:04.270 -> 03:06.090",
+      "jp": "ちょっと不思議ですよね",
+      "jp_html": "ちょっと<ruby>不思議<rt>ふしぎ</rt></ruby>ですよね",
+      "zh": "这有点奇怪吧",
+      "en": "Isn't it a bit mysterious, huh?"
+    },
+    {
+      "id": 43,
+      "start": 186.09,
+      "end": 189.85,
+      "ts": "03:06.090 -> 03:09.850",
+      "jp": "カバンの中にうんちとおしっこを入れて",
+      "jp_html": "カバンの<ruby>中に<rt>なかに</rt></ruby>うんちとおしっこを<ruby>入れ<rt>いれ</rt></ruby>て",
+      "zh": "把屎尿放进包里",
+      "en": "Put feces and urine in the bag."
+    },
+    {
+      "id": 44,
+      "start": 189.85,
+      "end": 193.13,
+      "ts": "03:09.850 -> 03:13.130",
+      "jp": "あとは紙にですね",
+      "jp_html": "あとは<ruby>紙<rt>かみ</rt></ruby>にですね",
+      "zh": "然后就在纸上吧",
+      "en": "The rest, I'll write on paper."
+    },
+    {
+      "id": 45,
+      "start": 193.13,
+      "end": 197.55,
+      "ts": "03:13.130 -> 03:17.550",
+      "jp": "紙にいろいろ名前とかちょっと書いていくんですね",
+      "jp_html": "<ruby>紙<rt>かみ</rt></ruby>にいろいろ<ruby>名前<rt>なまえ</rt></ruby>とかちょっと<ruby>書い<rt>かい</rt></ruby>ていくんですね",
+      "zh": "你在纸上写些名字什么的对吧",
+      "en": "You'll write various names and a bit on the paper, right?"
+    },
+    {
+      "id": 46,
+      "start": 197.55,
+      "end": 199.09,
+      "ts": "03:17.550 -> 03:19.090",
+      "jp": "持っていきます",
+      "jp_html": "<ruby>持っ<rt>もっ</rt></ruby>ていきます",
+      "zh": "我带走了",
+      "en": "I will take it with me."
+    },
+    {
+      "id": 47,
+      "start": 199.09,
+      "end": 203.87,
+      "ts": "03:19.090 -> 03:23.870",
+      "jp": "そして僕は朝でしたね",
+      "jp_html": "そして<ruby>僕は<rt>ぼくは</rt></ruby><ruby>朝<rt>あさ</rt></ruby>でしたね",
+      "zh": "然后早上好呢",
+      "en": "And I was in the morning."
+    },
+    {
+      "id": 48,
+      "start": 203.87,
+      "end": 207.87,
+      "ts": "03:23.870 -> 03:27.870",
+      "jp": "朝行ってチェックをします",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby><ruby>行って<rt>いって</rt></ruby>チェックをします",
+      "zh": "早上我去检查一下",
+      "en": "I will go in the morning and check it."
+    },
+    {
+      "id": 49,
+      "start": 207.87,
+      "end": 213.63,
+      "ts": "03:27.870 -> 03:33.630",
+      "jp": "何をするかというともちろんうんちとおしっこを渡してお願いします",
+      "jp_html": "<ruby>何を<rt>なにを</rt></ruby>するかというともちろんうんちとおしっこを<ruby>渡し<rt>わたし</rt></ruby>てお<ruby>願い<rt>ねがい</rt></ruby>します",
+      "zh": "做什么当然当然是拉屎和尿尿请便",
+      "en": "What to do, of course I'll offer up my poop and pee please."
+    },
+    {
+      "id": 50,
+      "start": 213.63,
+      "end": 220.27,
+      "ts": "03:33.630 -> 03:40.270",
+      "jp": "そしてその後一番最初はお医者さん",
+      "jp_html": "そしてその<ruby>後<rt>のち</rt></ruby><ruby>一番最初<rt>いちばんさいしょ</rt></ruby>はお<ruby>医者<rt>いしゃ</rt></ruby>さん",
+      "zh": "然后首先最开始是医生",
+      "en": "And then right after that first was the doctor."
+    },
+    {
+      "id": 51,
+      "start": 220.27,
+      "end": 221.43,
+      "ts": "03:40.270 -> 03:41.430",
+      "jp": "ドクターですね",
+      "jp_html": "ドクターですね",
+      "zh": "医生呢",
+      "en": "Doctor, right?"
+    },
+    {
+      "id": 52,
+      "start": 221.43,
+      "end": 223.91,
+      "ts": "03:41.430 -> 03:43.910",
+      "jp": "お医者さんとちょっと話をします",
+      "jp_html": "お<ruby>医者<rt>いしゃ</rt></ruby>さんとちょっと<ruby>話<rt>はなし</rt></ruby>をします",
+      "zh": "和医生聊一会儿",
+      "en": "I will have a little talk with the doctor."
+    },
+    {
+      "id": 53,
+      "start": 223.91,
+      "end": 226.51,
+      "ts": "03:43.910 -> 03:46.510",
+      "jp": "元気ですか?",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか?",
+      "zh": "你还好吗？",
+      "en": "Are you okay?"
+    },
+    {
+      "id": 54,
+      "start": 228.29,
+      "end": 230.95,
+      "ts": "03:48.290 -> 03:50.950",
+      "jp": "何か気になることはないですか?",
+      "jp_html": "<ruby>何か<rt>なにか</rt></ruby><ruby>気に<rt>きに</rt></ruby>なることはないですか?",
+      "zh": "你没什么担心的事情吗？",
+      "en": "Is there anything you're concerned about?"
+    },
+    {
+      "id": 55,
+      "start": 232.07,
+      "end": 235.79,
+      "ts": "03:52.070 -> 03:55.790",
+      "jp": "なんかお腹が痛いとか頭が痛いとかないですか?",
+      "jp_html": "なんかお<ruby>腹<rt>はら</rt></ruby>が<ruby>痛い<rt>いたい</rt></ruby>とか<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛い<rt>いたい</rt></ruby>とかないですか?",
+      "zh": "您没事吧？肚子疼还是头疼的？",
+      "en": "Don't you have any stomach pain or headache?"
+    },
+    {
+      "id": 56,
+      "start": 237.05,
+      "end": 239.99,
+      "ts": "03:57.050 -> 03:59.990",
+      "jp": "いや何もないです元気です",
+      "jp_html": "いや<ruby>何も<rt>なにも</rt></ruby>ないです<ruby>元気<rt>げんき</rt></ruby>です",
+      "zh": "没有啥，我很好。",
+      "en": "No, there's nothing and I'm fine."
+    },
+    {
+      "id": 57,
+      "start": 239.99,
+      "end": 241.19,
+      "ts": "03:59.990 -> 04:01.190",
+      "jp": "よかったですね",
+      "jp_html": "よかったですね",
+      "zh": "真好呢",
+      "en": "It was good, wasn't it?"
+    },
+    {
+      "id": 58,
+      "start": 241.19,
+      "end": 246.99,
+      "ts": "04:01.190 -> 04:06.990",
+      "jp": "なんかこう血圧を測ったり",
+      "jp_html": "なんかこう<ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測っ<rt>はかっ</rt></ruby>たり",
+      "zh": "好像要量血压一样",
+      "en": "Something like measuring blood pressure"
+    },
+    {
+      "id": 59,
+      "start": 246.99,
+      "end": 250.27,
+      "ts": "04:06.990 -> 04:10.270",
+      "jp": "血圧というのはブラッドプレッシャーですね",
+      "jp_html": "<ruby>血圧<rt>けつあつ</rt></ruby>というのはブラッドプレッシャーですね",
+      "zh": "血压就是血液压力。",
+      "en": "Blood pressure is brad presshur, right?"
+    },
+    {
+      "id": 60,
+      "start": 250.27,
+      "end": 252.97,
+      "ts": "04:10.270 -> 04:12.970",
+      "jp": "血圧を測ったり",
+      "jp_html": "<ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測っ<rt>はかっ</rt></ruby>たり",
+      "zh": "测量血压或",
+      "en": "To measure blood pressure"
+    },
+    {
+      "id": 61,
+      "start": 252.97,
+      "end": 255.21,
+      "ts": "04:12.970 -> 04:15.210",
+      "jp": "あと何かな",
+      "jp_html": "あと<ruby>何か<rt>なにか</rt></ruby>な",
+      "zh": "还有什么呢？",
+      "en": "What else is there?"
+    },
+    {
+      "id": 62,
+      "start": 255.21,
+      "end": 256.27,
+      "ts": "04:15.210 -> 04:16.270",
+      "jp": "なんか",
+      "jp_html": "なんか",
+      "zh": "什么玩意儿",
+      "en": "Something"
+    },
+    {
+      "id": 63,
+      "start": 256.27,
+      "end": 259.87,
+      "ts": "04:16.270 -> 04:19.870",
+      "jp": "お腹をちょっとチェックしたり",
+      "jp_html": "お<ruby>腹<rt>はら</rt></ruby>をちょっとチェックしたり",
+      "zh": "稍微检查一下肚子或腹部",
+      "en": "I checked my stomach slightly or I gave my tummy a little check."
+    },
+    {
+      "id": 64,
+      "start": 259.87,
+      "end": 261.85,
+      "ts": "04:19.870 -> 04:21.850",
+      "jp": "お腹をもみもみ",
+      "jp_html": "お<ruby>腹<rt>はら</rt></ruby>をもみもみ",
+      "zh": "揉揉肚子",
+      "en": "Stomach massage"
+    },
+    {
+      "id": 65,
+      "start": 261.85,
+      "end": 264.71,
+      "ts": "04:21.850 -> 04:24.710",
+      "jp": "お腹をちょっとマッサージして",
+      "jp_html": "お<ruby>腹<rt>はら</rt></ruby>をちょっとマッサージして",
+      "zh": "轻轻按摩腹部",
+      "en": "Gently massage your abdomen."
+    },
+    {
+      "id": 66,
+      "start": 264.71,
+      "end": 267.97,
+      "ts": "04:24.710 -> 04:27.970",
+      "jp": "はい大丈夫ですねみたいな",
+      "jp_html": "はい<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですねみたいな",
+      "zh": "好的，没问题吧？",
+      "en": "Is everything okay, like that?"
+    },
+    {
+      "id": 67,
+      "start": 267.97,
+      "end": 271.25,
+      "ts": "04:27.970 -> 04:31.250",
+      "jp": "その後レントゲンを取りましたね",
+      "jp_html": "その<ruby>後<rt>のち</rt></ruby>レントゲンを<ruby>取り<rt>とり</rt></ruby>ましたね",
+      "zh": "然后你们拍了X光片吧",
+      "en": "Then we took an X-ray, right?"
+    },
+    {
+      "id": 68,
+      "start": 271.25,
+      "end": 272.09,
+      "ts": "04:31.250 -> 04:32.090",
+      "jp": "レントゲン",
+      "jp_html": "レントゲン",
+      "zh": "X光",
+      "en": "X-ray"
+    },
+    {
+      "id": 69,
+      "start": 272.09,
+      "end": 273.05,
+      "ts": "04:32.090 -> 04:33.050",
+      "jp": "X-rayですね",
+      "jp_html": "X-rayですね",
+      "zh": "X光吧",
+      "en": "It's an X-ray, right?"
+    },
+    {
+      "id": 70,
+      "start": 273.05,
+      "end": 274.17,
+      "ts": "04:33.050 -> 04:34.170",
+      "jp": "レントゲン",
+      "jp_html": "レントゲン",
+      "zh": "X光",
+      "en": "X-ray"
+    },
+    {
+      "id": 71,
+      "start": 274.17,
+      "end": 275.97,
+      "ts": "04:34.170 -> 04:35.970",
+      "jp": "レントゲンを取って",
+      "jp_html": "レントゲンを<ruby>取っ<rt>とっ</rt></ruby>て",
+      "zh": "拍X光片",
+      "en": "Take an X-ray"
+    },
+    {
+      "id": 72,
+      "start": 275.97,
+      "end": 282.61,
+      "ts": "04:35.970 -> 04:42.610",
+      "jp": "あとはこれですね肺ですね肺のチェックをしました",
+      "jp_html": "あとはこれですね<ruby>肺<rt>はい</rt></ruby>ですね<ruby>肺<rt>はい</rt></ruby>のチェックをしました",
+      "zh": "接下来是肺，我已经检查了肺部。",
+      "en": "That's it for the lungs. I checked the lungs."
+    },
+    {
+      "id": 73,
+      "start": 282.61,
+      "end": 290.89,
+      "ts": "04:42.610 -> 04:50.890",
+      "jp": "肺というのは呼吸をするとき息をするときに使う場所ですね",
+      "jp_html": "<ruby>肺<rt>はい</rt></ruby>というのは<ruby>呼吸<rt>こきゅう</rt></ruby>をするとき<ruby>息<rt>いき</rt></ruby>をするときに<ruby>使う<rt>つかう</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>ですね",
+      "zh": "肺是我们在呼吸时使用的地方，用于吸入空气。",
+      "en": "The lungs are the place where you use to breathe when you inhale and exhale."
+    },
+    {
+      "id": 74,
+      "start": 290.89,
+      "end": 291.85,
+      "ts": "04:50.890 -> 04:51.850",
+      "jp": "2つある",
+      "jp_html": "2つある",
+      "zh": "有两个",
+      "en": "There are 2."
+    },
+    {
+      "id": 75,
+      "start": 291.85,
+      "end": 296.35,
+      "ts": "04:51.850 -> 04:56.350",
+      "jp": "例えばタバコを吸う人とかは気をつけた方がいい",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby>タバコを<ruby>吸う<rt>すう</rt></ruby><ruby>人<rt>にん</rt></ruby>とかは<ruby>気を<rt>きを</rt></ruby>つけた<ruby>方が<rt>ほうが</rt></ruby>いい",
+      "zh": "比如吸烟的人就应该注意点",
+      "en": "For example, people who smoke should be more careful."
+    },
+    {
+      "id": 76,
+      "start": 296.35,
+      "end": 300.95,
+      "ts": "04:56.350 -> 05:00.950",
+      "jp": "僕は今はタバコを吸わないから多分大丈夫です",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>今<rt>いま</rt></ruby>はタバコを<ruby>吸わ<rt>すわ</rt></ruby>ないから<ruby>多分大丈夫<rt>たぶんだいじょうぶ</rt></ruby>です",
+      "zh": "我现在不吸烟所以应该没问题",
+      "en": "I don't smoke now so I think I'm probably okay."
+    },
+    {
+      "id": 77,
+      "start": 300.95,
+      "end": 303.41,
+      "ts": "05:00.950 -> 05:03.410",
+      "jp": "肺ですね肺のチェック",
+      "jp_html": "<ruby>肺<rt>はい</rt></ruby>ですね<ruby>肺<rt>はい</rt></ruby>のチェック",
+      "zh": "肺呢，检查肺",
+      "en": "Lungs, check on the lungs."
+    },
+    {
+      "id": 78,
+      "start": 303.41,
+      "end": 309.89,
+      "ts": "05:03.410 -> 05:09.890",
+      "jp": "そして身長体重を測ります",
+      "jp_html": "そして<ruby>身長体重<rt>しんちょうたいじゅう</rt></ruby>を<ruby>測り<rt>はかり</rt></ruby>ます",
+      "zh": "然后测量身高和体重",
+      "en": "And we measure their height and weight."
+    },
+    {
+      "id": 79,
+      "start": 309.89,
+      "end": 315.31,
+      "ts": "05:09.890 -> 05:15.310",
+      "jp": "身長は179センチだったな",
+      "jp_html": "<ruby>身長<rt>しんちょう</rt></ruby>は179センチだったな",
+      "zh": "身高是179厘米呢",
+      "en": "He was 179 centimeters tall."
+    },
+    {
+      "id": 80,
+      "start": 315.31,
+      "end": 317.69,
+      "ts": "05:15.310 -> 05:17.690",
+      "jp": "ほとんど毎年同じ",
+      "jp_html": "ほとんど<ruby>毎年<rt>まいとし</rt></ruby><ruby>同じ<rt>おなじ</rt></ruby>",
+      "zh": "几乎每年一样",
+      "en": "Almost every year the same"
+    },
+    {
+      "id": 81,
+      "start": 317.69,
+      "end": 322.27,
+      "ts": "05:17.690 -> 05:22.270",
+      "jp": "体重は65キロぐらいだったかな",
+      "jp_html": "<ruby>体重<rt>たいじゅう</rt></ruby>は65キロぐらいだったかな",
+      "zh": "体重大概是65公斤吧",
+      "en": "I was about 65 kilograms."
+    },
+    {
+      "id": 82,
+      "start": 322.27,
+      "end": 324.47,
+      "ts": "05:22.270 -> 05:24.470",
+      "jp": "ほとんど毎年",
+      "jp_html": "ほとんど<ruby>毎年<rt>まいとし</rt></ruby>",
+      "zh": "几乎每年",
+      "en": "Almost every year"
+    },
+    {
+      "id": 83,
+      "start": 324.47,
+      "end": 327.09,
+      "ts": "05:24.470 -> 05:27.090",
+      "jp": "少し太ったかな",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby><ruby>太っ<rt>ふとっ</rt></ruby>たかな",
+      "zh": "有点胖了吧",
+      "en": "Maybe a little overweight?"
+    },
+    {
+      "id": 84,
+      "start": 327.09,
+      "end": 329.41,
+      "ts": "05:27.090 -> 05:29.410",
+      "jp": "普通ですよね",
+      "jp_html": "<ruby>普通<rt>ふつう</rt></ruby>ですよね",
+      "zh": "普通啊",
+      "en": "Isn't that ordinary?"
+    },
+    {
+      "id": 85,
+      "start": 329.41,
+      "end": 331.47,
+      "ts": "05:29.410 -> 05:31.470",
+      "jp": "少し痩せてるぐらいか",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby><ruby>痩せ<rt>やせ</rt></ruby>てるぐらいか",
+      "zh": "瘦了一点左右",
+      "en": "You've lost a little weight, haven't you?"
+    },
+    {
+      "id": 86,
+      "start": 331.47,
+      "end": 333.39,
+      "ts": "05:31.470 -> 05:33.390",
+      "jp": "179センチ",
+      "jp_html": "179センチ",
+      "zh": "179厘米",
+      "en": "179 centimeters"
+    },
+    {
+      "id": 87,
+      "start": 333.39,
+      "end": 334.57,
+      "ts": "05:33.390 -> 05:34.570",
+      "jp": "65キロ",
+      "jp_html": "65キロ",
+      "zh": "65公斤",
+      "en": "65 kilograms"
+    },
+    {
+      "id": 88,
+      "start": 334.57,
+      "end": 336.93,
+      "ts": "05:34.570 -> 05:36.930",
+      "jp": "そして",
+      "jp_html": "そして",
+      "zh": "然后",
+      "en": "And"
+    },
+    {
+      "id": 89,
+      "start": 336.93,
+      "end": 338.07,
+      "ts": "05:36.930 -> 05:38.070",
+      "jp": "それで",
+      "jp_html": "それで",
+      "zh": "那么",
+      "en": "Then"
+    },
+    {
+      "id": 90,
+      "start": 338.07,
+      "end": 341.03,
+      "ts": "05:38.070 -> 05:41.030",
+      "jp": "一番嫌なことですね",
+      "jp_html": "<ruby>一番嫌<rt>いちばんいや</rt></ruby>なことですね",
+      "zh": "真是最让人讨厌的事情了。",
+      "en": "The most hated thing, I suppose."
+    },
+    {
+      "id": 91,
+      "start": 341.03,
+      "end": 342.57,
+      "ts": "05:41.030 -> 05:42.570",
+      "jp": "最後に一番嫌なこと",
+      "jp_html": "<ruby>最後<rt>さいご</rt></ruby>に<ruby>一番嫌<rt>いちばんいや</rt></ruby>なこと",
+      "zh": "最后最讨厌的事情",
+      "en": "Last thing most unpleasant"
+    },
+    {
+      "id": 92,
+      "start": 342.57,
+      "end": 345.11,
+      "ts": "05:42.570 -> 05:45.110",
+      "jp": "血液検査ですね",
+      "jp_html": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>ですね",
+      "zh": "血液检查呢",
+      "en": "Blood test, I see."
+    },
+    {
+      "id": 93,
+      "start": 345.11,
+      "end": 346.55,
+      "ts": "05:45.110 -> 05:46.550",
+      "jp": "血液検査",
+      "jp_html": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>",
+      "zh": "血液检查",
+      "en": "Blood test"
+    },
+    {
+      "id": 94,
+      "start": 346.55,
+      "end": 349.57,
+      "ts": "05:46.550 -> 05:49.570",
+      "jp": "血液というのは血ですね",
+      "jp_html": "<ruby>血液<rt>けつえき</rt></ruby>というのは<ruby>血<rt>ち</rt></ruby>ですね",
+      "zh": "血液就是血。",
+      "en": "Blood is blood, right?"
+    },
+    {
+      "id": 95,
+      "start": 349.57,
+      "end": 351.57,
+      "ts": "05:49.570 -> 05:51.570",
+      "jp": "血を取ります",
+      "jp_html": "<ruby>血<rt>ち</rt></ruby>を<ruby>取り<rt>とり</rt></ruby>ます",
+      "zh": "取血",
+      "en": "We take the blood."
+    },
+    {
+      "id": 96,
+      "start": 351.57,
+      "end": 353.51,
+      "ts": "05:51.570 -> 05:53.510",
+      "jp": "もういろいろ",
+      "jp_html": "もういろいろ",
+      "zh": "已经很多了",
+      "en": "Already various things"
+    },
+    {
+      "id": 97,
+      "start": 353.51,
+      "end": 355.87,
+      "ts": "05:53.510 -> 05:55.870",
+      "jp": "取られましたね今日はね",
+      "jp_html": "<ruby>取ら<rt>とら</rt></ruby>れましたね<ruby>今日は<rt>こんにちは</rt></ruby>ね",
+      "zh": "被取走了吧今天呢",
+      "en": "It seems they took it today, huh?"
+    },
+    {
+      "id": 98,
+      "start": 355.87,
+      "end": 356.75,
+      "ts": "05:55.870 -> 05:56.750",
+      "jp": "うんち",
+      "jp_html": "うんち",
+      "zh": "屎",
+      "en": "poop"
+    },
+    {
+      "id": 99,
+      "start": 356.75,
+      "end": 359.15,
+      "ts": "05:56.750 -> 05:59.150",
+      "jp": "おしっこそして血",
+      "jp_html": "おしっこそして<ruby>血<rt>ち</rt></ruby>",
+      "zh": "尿然后是血",
+      "en": "urine and blood"
+    },
+    {
+      "id": 100,
+      "start": 359.15,
+      "end": 363.09,
+      "ts": "05:59.150 -> 06:03.090",
+      "jp": "僕のとても大事なものたちが",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>のとても<ruby>大事<rt>だいじ</rt></ruby>なものたちが",
+      "zh": "我非常珍视的东西们",
+      "en": "My very important things."
+    },
+    {
+      "id": 101,
+      "start": 363.09,
+      "end": 365.77,
+      "ts": "06:03.090 -> 06:05.770",
+      "jp": "チェックされます",
+      "jp_html": "チェックされます",
+      "zh": "会被检查",
+      "en": "It will be checked."
+    },
+    {
+      "id": 102,
+      "start": 365.77,
+      "end": 367.29,
+      "ts": "06:05.770 -> 06:07.290",
+      "jp": "血ですね",
+      "jp_html": "<ruby>血<rt>ち</rt></ruby>ですね",
+      "zh": "血啊",
+      "en": "Blood."
+    },
+    {
+      "id": 103,
+      "start": 367.29,
+      "end": 371.03,
+      "ts": "06:07.290 -> 06:11.030",
+      "jp": "血を取るときに注射をしますね",
+      "jp_html": "<ruby>血<rt>ち</rt></ruby>を<ruby>取る<rt>とる</rt></ruby>ときに<ruby>注射<rt>ちゅうしゃ</rt></ruby>をしますね",
+      "zh": "抽血的时候会用针吧",
+      "en": "They use a needle when drawing blood, right?"
+    },
+    {
+      "id": 104,
+      "start": 371.03,
+      "end": 372.53,
+      "ts": "06:11.030 -> 06:12.530",
+      "jp": "注射をして",
+      "jp_html": "<ruby>注射<rt>ちゅうしゃ</rt></ruby>をして",
+      "zh": "注射给药",
+      "en": "To inject"
+    },
+    {
+      "id": 105,
+      "start": 372.53,
+      "end": 375.59,
+      "ts": "06:12.530 -> 06:15.590",
+      "jp": "はいちょっと手を出してください",
+      "jp_html": "はいちょっと<ruby>手<rt>て</rt></ruby>を<ruby>出し<rt>だし</rt></ruby>てください",
+      "zh": "请稍微伸出您的手",
+      "en": "Please slightly extend your hand."
+    },
+    {
+      "id": 106,
+      "start": 375.59,
+      "end": 377.13,
+      "ts": "06:15.590 -> 06:17.130",
+      "jp": "腕を出してください",
+      "jp_html": "<ruby>腕<rt>うで</rt></ruby>を<ruby>出し<rt>だし</rt></ruby>てください",
+      "zh": "请伸出手腕",
+      "en": "Please extend your arm."
+    },
+    {
+      "id": 107,
+      "start": 377.13,
+      "end": 379.67,
+      "ts": "06:17.130 -> 06:19.670",
+      "jp": "ちょっと痛いですよみたいな",
+      "jp_html": "ちょっと<ruby>痛い<rt>いたい</rt></ruby>ですよみたいな",
+      "zh": "有点疼哦",
+      "en": "It's a bit painful, you know."
+    },
+    {
+      "id": 108,
+      "start": 379.67,
+      "end": 381.27,
+      "ts": "06:19.670 -> 06:21.270",
+      "jp": "チクッとしますよ",
+      "jp_html": "チクッとしますよ",
+      "zh": "刺痛呢",
+      "en": "It gives me a little shock."
+    },
+    {
+      "id": 109,
+      "start": 381.27,
+      "end": 384.29,
+      "ts": "06:21.270 -> 06:24.290",
+      "jp": "僕は見たくない",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>見た<rt>みた</rt></ruby>くない",
+      "zh": "我不愿意看",
+      "en": "I don't want to see it."
+    },
+    {
+      "id": 110,
+      "start": 384.29,
+      "end": 386.25,
+      "ts": "06:24.290 -> 06:26.250",
+      "jp": "見たくない",
+      "jp_html": "<ruby>見た<rt>みた</rt></ruby>くない",
+      "zh": "不想看",
+      "en": "Don't want to see"
+    },
+    {
+      "id": 111,
+      "start": 386.25,
+      "end": 389.25,
+      "ts": "06:26.250 -> 06:29.250",
+      "jp": "そしてはい終わりです",
+      "jp_html": "そしてはい<ruby>終わり<rt>おわり</rt></ruby>です",
+      "zh": "然后好的结束啦",
+      "en": "And that's the end."
+    },
+    {
+      "id": 112,
+      "start": 389.25,
+      "end": 390.49,
+      "ts": "06:29.250 -> 06:30.490",
+      "jp": "あーよかったよかった",
+      "jp_html": "あーよかったよかった",
+      "zh": "啊好险好险",
+      "en": "Ah, good good"
+    },
+    {
+      "id": 113,
+      "start": 390.49,
+      "end": 395.07,
+      "ts": "06:30.490 -> 06:35.070",
+      "jp": "そしてその後帰りますね",
+      "jp_html": "そしてその<ruby>後<rt>のち</rt></ruby><ruby>帰り<rt>かえり</rt></ruby>ますね",
+      "zh": "然后之后我就回来了。",
+      "en": "And then I'll return, right?"
+    },
+    {
+      "id": 114,
+      "start": 395.07,
+      "end": 398.85,
+      "ts": "06:35.070 -> 06:38.850",
+      "jp": "結果は1ヶ月ぐらい後ですね",
+      "jp_html": "<ruby>結果<rt>けっか</rt></ruby>は1ヶ<ruby>月<rt>がつ</rt></ruby>ぐらい<ruby>後で<rt>あとで</rt></ruby>すね",
+      "zh": "结果大约一个月后出来",
+      "en": "The results will be around one month later."
+    },
+    {
+      "id": 115,
+      "start": 398.85,
+      "end": 401.29,
+      "ts": "06:38.850 -> 06:41.290",
+      "jp": "1ヶ月後に来てくださいと",
+      "jp_html": "1ヶ<ruby>月後<rt>げつご</rt></ruby>に<ruby>来て<rt>きて</rt></ruby>くださいと",
+      "zh": "请一个月后过来。",
+      "en": "Please come 1 month later."
+    },
+    {
+      "id": 116,
+      "start": 401.29,
+      "end": 403.93,
+      "ts": "06:41.290 -> 06:43.930",
+      "jp": "まあ多分大丈夫かな",
+      "jp_html": "まあ<ruby>多分大丈夫<rt>たぶんだいじょうぶ</rt></ruby>かな",
+      "zh": "大概应该没问题吧",
+      "en": "I guess it'll be okay probably."
+    },
+    {
+      "id": 117,
+      "start": 403.93,
+      "end": 408.35,
+      "ts": "06:43.930 -> 06:48.350",
+      "jp": "えーだけどあのその後ね",
+      "jp_html": "えーだけどあのその<ruby>後ね<rt>のちね</rt></ruby>",
+      "zh": "但是之后呢",
+      "en": "Well, but after that..."
+    },
+    {
+      "id": 118,
+      "start": 408.35,
+      "end": 412.03,
+      "ts": "06:48.350 -> 06:52.030",
+      "jp": "まあ病院の後めちゃめちゃお腹が空いてますね",
+      "jp_html": "まあ<ruby>病院<rt>びょういん</rt></ruby>の<ruby>後<rt>のち</rt></ruby>めちゃめちゃお<ruby>腹<rt>はら</rt></ruby>が<ruby>空い<rt>あい</rt></ruby>てますね",
+      "zh": "医院之后肚子饿得要命呢",
+      "en": "Well, after the hospital, I'm really starving."
+    },
+    {
+      "id": 119,
+      "start": 412.03,
+      "end": 414.43,
+      "ts": "06:52.030 -> 06:54.430",
+      "jp": "なぜかというと",
+      "jp_html": "なぜかというと",
+      "zh": "因为这样",
+      "en": "Because of some reason"
+    },
+    {
+      "id": 120,
+      "start": 414.43,
+      "end": 417.71,
+      "ts": "06:54.430 -> 06:57.710",
+      "jp": "まあ朝ごはんを食べてはいけなかったので",
+      "jp_html": "まあ<ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食べて<rt>たべて</rt></ruby>はいけなかったので",
+      "zh": "反正早餐不应该吃",
+      "en": "Well, I shouldn't have eaten breakfast anyway."
+    },
+    {
+      "id": 121,
+      "start": 417.71,
+      "end": 421.57,
+      "ts": "06:57.710 -> 07:01.570",
+      "jp": "朝ごはんを食べずに行きました",
+      "jp_html": "<ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食べ<rt>たべ</rt></ruby>ずに<ruby>行き<rt>いき</rt></ruby>ました",
+      "zh": "早餐没吃就来了。",
+      "en": "I went without eating breakfast."
+    },
+    {
+      "id": 122,
+      "start": 421.57,
+      "end": 422.67,
+      "ts": "07:01.570 -> 07:02.670",
+      "jp": "病院に行きました",
+      "jp_html": "<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行き<rt>いき</rt></ruby>ました",
+      "zh": "我去医院了",
+      "en": "I went to the hospital."
+    },
+    {
+      "id": 123,
+      "start": 422.67,
+      "end": 424.53,
+      "ts": "07:02.670 -> 07:04.530",
+      "jp": "だからお腹が空きました",
+      "jp_html": "だからお<ruby>腹<rt>はら</rt></ruby>が<ruby>空き<rt>あき</rt></ruby>ました",
+      "zh": "所以肚子饿了",
+      "en": "So I got hungry."
+    },
+    {
+      "id": 124,
+      "start": 424.53,
+      "end": 427.55,
+      "ts": "07:04.530 -> 07:07.550",
+      "jp": "僕は家に帰って",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>家<rt>いえ</rt></ruby>に<ruby>帰っ<rt>かえっ</rt></ruby>て",
+      "zh": "我回家了",
+      "en": "I went home."
+    },
+    {
+      "id": 125,
+      "start": 427.55,
+      "end": 429.97,
+      "ts": "07:07.550 -> 07:09.970",
+      "jp": "ラーメンを作って食べました",
+      "jp_html": "ラーメンを<ruby>作っ<rt>つくっ</rt></ruby>て<ruby>食べ<rt>たべ</rt></ruby>ました",
+      "zh": "我做了拉面来吃",
+      "en": "I made some ramen and ate it."
+    },
+    {
+      "id": 126,
+      "start": 429.97,
+      "end": 432.03,
+      "ts": "07:09.970 -> 07:12.030",
+      "jp": "朝から",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby>から",
+      "zh": "从早到晚",
+      "en": "From morning"
+    },
+    {
+      "id": 127,
+      "start": 432.03,
+      "end": 434.15,
+      "ts": "07:12.030 -> 07:14.150",
+      "jp": "朝ラーメン",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby>ラーメン",
+      "zh": "早饭面条",
+      "en": "Morning ramen"
+    },
+    {
+      "id": 128,
+      "start": 434.15,
+      "end": 436.73,
+      "ts": "07:14.150 -> 07:16.730",
+      "jp": "美味しかったですね",
+      "jp_html": "<ruby>美味しか<rt>おいしか</rt></ruby>ったですね",
+      "zh": "真好吃呢",
+      "en": "It was delicious, wasn't it?"
+    },
+    {
+      "id": 129,
+      "start": 436.73,
+      "end": 439.13,
+      "ts": "07:16.730 -> 07:19.130",
+      "jp": "朝ラーメンは悪くない",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby>ラーメンは<ruby>悪く<rt>わるく</rt></ruby>ない",
+      "zh": "早晨拉面也不坏",
+      "en": "Mornings with ramen aren't bad."
+    },
+    {
+      "id": 130,
+      "start": 439.13,
+      "end": 441.45,
+      "ts": "07:19.130 -> 07:21.450",
+      "jp": "皆さんはどうですか",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>はどうですか",
+      "zh": "您怎么样？",
+      "en": "How about you all?"
+    },
+    {
+      "id": 131,
+      "start": 441.45,
+      "end": 444.35,
+      "ts": "07:21.450 -> 07:24.350",
+      "jp": "血液検査好きですか",
+      "jp_html": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby><ruby>好き<rt>すき</rt></ruby>ですか",
+      "zh": "您喜欢血液检查吗？",
+      "en": "Do you like blood tests?"
+    },
+    {
+      "id": 132,
+      "start": 444.35,
+      "end": 446.89,
+      "ts": "07:24.350 -> 07:26.890",
+      "jp": "健康診断好きですか",
+      "jp_html": "<ruby>健康診断<rt>けんこうしんだん</rt></ruby><ruby>好き<rt>すき</rt></ruby>ですか",
+      "zh": "您喜欢健康检查吗？",
+      "en": "Do you like health check-ups?"
+    },
+    {
+      "id": 133,
+      "start": 446.89,
+      "end": 450.55,
+      "ts": "07:26.890 -> 07:30.550",
+      "jp": "まあ好きじゃないと思いますね",
+      "jp_html": "まあ<ruby>好き<rt>すき</rt></ruby>じゃないと<ruby>思い<rt>おもい</rt></ruby>ますね",
+      "zh": "我想你大概不喜欢吧",
+      "en": "I think you don't like it."
+    },
+    {
+      "id": 134,
+      "start": 450.55,
+      "end": 456.41,
+      "ts": "07:30.550 -> 07:36.410",
+      "jp": "だけど大事なことなのでできるだけ行った方がいいと思います",
+      "jp_html": "だけど<ruby>大事<rt>だいじ</rt></ruby>なことなのでできるだけ<ruby>行った<rt>いった</rt></ruby><ruby>方が<rt>ほうが</rt></ruby>いいと<ruby>思い<rt>おもい</rt></ruby>ます",
+      "zh": "但是很重要，所以我认为尽量去一趟比较好",
+      "en": "But it's an important thing, so I think you should try to go if possible."
+    },
+    {
+      "id": 135,
+      "start": 456.41,
+      "end": 461.59,
+      "ts": "07:36.410 -> 07:41.590",
+      "jp": "僕も45歳だからまあ気をつけた方がいいですね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>も45<ruby>歳<rt>とし</rt></ruby>だからまあ<ruby>気を<rt>きを</rt></ruby>つけた<ruby>方が<rt>ほうが</rt></ruby>いいですね",
+      "zh": "我也45岁了，所以还是小心点好呢",
+      "en": "I'm also 45 years old, so maybe I should be more careful."
+    },
+    {
+      "id": 136,
+      "start": 461.59,
+      "end": 465.47,
+      "ts": "07:41.590 -> 07:45.470",
+      "jp": "朝からラーメンとか食べない方がいいですね",
+      "jp_html": "<ruby>朝<rt>あさ</rt></ruby>からラーメンとか<ruby>食べ<rt>たべ</rt></ruby>ない<ruby>方が<rt>ほうが</rt></ruby>いいですね",
+      "zh": "从早上开始就不吃拉面之类的好吧",
+      "en": "It's better not to eat ramen in the morning, huh?"
+    },
+    {
+      "id": 137,
+      "start": 465.47,
+      "end": 469.01,
+      "ts": "07:45.470 -> 07:49.010",
+      "jp": "ちょっとちょっと後悔してますね",
+      "jp_html": "ちょっとちょっと<ruby>後悔<rt>こうかい</rt></ruby>してますね",
+      "zh": "你好像有点后悔呢",
+      "en": "You seem a little regretful, huh?"
+    },
+    {
+      "id": 138,
+      "start": 469.01,
+      "end": 470.13,
+      "ts": "07:49.010 -> 07:50.130",
+      "jp": "ちょっと悪かったかな",
+      "jp_html": "ちょっと<ruby>悪か<rt>わるか</rt></ruby>ったかな",
+      "zh": "maybe a little bad",
+      "en": "Maybe I was a little bad/_wrong."
+    },
+    {
+      "id": 139,
+      "start": 470.13,
+      "end": 474.51,
+      "ts": "07:50.130 -> 07:54.510",
+      "jp": "まあまあたまにはねたまにはいいでしょう",
+      "jp_html": "まあまあたまにはねたまにはいいでしょう",
+      "zh": "偶尔吃点偶尔还是不错的吧",
+      "en": "Well, it's okay to indulge sometimes."
+    },
+    {
+      "id": 140,
+      "start": 474.51,
+      "end": 477.45,
+      "ts": "07:54.510 -> 07:57.450",
+      "jp": "というわけで皆さんも元気で",
+      "jp_html": "というわけで<ruby>皆さん<rt>みなさん</rt></ruby>も<ruby>元気<rt>げんき</rt></ruby>で",
+      "zh": "就这样，大家也要保持健康",
+      "en": "So, everyone also stay healthy and energetic."
+    },
+    {
+      "id": 141,
+      "start": 477.45,
+      "end": 478.67,
+      "ts": "07:57.450 -> 07:58.670",
+      "jp": "それではまたね",
+      "jp_html": "それではまたね",
+      "zh": "那我们下次见",
+      "en": "See you later"
+    }
+  ]
+}
