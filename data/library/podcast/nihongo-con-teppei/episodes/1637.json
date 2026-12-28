@@ -1,0 +1,1414 @@
+{
+  "id": "1637",
+  "title": "#1637「自分をほめることについて！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1637.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1637.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/28/1637%e3%80%8c%e8%87%aa%e5%88%86%e3%82%92%e3%81%bb%e3%82%81%e3%82%8b%e3%81%93%e3%81%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.42,
+      "end": 2.62,
+      "ts": "00:01.420 -> 00:02.620",
+      "jp": "借金",
+      "jp_html": "<ruby>借金<rt>しゃっきん</rt></ruby>",
+      "zh": "借钱",
+      "en": "Debt"
+    },
+    {
+      "id": 1,
+      "start": 2.62,
+      "end": 7.5,
+      "ts": "00:02.620 -> 00:07.500",
+      "jp": "今日は自分を褒めることについて",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒め<rt>ほめ</rt></ruby>ることについて",
+      "zh": "今天关于表扬自己的事情",
+      "en": "Today, about praising oneself."
+    },
+    {
+      "id": 2,
+      "start": 7.5,
+      "end": 10.28,
+      "ts": "00:07.500 -> 00:10.280",
+      "jp": "はい皆さん元気ですか",
+      "jp_html": "はい<ruby>皆さん<rt>みなさん</rt></ruby><ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "大家好，你们好吗？",
+      "en": "Hi everyone, are you all okay?"
+    },
+    {
+      "id": 3,
+      "start": 10.28,
+      "end": 12.44,
+      "ts": "00:10.280 -> 00:12.440",
+      "jp": "日本語コンテッペイの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペイの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "这是日语发音的时间吧",
+      "en": "It's time for Japanese conversation practice."
+    },
+    {
+      "id": 4,
+      "start": 12.44,
+      "end": 17.3,
+      "ts": "00:12.440 -> 00:17.300",
+      "jp": "あの僕は今ジムから戻ってきました",
+      "jp_html": "あの<ruby>僕は<rt>ぼくは</rt></ruby><ruby>今<rt>いま</rt></ruby>ジムから<ruby>戻っ<rt>もどっ</rt></ruby>てきました",
+      "zh": "那个我刚从健身房回来。",
+      "en": "That guy has just returned from the gym."
+    },
+    {
+      "id": 5,
+      "start": 17.3,
+      "end": 19.62,
+      "ts": "00:17.300 -> 00:19.620",
+      "jp": "ジムに行きました",
+      "jp_html": "ジムに<ruby>行き<rt>いき</rt></ruby>ました",
+      "zh": "我去健身房了",
+      "en": "I went to the gym."
+    },
+    {
+      "id": 6,
+      "start": 19.62,
+      "end": 22.28,
+      "ts": "00:19.620 -> 00:22.280",
+      "jp": "すっごいすげーよ",
+      "jp_html": "すっごいすげーよ",
+      "zh": "真是太厉害了",
+      "en": "So cool man"
+    },
+    {
+      "id": 7,
+      "start": 22.28,
+      "end": 25.38,
+      "ts": "00:22.280 -> 00:25.380",
+      "jp": "テッペイ先生素晴らしい",
+      "jp_html": "テッペイ<ruby>先生<rt>せんせい</rt></ruby><ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "田佩伊先生棒极了",
+      "en": "Mr. Teppei is wonderful."
+    },
+    {
+      "id": 8,
+      "start": 25.38,
+      "end": 27.56,
+      "ts": "00:25.380 -> 00:27.560",
+      "jp": "はい言ってください",
+      "jp_html": "はい<ruby>言って<rt>いって</rt></ruby>ください",
+      "zh": "好的，请说。",
+      "en": "Yes, say please."
+    },
+    {
+      "id": 9,
+      "start": 27.56,
+      "end": 29.76,
+      "ts": "00:27.560 -> 00:29.760",
+      "jp": "テッペイ先生すごいよ",
+      "jp_html": "テッペイ<ruby>先生<rt>せんせい</rt></ruby>すごいよ",
+      "zh": "田佩伊先生真厉害",
+      "en": "Teppei sensei is great."
+    },
+    {
+      "id": 10,
+      "start": 29.76,
+      "end": 31.2,
+      "ts": "00:29.760 -> 00:31.200",
+      "jp": "素晴らしい",
+      "jp_html": "<ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "棒极了",
+      "en": "Wonderful"
+    },
+    {
+      "id": 11,
+      "start": 31.2,
+      "end": 38.34,
+      "ts": "00:31.200 -> 00:38.340",
+      "jp": "先生は最高だ頑張った偉い言ってください褒めてください",
+      "jp_html": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だ<ruby>頑張っ<rt>がんばっ</rt></ruby>た<ruby>偉い<rt>えらい</rt></ruby><ruby>言って<rt>いって</rt></ruby>ください<ruby>褒め<rt>ほめ</rt></ruby>てください",
+      "zh": "他说先生真棒加油表扬他",
+      "en": "The teacher is great, you worked hard, say that to me and praise me."
+    },
+    {
+      "id": 12,
+      "start": 38.34,
+      "end": 46.26,
+      "ts": "00:38.340 -> 00:46.260",
+      "jp": "あのめっちゃ寒かったんですね今日そして少し雨が降ってたんですね",
+      "jp_html": "あのめっちゃ<ruby>寒か<rt>さむか</rt></ruby>ったんですね<ruby>今日<rt>きょう</rt></ruby>そして<ruby>少し<rt>すこし</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てたんですね",
+      "zh": "原来今天好冷呢，还下了一点雨呢",
+      "en": "It was really cold today, and it drizzled a little bit too."
+    },
+    {
+      "id": 13,
+      "start": 46.26,
+      "end": 53.62,
+      "ts": "00:46.260 -> 00:53.620",
+      "jp": "まあもちろん強い雨だったら僕は絶対にジムに行かなかった",
+      "jp_html": "まあもちろん<ruby>強い<rt>つよい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>だったら<ruby>僕は<rt>ぼくは</rt></ruby><ruby>絶対<rt>ぜったい</rt></ruby>にジムに<ruby>行か<rt>いか</rt></ruby>なかった",
+      "zh": "当然，如果下雨很厉害，我绝对不去健身房。",
+      "en": "Of course, if it had been a really strong rain, I would have absolutely not gone to the gym."
+    },
+    {
+      "id": 14,
+      "start": 54.12,
+      "end": 61.06,
+      "ts": "00:54.120 -> 01:01.060",
+      "jp": "強い雨が降ってたらもちろんサボったと思うんですねサボった行かなかった",
+      "jp_html": "<ruby>強い<rt>つよい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てたらもちろんサボったと<ruby>思う<rt>おもう</rt></ruby>んですねサボった<ruby>行か<rt>いか</rt></ruby>なかった",
+      "zh": "当然会认为下大雨就旷课了不去学校了",
+      "en": "I think you'd understand if it rained really hard and I skipped going, I skipped going."
+    },
+    {
+      "id": 15,
+      "start": 61.06,
+      "end": 67.0,
+      "ts": "01:01.060 -> 01:07.000",
+      "jp": "だけど少しの雨だったんですね少しですよ",
+      "jp_html": "だけど<ruby>少し<rt>すこし</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>だったんですね<ruby>少し<rt>すこし</rt></ruby>ですよ",
+      "zh": "但只下了一点雨呢只有一点点",
+      "en": "But it was just a little rain, you know? Just a little."
+    },
+    {
+      "id": 16,
+      "start": 67.0,
+      "end": 71.98,
+      "ts": "01:07.000 -> 01:11.980",
+      "jp": "少しだけ本当に霧のような雨",
+      "jp_html": "<ruby>少し<rt>すこし</rt></ruby>だけ<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>霧<rt>きり</rt></ruby>のような<ruby>雨<rt>あめ</rt></ruby>",
+      "zh": "只有一点点真的像雾一样的雨",
+      "en": "Just a little bit of misty rain"
+    },
+    {
+      "id": 17,
+      "start": 71.98,
+      "end": 75.86,
+      "ts": "01:11.980 -> 01:15.860",
+      "jp": "全然強い雨じゃない弱い雨",
+      "jp_html": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>強い<rt>つよい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>じゃない<ruby>弱い<rt>よわい</rt></ruby><ruby>雨<rt>あめ</rt></ruby>",
+      "zh": "完全不是强降雨，而是弱降雨",
+      "en": "It's not a strong rain, just a light rain."
+    },
+    {
+      "id": 18,
+      "start": 75.86,
+      "end": 82.04,
+      "ts": "01:15.860 -> 01:22.040",
+      "jp": "だけど寒くてちょっと雨が降ってて",
+      "jp_html": "だけど<ruby>寒く<rt>さむく</rt></ruby>てちょっと<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てて",
+      "zh": "但是冷得很，还稍微下了点雨",
+      "en": "But it was cold and a little bit of rain was falling."
+    },
+    {
+      "id": 19,
+      "start": 82.04,
+      "end": 84.74,
+      "ts": "01:22.040 -> 01:24.740",
+      "jp": "もうね行きたくなかったんですね",
+      "jp_html": "もうね<ruby>行き<rt>いき</rt></ruby>たくなかったんですね",
+      "zh": "原来你不想去啊",
+      "en": "You didn't really want to go, huh?"
+    },
+    {
+      "id": 20,
+      "start": 84.74,
+      "end": 88.18,
+      "ts": "01:24.740 -> 01:28.180",
+      "jp": "ジムに行きたくないもうサボっちまおうかと",
+      "jp_html": "ジムに<ruby>行き<rt>いき</rt></ruby>たくないもうサボっちまおうかと",
+      "zh": "我想去健身房但想偷懒不去",
+      "en": "I don't want to go to the gym, maybe I'll just skip it."
+    },
+    {
+      "id": 21,
+      "start": 88.18,
+      "end": 92.04,
+      "ts": "01:28.180 -> 01:32.040",
+      "jp": "だけど今日は月曜日で",
+      "jp_html": "だけど<ruby>今日は<rt>こんにちは</rt></ruby><ruby>月曜日<rt>げつようび</rt></ruby>で",
+      "zh": "但是今天是周一",
+      "en": "But today is Monday."
+    },
+    {
+      "id": 22,
+      "start": 92.04,
+      "end": 98.78,
+      "ts": "01:32.040 -> 01:38.780",
+      "jp": "やっぱり月曜日は負けたくないというかね",
+      "jp_html": "やっぱり<ruby>月曜日<rt>げつようび</rt></ruby>は<ruby>負け<rt>まけ</rt></ruby>たくないというかね",
+      "zh": "果然不想在周一输掉吧？",
+      "en": "It's just that I don't want to lose on Mondays."
+    },
+    {
+      "id": 23,
+      "start": 98.78,
+      "end": 102.02,
+      "ts": "01:38.780 -> 01:42.020",
+      "jp": "月曜日にサボったら",
+      "jp_html": "<ruby>月曜日<rt>げつようび</rt></ruby>にサボったら",
+      "zh": "如果星期一偷懒了",
+      "en": "If I slack off on Monday,"
+    },
+    {
+      "id": 24,
+      "start": 102.02,
+      "end": 104.06,
+      "ts": "01:42.020 -> 01:44.060",
+      "jp": "なんかこう1週間が",
+      "jp_html": "なんかこう1<ruby>週間<rt>しゅうかん</rt></ruby>が",
+      "zh": "感觉一个星期就这样过去了",
+      "en": "Something like one week has passed"
+    },
+    {
+      "id": 25,
+      "start": 104.06,
+      "end": 108.48,
+      "ts": "01:44.060 -> 01:48.480",
+      "jp": "1週間が全部こう悪くなるようなね",
+      "jp_html": "1<ruby>週間<rt>しゅうかん</rt></ruby>が<ruby>全部<rt>ぜんぶ</rt></ruby>こう<ruby>悪く<rt>わるく</rt></ruby>なるようなね",
+      "zh": "一周都会变成这样糟糕的吧",
+      "en": "It gets bad like this for an entire week, you know?"
+    },
+    {
+      "id": 26,
+      "start": 108.48,
+      "end": 109.62,
+      "ts": "01:48.480 -> 01:49.620",
+      "jp": "気がするでしょ",
+      "jp_html": "<ruby>気が<rt>きが</rt></ruby>するでしょ",
+      "zh": "你觉得呢",
+      "en": "Don't you think so?"
+    },
+    {
+      "id": 27,
+      "start": 109.62,
+      "end": 112.24,
+      "ts": "01:49.620 -> 01:52.240",
+      "jp": "だから頑張りましたよ",
+      "jp_html": "だから<ruby>頑張り<rt>がんばり</rt></ruby>ましたよ",
+      "zh": "所以我努力了哦",
+      "en": "That's why I worked hard."
+    },
+    {
+      "id": 28,
+      "start": 112.24,
+      "end": 115.04,
+      "ts": "01:52.240 -> 01:55.040",
+      "jp": "俺は負けない逃げない",
+      "jp_html": "<ruby>俺<rt>おれ</rt></ruby>は<ruby>負け<rt>まけ</rt></ruby>ない<ruby>逃げ<rt>にげ</rt></ruby>ない",
+      "zh": "我不输，也不逃。",
+      "en": "I won't give up or run away."
+    },
+    {
+      "id": 29,
+      "start": 115.04,
+      "end": 117.22,
+      "ts": "01:55.040 -> 01:57.220",
+      "jp": "負けないぞ逃げないぞ",
+      "jp_html": "<ruby>負け<rt>まけ</rt></ruby>ないぞ<ruby>逃げ<rt>にげ</rt></ruby>ないぞ",
+      "zh": "不会输，也不会逃。",
+      "en": "I won't lose, I won't run away."
+    },
+    {
+      "id": 30,
+      "start": 117.22,
+      "end": 118.7,
+      "ts": "01:57.220 -> 01:58.700",
+      "jp": "と思って",
+      "jp_html": "と<ruby>思って<rt>おもって</rt></ruby>",
+      "zh": "以为",
+      "en": "thinking"
+    },
+    {
+      "id": 31,
+      "start": 118.7,
+      "end": 120.16,
+      "ts": "01:58.700 -> 02:00.160",
+      "jp": "ジムに行った",
+      "jp_html": "ジムに<ruby>行った<rt>いった</rt></ruby>",
+      "zh": "去了健身房",
+      "en": "I went to the gym."
+    },
+    {
+      "id": 32,
+      "start": 120.16,
+      "end": 123.32,
+      "ts": "02:00.160 -> 02:03.320",
+      "jp": "そして少し運動して",
+      "jp_html": "そして<ruby>少し<rt>すこし</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>して",
+      "zh": "然后稍微运动一下",
+      "en": "And then do some exercise."
+    },
+    {
+      "id": 33,
+      "start": 123.32,
+      "end": 125.52,
+      "ts": "02:03.320 -> 02:05.520",
+      "jp": "まあまあまあ少しね",
+      "jp_html": "まあまあまあ<ruby>少し<rt>すこし</rt></ruby>ね",
+      "zh": "嗯嗯嗯，稍微一下。",
+      "en": "Well, a little bit, you know."
+    },
+    {
+      "id": 34,
+      "start": 125.52,
+      "end": 127.0,
+      "ts": "02:05.520 -> 02:07.000",
+      "jp": "まあたくさんじゃないけど",
+      "jp_html": "まあたくさんじゃないけど",
+      "zh": "毕竟不算多吧",
+      "en": "Well, not many, but..."
+    },
+    {
+      "id": 35,
+      "start": 127.0,
+      "end": 128.92,
+      "ts": "02:07.000 -> 02:08.920",
+      "jp": "運動して",
+      "jp_html": "<ruby>運動<rt>うんどう</rt></ruby>して",
+      "zh": "运动一下",
+      "en": "Exercise"
+    },
+    {
+      "id": 36,
+      "start": 128.92,
+      "end": 131.3,
+      "ts": "02:08.920 -> 02:11.300",
+      "jp": "その帰りに",
+      "jp_html": "その<ruby>帰り<rt>かえり</rt></ruby>に",
+      "zh": "回家时",
+      "en": "On the way back"
+    },
+    {
+      "id": 37,
+      "start": 131.3,
+      "end": 133.16,
+      "ts": "02:11.300 -> 02:13.160",
+      "jp": "スーパーに行って",
+      "jp_html": "スーパーに<ruby>行って<rt>いって</rt></ruby>",
+      "zh": "去超市",
+      "en": "Go to the supermarket."
+    },
+    {
+      "id": 38,
+      "start": 133.16,
+      "end": 135.38,
+      "ts": "02:13.160 -> 02:15.380",
+      "jp": "みかんを",
+      "jp_html": "みかんを",
+      "zh": "橘子",
+      "en": "orange"
+    },
+    {
+      "id": 39,
+      "start": 135.38,
+      "end": 136.76,
+      "ts": "02:15.380 -> 02:16.760",
+      "jp": "たくさん買いましたね",
+      "jp_html": "たくさん<ruby>買い<rt>かい</rt></ruby>ましたね",
+      "zh": "买了很多吧",
+      "en": "You bought a lot, didn't you?"
+    },
+    {
+      "id": 40,
+      "start": 136.76,
+      "end": 138.54,
+      "ts": "02:16.760 -> 02:18.540",
+      "jp": "みかん",
+      "jp_html": "みかん",
+      "zh": "柑橘",
+      "en": "orange"
+    },
+    {
+      "id": 41,
+      "start": 138.54,
+      "end": 141.44,
+      "ts": "02:18.540 -> 02:21.440",
+      "jp": "まあマンダリンオレンジ",
+      "jp_html": "まあマンダリンオレンジ",
+      "zh": "嘛， Mandarin 橙子",
+      "en": "Well, Mandarin orange"
+    },
+    {
+      "id": 42,
+      "start": 141.44,
+      "end": 143.08,
+      "ts": "02:21.440 -> 02:23.080",
+      "jp": "っていうのかなみかんね",
+      "jp_html": "っていうのかなみかんね",
+      "zh": "这是柑橘吗？",
+      "en": "It's a mandarin orange, right?"
+    },
+    {
+      "id": 43,
+      "start": 143.08,
+      "end": 144.66,
+      "ts": "02:23.080 -> 02:24.660",
+      "jp": "みかんたくさん買いました",
+      "jp_html": "みかんたくさん<ruby>買い<rt>かい</rt></ruby>ました",
+      "zh": "买了许多橘子",
+      "en": "I bought lots of oranges."
+    },
+    {
+      "id": 44,
+      "start": 144.66,
+      "end": 146.92,
+      "ts": "02:24.660 -> 02:26.920",
+      "jp": "えーなんでかな",
+      "jp_html": "えーなんでかな",
+      "zh": "嗯，为什么呢",
+      "en": "Why might that be?"
+    },
+    {
+      "id": 45,
+      "start": 146.92,
+      "end": 149.2,
+      "ts": "02:26.920 -> 02:29.200",
+      "jp": "まあ奥さんと子供が",
+      "jp_html": "まあ<ruby>奥さん<rt>おくさん</rt></ruby>と<ruby>子供<rt>こども</rt></ruby>が",
+      "zh": "嗯，夫人和孩子",
+      "en": "Well, my wife and kids"
+    },
+    {
+      "id": 46,
+      "start": 149.2,
+      "end": 150.82,
+      "ts": "02:29.200 -> 02:30.820",
+      "jp": "まあみかんが好きだから",
+      "jp_html": "まあみかんが<ruby>好き<rt>すき</rt></ruby>だから",
+      "zh": "反正我喜欢柑橘",
+      "en": "Well, I like mandarins anyway."
+    },
+    {
+      "id": 47,
+      "start": 150.82,
+      "end": 153.06,
+      "ts": "02:30.820 -> 02:33.060",
+      "jp": "家族のために",
+      "jp_html": "<ruby>家族<rt>かぞく</rt></ruby>のために",
+      "zh": "为了家人",
+      "en": "For my family"
+    },
+    {
+      "id": 48,
+      "start": 153.06,
+      "end": 153.94,
+      "ts": "02:33.060 -> 02:33.940",
+      "jp": "雨の中",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>",
+      "zh": "雨中",
+      "en": "In the rain"
+    },
+    {
+      "id": 49,
+      "start": 153.94,
+      "end": 155.9,
+      "ts": "02:33.940 -> 02:35.900",
+      "jp": "寒いのに",
+      "jp_html": "<ruby>寒い<rt>さむい</rt></ruby>のに",
+      "zh": "冷-UA-然",
+      "en": "It's cold, but"
+    },
+    {
+      "id": 50,
+      "start": 155.9,
+      "end": 158.16,
+      "ts": "02:35.900 -> 02:38.160",
+      "jp": "ジムで疲れてるのに",
+      "jp_html": "ジムで<ruby>疲れ<rt>つかれ</rt></ruby>てるのに",
+      "zh": "健身房里累的",
+      "en": "I'm tired from the gym."
+    },
+    {
+      "id": 51,
+      "start": 158.16,
+      "end": 160.44,
+      "ts": "02:38.160 -> 02:40.440",
+      "jp": "だけど僕はみかんを買いました",
+      "jp_html": "だけど<ruby>僕は<rt>ぼくは</rt></ruby>みかんを<ruby>買い<rt>かい</rt></ruby>ました",
+      "zh": "但是我买了橘子",
+      "en": "But I bought an orange."
+    },
+    {
+      "id": 52,
+      "start": 160.44,
+      "end": 162.5,
+      "ts": "02:40.440 -> 02:42.500",
+      "jp": "たくさん買いました",
+      "jp_html": "たくさん<ruby>買い<rt>かい</rt></ruby>ました",
+      "zh": "买了很多",
+      "en": "I bought a lot."
+    },
+    {
+      "id": 53,
+      "start": 162.5,
+      "end": 164.92,
+      "ts": "02:42.500 -> 02:44.920",
+      "jp": "たぶん",
+      "jp_html": "たぶん",
+      "zh": "大概",
+      "en": "Probably"
+    },
+    {
+      "id": 54,
+      "start": 164.92,
+      "end": 166.74,
+      "ts": "02:44.920 -> 02:46.740",
+      "jp": "2リットル",
+      "jp_html": "2リットル",
+      "zh": "2升",
+      "en": "2 liters"
+    },
+    {
+      "id": 55,
+      "start": 166.74,
+      "end": 168.98,
+      "ts": "02:46.740 -> 02:48.980",
+      "jp": "2リットルって書いてたな",
+      "jp_html": "2リットルって<ruby>書い<rt>かい</rt></ruby>てたな",
+      "zh": "写了2升吧",
+      "en": "I wrote 2 liters"
+    },
+    {
+      "id": 56,
+      "start": 168.98,
+      "end": 170.44,
+      "ts": "02:48.980 -> 02:50.440",
+      "jp": "その箱ですね",
+      "jp_html": "その<ruby>箱<rt>はこ</rt></ruby>ですね",
+      "zh": "那个箱子呢",
+      "en": "That box, right?"
+    },
+    {
+      "id": 57,
+      "start": 170.44,
+      "end": 173.18,
+      "ts": "02:50.440 -> 02:53.180",
+      "jp": "箱に2リットルと書いてた",
+      "jp_html": "<ruby>箱<rt>はこ</rt></ruby>に2リットルと<ruby>書い<rt>かい</rt></ruby>てた",
+      "zh": "箱子上写着2升",
+      "en": "It said \"2 liters\" on the box."
+    },
+    {
+      "id": 58,
+      "start": 175.14,
+      "end": 175.62,
+      "ts": "02:55.140 -> 02:55.620",
+      "jp": "まあ",
+      "jp_html": "まあ",
+      "zh": "嗯嘛",
+      "en": "Well"
+    },
+    {
+      "id": 59,
+      "start": 175.62,
+      "end": 183.36,
+      "ts": "02:55.620 -> 03:03.360",
+      "jp": "3キロぐらい?3.5キロ?3キロぐらいかな?3キロぐらいのみかん。",
+      "jp_html": "3キロぐらい?3.5キロ?3キロぐらいかな?3キロぐらいのみかん。",
+      "zh": "大约3公斤？3.5公斤？应该是大约3公斤。大约3公斤的橙子。",
+      "en": "About 3 kilograms? 3.5 kilograms? About 3 kilograms? About 3 kilograms of oranges."
+    },
+    {
+      "id": 60,
+      "start": 184.48,
+      "end": 191.64,
+      "ts": "03:04.480 -> 03:11.640",
+      "jp": "まああとはパンとか肉とかそういうのも買って重いんですよ。",
+      "jp_html": "まああとはパンとか<ruby>肉<rt>にく</rt></ruby>とかそういうのも<ruby>買っ<rt>かっ</rt></ruby>て<ruby>重い<rt>おもい</rt></ruby>んですよ。",
+      "zh": "买完面包和肉之类的也会很重呢。",
+      "en": "Well, after that, buying things like bread or meat is also heavy."
+    },
+    {
+      "id": 61,
+      "start": 192.48,
+      "end": 195.4,
+      "ts": "03:12.480 -> 03:15.400",
+      "jp": "自転車で行ったけどめっちゃ重い。",
+      "jp_html": "<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>行った<rt>いった</rt></ruby>けどめっちゃ<ruby>重い<rt>おもい</rt></ruby>。",
+      "zh": "骑自行车去的，但是好沉。",
+      "en": "I went by bicycle, but it was really heavy."
+    },
+    {
+      "id": 62,
+      "start": 197.78,
+      "end": 203.92,
+      "ts": "03:17.780 -> 03:23.920",
+      "jp": "足もね疲れてるんです。運動したから。足の運動だったんですね。",
+      "jp_html": "<ruby>足<rt>あし</rt></ruby>もね<ruby>疲れ<rt>つかれ</rt></ruby>てるんです。<ruby>運動<rt>うんどう</rt></ruby>したから。<ruby>足<rt>あし</rt></ruby>の<ruby>運動<rt>うんどう</rt></ruby>だったんですね。",
+      "zh": "脚累了。是因为运动。是脚部的运动。",
+      "en": "My legs are tired. I exercised them. It was leg exercise."
+    },
+    {
+      "id": 63,
+      "start": 203.92,
+      "end": 205.1,
+      "ts": "03:23.920 -> 03:25.100",
+      "jp": "今日は足の運動",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby><ruby>足<rt>あし</rt></ruby>の<ruby>運動<rt>うんどう</rt></ruby>",
+      "zh": "今天做脚的运动",
+      "en": "Today, foot exercise"
+    },
+    {
+      "id": 64,
+      "start": 205.1,
+      "end": 207.88,
+      "ts": "03:25.100 -> 03:27.880",
+      "jp": "そして少し雨が降ってて",
+      "jp_html": "そして<ruby>少し<rt>すこし</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>てて",
+      "zh": "然后下了一点雨",
+      "en": "And it rained a little bit."
+    },
+    {
+      "id": 65,
+      "start": 207.88,
+      "end": 208.98,
+      "ts": "03:27.880 -> 03:28.980",
+      "jp": "寒くて",
+      "jp_html": "<ruby>寒く<rt>さむく</rt></ruby>て",
+      "zh": "冷淡地",
+      "en": "It's cold."
+    },
+    {
+      "id": 66,
+      "start": 208.98,
+      "end": 210.68,
+      "ts": "03:28.980 -> 03:30.680",
+      "jp": "みかん持って",
+      "jp_html": "みかん<ruby>持っ<rt>もっ</rt></ruby>て",
+      "zh": "拿着橘子",
+      "en": "Orange juice."
+    },
+    {
+      "id": 67,
+      "start": 210.68,
+      "end": 212.4,
+      "ts": "03:30.680 -> 03:32.400",
+      "jp": "頑張ったんです",
+      "jp_html": "<ruby>頑張っ<rt>がんばっ</rt></ruby>たんです",
+      "zh": "他努力了",
+      "en": "They tried hard."
+    },
+    {
+      "id": 68,
+      "start": 212.4,
+      "end": 215.02,
+      "ts": "03:32.400 -> 03:35.020",
+      "jp": "そして俺は帰ってきた",
+      "jp_html": "そして<ruby>俺<rt>おれ</rt></ruby>は<ruby>帰っ<rt>かえっ</rt></ruby>てきた",
+      "zh": "然后我回来了",
+      "en": "And I came back."
+    },
+    {
+      "id": 69,
+      "start": 215.02,
+      "end": 216.76,
+      "ts": "03:35.020 -> 03:36.760",
+      "jp": "帰ってきた",
+      "jp_html": "<ruby>帰っ<rt>かえっ</rt></ruby>てきた",
+      "zh": "回来了",
+      "en": "Returned"
+    },
+    {
+      "id": 70,
+      "start": 216.76,
+      "end": 219.8,
+      "ts": "03:36.760 -> 03:39.800",
+      "jp": "もう本当に頑張った",
+      "jp_html": "もう<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>頑張っ<rt>がんばっ</rt></ruby>た",
+      "zh": "真的已经尽力了",
+      "en": "I really have tried so hard."
+    },
+    {
+      "id": 71,
+      "start": 219.8,
+      "end": 221.2,
+      "ts": "03:39.800 -> 03:41.200",
+      "jp": "すごい俺",
+      "jp_html": "すごい<ruby>俺<rt>おれ</rt></ruby>",
+      "zh": "厉害的我",
+      "en": "Great me"
+    },
+    {
+      "id": 72,
+      "start": 221.2,
+      "end": 224.16,
+      "ts": "03:41.200 -> 03:44.160",
+      "jp": "ということで",
+      "jp_html": "ということで",
+      "zh": "因此",
+      "en": "So"
+    },
+    {
+      "id": 73,
+      "start": 224.16,
+      "end": 227.84,
+      "ts": "03:44.160 -> 03:47.840",
+      "jp": "褒める褒めるね褒めると言います",
+      "jp_html": "<ruby>褒め<rt>ほめ</rt></ruby>る<ruby>褒め<rt>ほめ</rt></ruby>るね<ruby>褒め<rt>ほめ</rt></ruby>ると<ruby>言い<rt>いい</rt></ruby>ます",
+      "zh": "表扬表扬呢表扬这样说",
+      "en": "Praising praising, you say you're going to praise."
+    },
+    {
+      "id": 74,
+      "start": 227.84,
+      "end": 228.98,
+      "ts": "03:47.840 -> 03:48.980",
+      "jp": "すげーな",
+      "jp_html": "すげーな",
+      "zh": "厉害呢",
+      "en": "Wow!"
+    },
+    {
+      "id": 75,
+      "start": 228.98,
+      "end": 231.04,
+      "ts": "03:48.980 -> 03:51.040",
+      "jp": "俺はすごい頑張ったよ",
+      "jp_html": "<ruby>俺<rt>おれ</rt></ruby>はすごい<ruby>頑張っ<rt>がんばっ</rt></ruby>たよ",
+      "zh": "我尽力了",
+      "en": "I really worked hard."
+    },
+    {
+      "id": 76,
+      "start": 231.04,
+      "end": 232.82,
+      "ts": "03:51.040 -> 03:52.820",
+      "jp": "よくやった素晴らしい",
+      "jp_html": "よくやった<ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "干得好，棒极了",
+      "en": "Well done amazing"
+    },
+    {
+      "id": 77,
+      "start": 232.82,
+      "end": 234.06,
+      "ts": "03:52.820 -> 03:54.060",
+      "jp": "俺はすごいよ",
+      "jp_html": "<ruby>俺<rt>おれ</rt></ruby>はすごいよ",
+      "zh": "我很厉害",
+      "en": "I am great."
+    },
+    {
+      "id": 78,
+      "start": 234.06,
+      "end": 241.84,
+      "ts": "03:54.060 -> 04:01.840",
+      "jp": "これね僕はジムに行った話なんですけど",
+      "jp_html": "これね<ruby>僕は<rt>ぼくは</rt></ruby>ジムに<ruby>行った<rt>いった</rt></ruby><ruby>話<rt>はなし</rt></ruby>なんですけど",
+      "zh": "这是我去健身房的事情",
+      "en": "This is about me going to the gym."
+    },
+    {
+      "id": 79,
+      "start": 241.84,
+      "end": 244.5,
+      "ts": "04:01.840 -> 04:04.500",
+      "jp": "ジムに行っただけなんですけど",
+      "jp_html": "ジムに<ruby>行った<rt>いった</rt></ruby>だけなんですけど",
+      "zh": "我只是去了一下健身房",
+      "en": "I just went to the gym."
+    },
+    {
+      "id": 80,
+      "start": 244.5,
+      "end": 250.56,
+      "ts": "04:04.500 -> 04:10.560",
+      "jp": "皆さんは1年間日本語の勉強頑張ったでしょ",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>は1<ruby>年間<rt>ねんかん</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby><ruby>頑張っ<rt>がんばっ</rt></ruby>たでしょ",
+      "zh": "你们一年的日语学习可要好好加油啊",
+      "en": "Didn't you all work hard studying Japanese for a year?"
+    },
+    {
+      "id": 81,
+      "start": 250.56,
+      "end": 257.16,
+      "ts": "04:10.560 -> 04:17.160",
+      "jp": "雨の日も風の日も寒い日も暑い日も",
+      "jp_html": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>にち</rt></ruby>も<ruby>風<rt>かぜ</rt></ruby>の<ruby>日<rt>にち</rt></ruby>も<ruby>寒い<rt>さむい</rt></ruby><ruby>日<rt>にち</rt></ruby>も<ruby>暑い<rt>あつい</rt></ruby><ruby>日<rt>にち</rt></ruby>も",
+      "zh": "下雨的日子也刮风的日子也寒冷的日子也炎热的日子也",
+      "en": "Rainy days, windy days, cold days, hot days"
+    },
+    {
+      "id": 82,
+      "start": 257.82,
+      "end": 263.94,
+      "ts": "04:17.820 -> 04:23.940",
+      "jp": "重い荷物を持ってみかんを持って歩いたり運転したり",
+      "jp_html": "<ruby>重い<rt>おもい</rt></ruby><ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持っ<rt>もっ</rt></ruby>てみかんを<ruby>持っ<rt>もっ</rt></ruby>て<ruby>歩い<rt>あるい</rt></ruby>たり<ruby>運転<rt>うんてん</rt></ruby>したり",
+      "zh": "提着重物又拿着橘子走路或开车",
+      "en": "Carried heavy loads while carrying oranges and driving."
+    },
+    {
+      "id": 83,
+      "start": 263.94,
+      "end": 272.04,
+      "ts": "04:23.940 -> 04:32.040",
+      "jp": "自転車乗ったり子供が泣いて赤ちゃんが泣いて赤ちゃんをよしよししながら",
+      "jp_html": "<ruby>自転車<rt>じてんしゃ</rt></ruby><ruby>乗っ<rt>じょうっ</rt></ruby>たり<ruby>子供<rt>こども</rt></ruby>が<ruby>泣い<rt>ない</rt></ruby>て<ruby>赤ちゃん<rt>あかちゃん</rt></ruby>が<ruby>泣い<rt>ない</rt></ruby>て<ruby>赤ちゃん<rt>あかちゃん</rt></ruby>をよしよししながら",
+      "zh": "骑自行车或者孩子哭着宝宝也哭着哄宝宝安抚宝宝",
+      "en": "Riding a bike or with kids crying and a baby crying, soothing the baby while doing so"
+    },
+    {
+      "id": 84,
+      "start": 272.04,
+      "end": 273.78,
+      "ts": "04:32.040 -> 04:33.780",
+      "jp": "よしよし泣かないでね",
+      "jp_html": "よしよし<ruby>泣か<rt>なか</rt></ruby>ないでね",
+      "zh": "嗯嗯别哭哦",
+      "en": "Hush hush, don't cry okay?"
+    },
+    {
+      "id": 85,
+      "start": 273.78,
+      "end": 278.48,
+      "ts": "04:33.780 -> 04:38.480",
+      "jp": "それでも日本語頑張りましたね皆さんは",
+      "jp_html": "それでも<ruby>日本語<rt>にほんご</rt></ruby><ruby>頑張り<rt>がんばり</rt></ruby>ましたね<ruby>皆さん<rt>みなさん</rt></ruby>は",
+      "zh": "你们还是尽力用日语了呢",
+      "en": "Still, you all tried hard with Japanese, didn't you?"
+    },
+    {
+      "id": 86,
+      "start": 278.48,
+      "end": 287.86,
+      "ts": "04:38.480 -> 04:47.860",
+      "jp": "仕事をしながら勉強しながら忙しいのに毎日毎日日本語コンテッペを聞きましたね",
+      "jp_html": "<ruby>仕事<rt>しごと</rt></ruby>をしながら<ruby>勉強<rt>べんきょう</rt></ruby>しながら<ruby>忙しい<rt>いそがしい</rt></ruby>のに<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>コンテッペを<ruby>聞き<rt>きき</rt></ruby>ましたね",
+      "zh": "工作的同时学习的同时很忙的，但是每天每天都听了日本语播音吧",
+      "en": "Even though I was busy working and studying every day, I listened to Japanese podcasts every day, didn't I?"
+    },
+    {
+      "id": 87,
+      "start": 287.86,
+      "end": 294.24,
+      "ts": "04:47.860 -> 04:54.240",
+      "jp": "そんな皆さん自分でもう少し自分のことを褒めてください",
+      "jp_html": "そんな<ruby>皆さん<rt>みなさん</rt></ruby><ruby>自分<rt>じぶん</rt></ruby>でもう<ruby>少し<rt>すこし</rt></ruby><ruby>自分<rt>じぶん</rt></ruby>のことを<ruby>褒め<rt>ほめ</rt></ruby>てください",
+      "zh": "你们这些 people自己再表扬自己一下吧",
+      "en": "You all should praise yourself a little more, too."
+    },
+    {
+      "id": 88,
+      "start": 294.24,
+      "end": 301.38,
+      "ts": "04:54.240 -> 05:01.380",
+      "jp": "たくさんの人が私は本当に私の日本語はダメだとか",
+      "jp_html": "たくさんの<ruby>人<rt>にん</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>私<rt>わたし</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>はダメだとか",
+      "zh": "很多人说我真的的日语不好",
+      "en": "Many people tell me that my Japanese is really bad."
+    },
+    {
+      "id": 89,
+      "start": 301.38,
+      "end": 306.52,
+      "ts": "05:01.380 -> 05:06.520",
+      "jp": "私は本当に日本語をちゃんと話せなくてごめんなさいとか",
+      "jp_html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>をちゃんと<ruby>話せ<rt>はなせ</rt></ruby>なくてごめんなさいとか",
+      "zh": "我真的的日语说得不好对不起",
+      "en": "I really can't speak Japanese well, I'm sorry."
+    },
+    {
+      "id": 90,
+      "start": 306.52,
+      "end": 308.58,
+      "ts": "05:06.520 -> 05:08.580",
+      "jp": "いつも謝っている",
+      "jp_html": "いつも<ruby>謝っ<rt>あやまっ</rt></ruby>ている",
+      "zh": "总是道歉",
+      "en": "I always apologize."
+    },
+    {
+      "id": 91,
+      "start": 308.58,
+      "end": 310.32,
+      "ts": "05:08.580 -> 05:10.320",
+      "jp": "ダメですそれはダメ",
+      "jp_html": "ダメですそれはダメ",
+      "zh": "不行那不行",
+      "en": "It's not good That's not good"
+    },
+    {
+      "id": 92,
+      "start": 310.32,
+      "end": 312.36,
+      "ts": "05:10.320 -> 05:12.360",
+      "jp": "褒めてください",
+      "jp_html": "<ruby>褒め<rt>ほめ</rt></ruby>てください",
+      "zh": "表扬你了",
+      "en": "Praise me please."
+    },
+    {
+      "id": 93,
+      "start": 312.36,
+      "end": 314.78,
+      "ts": "05:12.360 -> 05:14.780",
+      "jp": "自分は本当に頑張ってる",
+      "jp_html": "<ruby>自分<rt>じぶん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>頑張っ<rt>がんばっ</rt></ruby>てる",
+      "zh": "我真的尽力了",
+      "en": "I am really working hard."
+    },
+    {
+      "id": 94,
+      "start": 314.78,
+      "end": 317.94,
+      "ts": "05:14.780 -> 05:17.940",
+      "jp": "皆さん本当に頑張ってます",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby><ruby>本当<rt>ほんとう</rt></ruby>に<ruby>頑張っ<rt>がんばっ</rt></ruby>てます",
+      "zh": "大家真的都很努力",
+      "en": "Everyone is really working hard."
+    },
+    {
+      "id": 95,
+      "start": 317.94,
+      "end": 321.44,
+      "ts": "05:17.940 -> 05:21.440",
+      "jp": "だから褒めてください自分を",
+      "jp_html": "だから<ruby>褒め<rt>ほめ</rt></ruby>てください<ruby>自分<rt>じぶん</rt></ruby>を",
+      "zh": "所以请表扬自己一下",
+      "en": "So please praise yourself."
+    },
+    {
+      "id": 96,
+      "start": 321.44,
+      "end": 327.12,
+      "ts": "05:21.440 -> 05:27.120",
+      "jp": "私はもちろんまだ完璧じゃないけど",
+      "jp_html": "<ruby>私<rt>わたし</rt></ruby>はもちろんまだ<ruby>完璧<rt>かんぺき</rt></ruby>じゃないけど",
+      "zh": "我当然还不完美",
+      "en": "I of course am not perfect yet."
+    },
+    {
+      "id": 97,
+      "start": 327.12,
+      "end": 328.68,
+      "ts": "05:27.120 -> 05:28.680",
+      "jp": "でも頑張ってます",
+      "jp_html": "でも<ruby>頑張っ<rt>がんばっ</rt></ruby>てます",
+      "zh": "但也努力着",
+      "en": "But they are trying their best."
+    },
+    {
+      "id": 98,
+      "start": 328.68,
+      "end": 332.32,
+      "ts": "05:28.680 -> 05:32.320",
+      "jp": "毎日頑張って時間を作って",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>頑張っ<rt>がんばっ</rt></ruby>て<ruby>時間<rt>じかん</rt></ruby>を<ruby>作っ<rt>つくっ</rt></ruby>て",
+      "zh": "每天努力挤出时间",
+      "en": "I work hard every day to make time."
+    },
+    {
+      "id": 99,
+      "start": 332.32,
+      "end": 334.4,
+      "ts": "05:32.320 -> 05:34.400",
+      "jp": "日本語コンテッペ聞いて",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペ<ruby>聞い<rt>きい</rt></ruby>て",
+      "zh": "日语conteppe听",
+      "en": "Japanese_contemple听着"
+    },
+    {
+      "id": 100,
+      "start": 334.4,
+      "end": 336.74,
+      "ts": "05:34.400 -> 05:36.740",
+      "jp": "楽しく日本語を勉強してます",
+      "jp_html": "<ruby>楽しく<rt>たのしく</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>してます",
+      "zh": "我在愉快地学习日语",
+      "en": "I am enjoying studying Japanese."
+    },
+    {
+      "id": 101,
+      "start": 336.74,
+      "end": 340.38,
+      "ts": "05:36.740 -> 05:40.380",
+      "jp": "だから私は十分素晴らしい",
+      "jp_html": "だから<ruby>私<rt>わたし</rt></ruby>は<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "所以我足够优秀",
+      "en": "So I am sufficiently wonderful."
+    },
+    {
+      "id": 102,
+      "start": 340.38,
+      "end": 344.38,
+      "ts": "05:40.380 -> 05:44.380",
+      "jp": "そういうふうに自分を褒めてください",
+      "jp_html": "そういうふうに<ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒め<rt>ほめ</rt></ruby>てください",
+      "zh": "请这样表扬自己",
+      "en": "Please praise yourself in that way."
+    },
+    {
+      "id": 103,
+      "start": 344.38,
+      "end": 347.26,
+      "ts": "05:44.380 -> 05:47.260",
+      "jp": "本当にいつも頑張ってますよ",
+      "jp_html": "<ruby>本当<rt>ほんとう</rt></ruby>にいつも<ruby>頑張っ<rt>がんばっ</rt></ruby>てますよ",
+      "zh": "真的总是很努力呢",
+      "en": "You really always work hard."
+    },
+    {
+      "id": 104,
+      "start": 347.26,
+      "end": 348.26,
+      "ts": "05:47.260 -> 05:48.260",
+      "jp": "僕はそれを見てる",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>それを<ruby>見て<rt>みて</rt></ruby>る",
+      "zh": "我正在看着那个。",
+      "en": "I am seeing that."
+    },
+    {
+      "id": 105,
+      "start": 348.26,
+      "end": 350.54,
+      "ts": "05:48.260 -> 05:50.540",
+      "jp": "僕はそれを見てますよ",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>それを<ruby>見て<rt>みて</rt></ruby>ますよ",
+      "zh": "我正在看着呢。",
+      "en": "I am seeing that."
+    },
+    {
+      "id": 106,
+      "start": 350.54,
+      "end": 352.74,
+      "ts": "05:50.540 -> 05:52.740",
+      "jp": "だから心配しないでください",
+      "jp_html": "だから<ruby>心配<rt>しんぱい</rt></ruby>しないでください",
+      "zh": "所以不要担心",
+      "en": "So don't worry about it."
+    },
+    {
+      "id": 107,
+      "start": 352.74,
+      "end": 354.2,
+      "ts": "05:52.740 -> 05:54.200",
+      "jp": "僕は見てるからね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>見て<rt>みて</rt></ruby>るからね",
+      "zh": "我看着呢。",
+      "en": "I'm watching, you know."
+    },
+    {
+      "id": 108,
+      "start": 354.2,
+      "end": 356.12,
+      "ts": "05:54.200 -> 05:56.120",
+      "jp": "皆さんが頑張ってるのを",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>が<ruby>頑張っ<rt>がんばっ</rt></ruby>てるのを",
+      "zh": "你们努力的样子",
+      "en": "I can see you all working hard."
+    },
+    {
+      "id": 109,
+      "start": 356.12,
+      "end": 356.98,
+      "ts": "05:56.120 -> 05:56.980",
+      "jp": "僕はいつも見てる",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>いつも<ruby>見て<rt>みて</rt></ruby>る",
+      "zh": "我总是看着",
+      "en": "I always watch it."
+    },
+    {
+      "id": 110,
+      "start": 356.98,
+      "end": 358.24,
+      "ts": "05:56.980 -> 05:58.240",
+      "jp": "そして皆さんも",
+      "jp_html": "そして<ruby>皆さん<rt>みなさん</rt></ruby>も",
+      "zh": "然后大家也",
+      "en": "And you all as well."
+    },
+    {
+      "id": 111,
+      "start": 358.24,
+      "end": 361.12,
+      "ts": "05:58.240 -> 06:01.120",
+      "jp": "僕がいつも頑張ってるのも見てるでしょ",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>がいつも<ruby>頑張っ<rt>がんばっ</rt></ruby>てるのも<ruby>見て<rt>みて</rt></ruby>るでしょ",
+      "zh": "你看到我总是努力了吧",
+      "en": "You're seeing how hard I always work, right?"
+    },
+    {
+      "id": 112,
+      "start": 361.12,
+      "end": 363.86,
+      "ts": "06:01.120 -> 06:03.860",
+      "jp": "日本語コンテッペコミュニティは",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペコミュニティは",
+      "zh": "日语コンテッペ社区是",
+      "en": "The Japanese language community is"
+    },
+    {
+      "id": 113,
+      "start": 363.86,
+      "end": 365.6,
+      "ts": "06:03.860 -> 06:05.600",
+      "jp": "頑張るコミュニティです",
+      "jp_html": "<ruby>頑張る<rt>がんばる</rt></ruby>コミュニティです",
+      "zh": "努力的的社区",
+      "en": "It's a persevering community."
+    },
+    {
+      "id": 114,
+      "start": 365.6,
+      "end": 368.24,
+      "ts": "06:05.600 -> 06:08.240",
+      "jp": "もちろん休んでもいいですよ",
+      "jp_html": "もちろん<ruby>休ん<rt>やすん</rt></ruby>でもいいですよ",
+      "zh": "当然你可以休息哦",
+      "en": "Of course you can rest."
+    },
+    {
+      "id": 115,
+      "start": 368.24,
+      "end": 369.3,
+      "ts": "06:08.240 -> 06:09.300",
+      "jp": "サボってもいいですよ",
+      "jp_html": "サボってもいいですよ",
+      "zh": "可以偷懒也行",
+      "en": "It's okay to slack off."
+    },
+    {
+      "id": 116,
+      "start": 369.3,
+      "end": 370.48,
+      "ts": "06:09.300 -> 06:10.480",
+      "jp": "僕も休むし",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>も<ruby>休む<rt>やすむ</rt></ruby>し",
+      "zh": "我也要休息一下",
+      "en": "I will also take a break."
+    },
+    {
+      "id": 117,
+      "start": 370.48,
+      "end": 371.88,
+      "ts": "06:10.480 -> 06:11.880",
+      "jp": "僕もサボるし",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>もサボるし",
+      "zh": "我也要翘课了",
+      "en": "I'll slack off too."
+    },
+    {
+      "id": 118,
+      "start": 371.88,
+      "end": 373.6,
+      "ts": "06:11.880 -> 06:13.600",
+      "jp": "僕も強くないしね",
+      "jp_html": "<ruby>僕<rt>ぼく</rt></ruby>も<ruby>強く<rt>つよく</rt></ruby>ないしね",
+      "zh": "我也不是很强呢",
+      "en": "I'm not strong either, you know."
+    },
+    {
+      "id": 119,
+      "start": 373.6,
+      "end": 378.5,
+      "ts": "06:13.600 -> 06:18.500",
+      "jp": "だけどまあ頑張る日もある",
+      "jp_html": "だけどまあ<ruby>頑張る<rt>がんばる</rt></ruby><ruby>日<rt>にち</rt></ruby>もある",
+      "zh": "但是嘛，努力的日子也是有的",
+      "en": "But anyway, there are days when I have to work hard."
+    },
+    {
+      "id": 120,
+      "start": 378.5,
+      "end": 381.6,
+      "ts": "06:18.500 -> 06:21.600",
+      "jp": "頑張らない日もあるけど頑張る日もあるんです",
+      "jp_html": "<ruby>頑張ら<rt>がんばら</rt></ruby>ない<ruby>日<rt>にち</rt></ruby>もあるけど<ruby>頑張る<rt>がんばる</rt></ruby><ruby>日<rt>にち</rt></ruby>もあるんです",
+      "zh": "有时候不想努力，但有时候也需要努力",
+      "en": "There are days when I don't strive, but there are also days when I do."
+    },
+    {
+      "id": 121,
+      "start": 381.6,
+      "end": 385.38,
+      "ts": "06:21.600 -> 06:25.380",
+      "jp": "それをねみんなとシェアしたい",
+      "jp_html": "それをねみんなとシェアしたい",
+      "zh": "我想和大家分享这个",
+      "en": "I want to share it with everyone."
+    },
+    {
+      "id": 122,
+      "start": 385.38,
+      "end": 387.14,
+      "ts": "06:25.380 -> 06:27.140",
+      "jp": "今日僕は頑張りましたよ",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby><ruby>頑張り<rt>がんばり</rt></ruby>ましたよ",
+      "zh": "今天我努力了哦",
+      "en": "Today I worked hard."
+    },
+    {
+      "id": 123,
+      "start": 387.14,
+      "end": 389.98,
+      "ts": "06:27.140 -> 06:29.980",
+      "jp": "僕は行きたくないジムに行ったんですね",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>行き<rt>いき</rt></ruby>たくないジムに<ruby>行った<rt>いった</rt></ruby>んですね",
+      "zh": "我去了不想去的健身房",
+      "en": "I went to the gym even though I didn't want to."
+    },
+    {
+      "id": 124,
+      "start": 389.98,
+      "end": 392.72,
+      "ts": "06:29.980 -> 06:32.720",
+      "jp": "足の運動したんですよすごいでしょ",
+      "jp_html": "<ruby>足<rt>あし</rt></ruby>の<ruby>運動<rt>うんどう</rt></ruby>したんですよすごいでしょ",
+      "zh": "我已经锻炼了脚呢，厉害吧",
+      "en": "I took a walk and it was great, wasn't it?"
+    },
+    {
+      "id": 125,
+      "start": 392.72,
+      "end": 395.32,
+      "ts": "06:32.720 -> 06:35.320",
+      "jp": "これは本当に素晴らしい",
+      "jp_html": "これは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴らしい<rt>すばらしい</rt></ruby>",
+      "zh": "这真的很好棒",
+      "en": "This is really wonderful."
+    },
+    {
+      "id": 126,
+      "start": 395.32,
+      "end": 398.06,
+      "ts": "06:35.320 -> 06:38.060",
+      "jp": "皆さんも今日頑張りましたね",
+      "jp_html": "<ruby>皆さん<rt>みなさん</rt></ruby>も<ruby>今日<rt>きょう</rt></ruby><ruby>頑張り<rt>がんばり</rt></ruby>ましたね",
+      "zh": "大家今天也都很努力呢",
+      "en": "Everyone also worked hard today."
+    },
+    {
+      "id": 127,
+      "start": 398.06,
+      "end": 399.54,
+      "ts": "06:38.060 -> 06:39.540",
+      "jp": "今日頑張れなかった人",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby><ruby>頑張れ<rt>がんばれ</rt></ruby>なかった<ruby>人<rt>にん</rt></ruby>",
+      "zh": "今天没有努力的人",
+      "en": "The person who couldn't work hard today"
+    },
+    {
+      "id": 128,
+      "start": 399.54,
+      "end": 400.92,
+      "ts": "06:39.540 -> 06:40.920",
+      "jp": "明日がある",
+      "jp_html": "<ruby>明日<rt>あした</rt></ruby>がある",
+      "zh": "明天会更好",
+      "en": "Tomorrow will come"
+    },
+    {
+      "id": 129,
+      "start": 400.92,
+      "end": 402.72,
+      "ts": "06:40.920 -> 06:42.720",
+      "jp": "明日があるからね",
+      "jp_html": "<ruby>明日<rt>あした</rt></ruby>があるからね",
+      "zh": "因为还有明天呢",
+      "en": "Because tomorrow is bound to come."
+    },
+    {
+      "id": 130,
+      "start": 402.72,
+      "end": 405.16,
+      "ts": "06:42.720 -> 06:45.160",
+      "jp": "今日頑張れなかった人は明日頑張ってください",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby><ruby>頑張れ<rt>がんばれ</rt></ruby>なかった<ruby>人<rt>にん</rt></ruby>は<ruby>明日<rt>あした</rt></ruby><ruby>頑張っ<rt>がんばっ</rt></ruby>てください",
+      "zh": "今天没努力的人，请明天努力一下。",
+      "en": "The person who couldn't work hard today, please work hard tomorrow."
+    },
+    {
+      "id": 131,
+      "start": 405.16,
+      "end": 407.48,
+      "ts": "06:45.160 -> 06:47.480",
+      "jp": "僕は今日頑張ったんで",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>今日<rt>きょう</rt></ruby><ruby>頑張っ<rt>がんばっ</rt></ruby>たんで",
+      "zh": "我今天努力了",
+      "en": "I worked hard today"
+    },
+    {
+      "id": 132,
+      "start": 407.48,
+      "end": 408.84,
+      "ts": "06:47.480 -> 06:48.840",
+      "jp": "明日は頑張りません",
+      "jp_html": "<ruby>明日<rt>あした</rt></ruby>は<ruby>頑張り<rt>がんばり</rt></ruby>ません",
+      "zh": "明天我不努力了",
+      "en": "I won't work hard tomorrow."
+    },
+    {
+      "id": 133,
+      "start": 408.84,
+      "end": 410.96,
+      "ts": "06:48.840 -> 06:50.960",
+      "jp": "いやいやいや",
+      "jp_html": "いやいやいや",
+      "zh": "不不不",
+      "en": "No, no, no"
+    },
+    {
+      "id": 134,
+      "start": 410.96,
+      "end": 413.06,
+      "ts": "06:50.960 -> 06:53.060",
+      "jp": "明日も忙しい",
+      "jp_html": "<ruby>明日<rt>あした</rt></ruby>も<ruby>忙しい<rt>いそがしい</rt></ruby>",
+      "zh": "明天也会很忙",
+      "en": "Tomorrow will also be busy."
+    },
+    {
+      "id": 135,
+      "start": 413.06,
+      "end": 414.82,
+      "ts": "06:53.060 -> 06:54.820",
+      "jp": "実は明日も忙しいし",
+      "jp_html": "<ruby>実は<rt>じつは</rt></ruby><ruby>明日<rt>あした</rt></ruby>も<ruby>忙しい<rt>いそがしい</rt></ruby>し",
+      "zh": "其实明天也很忙",
+      "en": "Actually, I'm busy tomorrow too."
+    },
+    {
+      "id": 136,
+      "start": 414.82,
+      "end": 417.42,
+      "ts": "06:54.820 -> 06:57.420",
+      "jp": "明日もジムに行く予定があります",
+      "jp_html": "<ruby>明日<rt>あした</rt></ruby>もジムに<ruby>行く<rt>いく</rt></ruby><ruby>予定<rt>よてい</rt></ruby>があります",
+      "zh": "明天也有计划去健身房。",
+      "en": "I have a plan to go to the gym tomorrow."
+    },
+    {
+      "id": 137,
+      "start": 417.42,
+      "end": 419.3,
+      "ts": "06:57.420 -> 06:59.300",
+      "jp": "なので明日も頑張ります",
+      "jp_html": "なので<ruby>明日<rt>あした</rt></ruby>も<ruby>頑張り<rt>がんばり</rt></ruby>ます",
+      "zh": "所以明天也会努力",
+      "en": "So I will work hard tomorrow as well."
+    },
+    {
+      "id": 138,
+      "start": 419.3,
+      "end": 420.26,
+      "ts": "06:59.300 -> 07:00.260",
+      "jp": "頑張りますよ",
+      "jp_html": "<ruby>頑張り<rt>がんばり</rt></ruby>ますよ",
+      "zh": "我会加油的",
+      "en": "I will try my best."
+    },
+    {
+      "id": 139,
+      "start": 420.26,
+      "end": 422.4,
+      "ts": "07:00.260 -> 07:02.400",
+      "jp": "頑張ろう一緒に頑張ろうまたね",
+      "jp_html": "<ruby>頑張ろ<rt>がんばろ</rt></ruby>う<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>頑張ろ<rt>がんばろ</rt></ruby>うまたね",
+      "zh": "一起加油哦下次见",
+      "en": "Let's work hard togetherSee you later"
+    }
+  ]
+}
