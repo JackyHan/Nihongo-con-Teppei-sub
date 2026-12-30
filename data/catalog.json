@@ -28,6 +28,18 @@
   ],
   "episodes": [
     {
+      "id": "1638",
+      "title": "#1638「12月について！」",
+      "category_id": "podcast",
+      "category_title": "Podcast",
+      "media_type": "audio",
+      "source_url": "https://nihongoconteppei.com/2026/12/30/1638%e3%80%8c12%e6%9c%88%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+      "series_id": "nihongo-con-teppei",
+      "series_title": "Nihongo con Teppei",
+      "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1638.mp3",
+      "data_path": "library/podcast/nihongo-con-teppei/episodes/1638.json"
+    },
+    {
       "id": "1637",
       "title": "#1637「自分をほめることについて！」",
       "category_id": "podcast",

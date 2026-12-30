@@ -1,0 +1,924 @@
+{
+  "id": "1638",
+  "title": "#1638「12月について！」",
+  "category_id": "podcast",
+  "category_title": "Podcast",
+  "media_type": "audio",
+  "media_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1638.mp3",
+  "audio_url": "https://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1638.mp3",
+  "source_url": "https://nihongoconteppei.com/2026/12/30/1638%e3%80%8c12%e6%9c%88%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "series_id": "nihongo-con-teppei",
+  "series_title": "Nihongo con Teppei",
+  "entries": [
+    {
+      "id": 0,
+      "start": 1.55,
+      "end": 3.15,
+      "ts": "00:01.550 -> 00:03.150",
+      "jp": "シャッキーン",
+      "jp_html": "シャッキーン",
+      "zh": "沙克ين",
+      "en": "Shakkin"
+    },
+    {
+      "id": 1,
+      "start": 3.15,
+      "end": 7.31,
+      "ts": "00:03.150 -> 00:07.310",
+      "jp": "今日は12月について",
+      "jp_html": "<ruby>今日は<rt>こんにちは</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>について",
+      "zh": "今天是关于12月",
+      "en": "Today is about December."
+    },
+    {
+      "id": 2,
+      "start": 7.31,
+      "end": 10.43,
+      "ts": "00:07.310 -> 00:10.430",
+      "jp": "はいみなさんこんにちは",
+      "jp_html": "はいみなさんこんにちは",
+      "zh": "大家好，你好。",
+      "en": "Hello everyone hello"
+    },
+    {
+      "id": 3,
+      "start": 10.43,
+      "end": 12.65,
+      "ts": "00:10.430 -> 00:12.650",
+      "jp": "日本語コンテッペイの時間ですね",
+      "jp_html": "<ruby>日本語<rt>にほんご</rt></ruby>コンテッペイの<ruby>時間<rt>じかん</rt></ruby>ですね",
+      "zh": "这是日语发音的时间吧",
+      "en": "It's time for Japanese conversation practice."
+    },
+    {
+      "id": 4,
+      "start": 12.65,
+      "end": 14.17,
+      "ts": "00:12.650 -> 00:14.170",
+      "jp": "元気ですか",
+      "jp_html": "<ruby>元気<rt>げんき</rt></ruby>ですか",
+      "zh": "你元气吗？",
+      "en": "Are you energetic?"
+    },
+    {
+      "id": 5,
+      "start": 14.17,
+      "end": 17.65,
+      "ts": "00:14.170 -> 00:17.650",
+      "jp": "あの寒いですね",
+      "jp_html": "あの<ruby>寒い<rt>さむい</rt></ruby>ですね",
+      "zh": "好冷啊",
+      "en": "It's so cold, isn't it?"
+    },
+    {
+      "id": 6,
+      "start": 17.65,
+      "end": 20.23,
+      "ts": "00:17.650 -> 00:20.230",
+      "jp": "冬です冬",
+      "jp_html": "<ruby>冬<rt>ふゆ</rt></ruby>です<ruby>冬<rt>ふゆ</rt></ruby>",
+      "zh": "冬天冬天",
+      "en": "Winter is winter"
+    },
+    {
+      "id": 7,
+      "start": 20.23,
+      "end": 23.87,
+      "ts": "00:20.230 -> 00:23.870",
+      "jp": "オーストラリアとか",
+      "jp_html": "オーストラリアとか",
+      "zh": "澳大利亚或者",
+      "en": "Australia"
+    },
+    {
+      "id": 8,
+      "start": 23.87,
+      "end": 26.67,
+      "ts": "00:23.870 -> 00:26.670",
+      "jp": "シンガポールとか",
+      "jp_html": "シンガポールとか",
+      "zh": "新加坡或者",
+      "en": "Singapore or something like that"
+    },
+    {
+      "id": 9,
+      "start": 26.67,
+      "end": 31.71,
+      "ts": "00:26.670 -> 00:31.710",
+      "jp": "なんかそういう暖かい国もありますけどね",
+      "jp_html": "なんかそういう<ruby>暖かい<rt>あたたかい</rt></ruby><ruby>国<rt>くに</rt></ruby>もありますけどね",
+      "zh": "有些地方国家则是温暖的呢",
+      "en": "There are also warm countries like that, you know."
+    },
+    {
+      "id": 10,
+      "start": 31.71,
+      "end": 35.53,
+      "ts": "00:31.710 -> 00:35.530",
+      "jp": "オーストラリアは今夏だし",
+      "jp_html": "オーストラリアは<ruby>今夏<rt>こんか</rt></ruby>だし",
+      "zh": "澳大利亚今年夏天",
+      "en": "It's summer in Australia now."
+    },
+    {
+      "id": 11,
+      "start": 35.53,
+      "end": 37.75,
+      "ts": "00:35.530 -> 00:37.750",
+      "jp": "シンガポールはいつも暑いし",
+      "jp_html": "シンガポールはいつも<ruby>暑い<rt>あつい</rt></ruby>し",
+      "zh": "新加坡总是很热",
+      "en": "Singapore is always hot."
+    },
+    {
+      "id": 12,
+      "start": 37.75,
+      "end": 41.73,
+      "ts": "00:37.750 -> 00:41.730",
+      "jp": "他にもたくさんの国が今暑いかもしれません",
+      "jp_html": "<ruby>他に<rt>ほかに</rt></ruby>もたくさんの<ruby>国<rt>くに</rt></ruby>が<ruby>今<rt>いま</rt></ruby><ruby>暑い<rt>あつい</rt></ruby>かもしれません",
+      "zh": "也可能有许多国家现在很热",
+      "en": "There might also be many other countries that are hot right now."
+    },
+    {
+      "id": 13,
+      "start": 41.73,
+      "end": 46.75,
+      "ts": "00:41.730 -> 00:46.750",
+      "jp": "だけど東京はちょっと寒い",
+      "jp_html": "だけど<ruby>東京<rt>とうきょう</rt></ruby>はちょっと<ruby>寒い<rt>さむい</rt></ruby>",
+      "zh": "但是东京有点冷",
+      "en": "But Tokyo is a bit cold."
+    },
+    {
+      "id": 14,
+      "start": 46.75,
+      "end": 48.73,
+      "ts": "00:46.750 -> 00:48.730",
+      "jp": "まあまあちょっとですよね",
+      "jp_html": "まあまあちょっとですよね",
+      "zh": "嗯嗯，有点吧",
+      "en": "Well, sort of, you know?"
+    },
+    {
+      "id": 15,
+      "start": 48.73,
+      "end": 52.49,
+      "ts": "00:48.730 -> 00:52.490",
+      "jp": "12月はちょっと寒いですね",
+      "jp_html": "12<ruby>月<rt>がつ</rt></ruby>はちょっと<ruby>寒い<rt>さむい</rt></ruby>ですね",
+      "zh": "12月稍微有点冷呢",
+      "en": "It's a bit cold in December, isn't it?"
+    },
+    {
+      "id": 16,
+      "start": 52.49,
+      "end": 55.79,
+      "ts": "00:52.490 -> 00:55.790",
+      "jp": "一番寒いのは1月と2月",
+      "jp_html": "<ruby>一番<rt>いちばん</rt></ruby><ruby>寒い<rt>さむい</rt></ruby>のは1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>",
+      "zh": "最冷的是1月和2月",
+      "en": "The coldest months are January and February."
+    },
+    {
+      "id": 17,
+      "start": 55.79,
+      "end": 58.49,
+      "ts": "00:55.790 -> 00:58.490",
+      "jp": "12月はちょっと寒いですけど",
+      "jp_html": "12<ruby>月<rt>がつ</rt></ruby>はちょっと<ruby>寒い<rt>さむい</rt></ruby>ですけど",
+      "zh": "12月稍微有点冷。",
+      "en": "December is a bit cold, though."
+    },
+    {
+      "id": 18,
+      "start": 58.49,
+      "end": 60.65,
+      "ts": "00:58.490 -> 01:00.650",
+      "jp": "特に朝と夜",
+      "jp_html": "<ruby>特に<rt>とくに</rt></ruby><ruby>朝<rt>あさ</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>",
+      "zh": "特别是早晨和晚上",
+      "en": "Especially in the morning and at night."
+    },
+    {
+      "id": 19,
+      "start": 60.65,
+      "end": 64.25,
+      "ts": "01:00.650 -> 01:04.250",
+      "jp": "昼はまあまあまあ大丈夫",
+      "jp_html": "<ruby>昼<rt>ひる</rt></ruby>はまあまあまあ<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>",
+      "zh": "白天还行",
+      "en": "Daytime is okay-ish."
+    },
+    {
+      "id": 20,
+      "start": 64.25,
+      "end": 68.11,
+      "ts": "01:04.250 -> 01:08.110",
+      "jp": "12月はどんな季節ですか",
+      "jp_html": "12<ruby>月<rt>がつ</rt></ruby>はどんな<ruby>季節<rt>きせつ</rt></ruby>ですか",
+      "zh": "12月是什么季节",
+      "en": "What is the season in December?"
+    },
+    {
+      "id": 21,
+      "start": 68.11,
+      "end": 72.25,
+      "ts": "01:08.110 -> 01:12.250",
+      "jp": "やっぱり1年が終わる",
+      "jp_html": "やっぱり1<ruby>年<rt>ねん</rt></ruby>が<ruby>終わ<rt>おわ</rt></ruby>る",
+      "zh": "果然一年过去了",
+      "en": "Surely another year is ending."
+    },
+    {
+      "id": 22,
+      "start": 72.25,
+      "end": 75.57,
+      "ts": "01:12.250 -> 01:15.570",
+      "jp": "12月1年が終わりますよね",
+      "jp_html": "12<ruby>月<rt>がつ</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>が<ruby>終わり<rt>おわり</rt></ruby>ますよね",
+      "zh": "十二月一年结束了呢",
+      "en": "Does the year 2012 end in December?"
+    },
+    {
+      "id": 23,
+      "start": 75.57,
+      "end": 82.35,
+      "ts": "01:15.570 -> 01:22.350",
+      "jp": "もうすぐ2026年が終わって",
+      "jp_html": "もうすぐ2026<ruby>年<rt>ねん</rt></ruby>が<ruby>終わ<rt>おわ</rt></ruby>って",
+      "zh": "很快2026年就要结束了",
+      "en": "2026 is about to end."
+    },
+    {
+      "id": 24,
+      "start": 82.35,
+      "end": 86.47,
+      "ts": "01:22.350 -> 01:26.470",
+      "jp": "2027年が来ます",
+      "jp_html": "2027<ruby>年<rt>ねん</rt></ruby>が<ruby>来ま<rt>きま</rt></ruby>す",
+      "zh": "2027年来了",
+      "en": "2027 will come."
+    },
+    {
+      "id": 25,
+      "start": 86.47,
+      "end": 89.24,
+      "ts": "01:26.470 -> 01:29.240",
+      "jp": "悪くない",
+      "jp_html": "<ruby>悪く<rt>わるく</rt></ruby>ない",
+      "zh": "不错",
+      "en": "Not bad"
+    },
+    {
+      "id": 26,
+      "start": 89.24,
+      "end": 90.94,
+      "ts": "01:29.240 -> 01:30.940",
+      "jp": "どうでしたか",
+      "jp_html": "どうでしたか",
+      "zh": "您觉得怎么样？",
+      "en": "How was it?"
+    },
+    {
+      "id": 27,
+      "start": 90.94,
+      "end": 92.76,
+      "ts": "01:30.940 -> 01:32.760",
+      "jp": "2026年は",
+      "jp_html": "2026<ruby>年<rt>ねん</rt></ruby>は",
+      "zh": "2026年是",
+      "en": "2026 year"
+    },
+    {
+      "id": 28,
+      "start": 92.76,
+      "end": 95.34,
+      "ts": "01:32.760 -> 01:35.340",
+      "jp": "僕はまあ",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby>まあ",
+      "zh": "我嘛",
+      "en": "I'm sort of"
+    },
+    {
+      "id": 29,
+      "start": 95.34,
+      "end": 97.6,
+      "ts": "01:35.340 -> 01:37.600",
+      "jp": "良かったかな",
+      "jp_html": "<ruby>良か<rt>よか</rt></ruby>ったかな",
+      "zh": "还好吧",
+      "en": "Was it good?"
+    },
+    {
+      "id": 30,
+      "start": 97.6,
+      "end": 99.36,
+      "ts": "01:37.600 -> 01:39.360",
+      "jp": "ちょっと",
+      "jp_html": "ちょっと",
+      "zh": "稍微",
+      "en": "A little bit"
+    },
+    {
+      "id": 31,
+      "start": 99.36,
+      "end": 101.62,
+      "ts": "01:39.360 -> 01:41.620",
+      "jp": "分からないな",
+      "jp_html": "<ruby>分か<rt>わか</rt></ruby>らないな",
+      "zh": "不懂吧",
+      "en": "Don't understand."
+    },
+    {
+      "id": 32,
+      "start": 101.62,
+      "end": 104.54,
+      "ts": "01:41.620 -> 01:44.540",
+      "jp": "いやいいですけどね",
+      "jp_html": "いやいいですけどね",
+      "zh": "不过没关系啦",
+      "en": "No, it's okay, you know?"
+    },
+    {
+      "id": 33,
+      "start": 104.54,
+      "end": 105.8,
+      "ts": "01:44.540 -> 01:45.800",
+      "jp": "いいですね",
+      "jp_html": "いいですね",
+      "zh": "不错呢",
+      "en": "It's good, isn't it?"
+    },
+    {
+      "id": 34,
+      "start": 105.8,
+      "end": 108.3,
+      "ts": "01:45.800 -> 01:48.300",
+      "jp": "良かったと思う",
+      "jp_html": "<ruby>良か<rt>よか</rt></ruby>ったと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "觉得好些了",
+      "en": "I think it turned out well"
+    },
+    {
+      "id": 35,
+      "start": 108.3,
+      "end": 111.58,
+      "ts": "01:48.300 -> 01:51.580",
+      "jp": "いやもちろん色々あったと思う",
+      "jp_html": "いやもちろん<ruby>色々<rt>いろいろ</rt></ruby>あったと<ruby>思う<rt>おもう</rt></ruby>",
+      "zh": "当然，我想肯定有很多事情。",
+      "en": "No, of course there were various things."
+    },
+    {
+      "id": 36,
+      "start": 111.58,
+      "end": 113.68,
+      "ts": "01:51.580 -> 01:53.680",
+      "jp": "いいこともたくさんあったし",
+      "jp_html": "いいこともたくさんあったし",
+      "zh": "也有很多好事发生过",
+      "en": "Many good things also happened."
+    },
+    {
+      "id": 37,
+      "start": 113.68,
+      "end": 118.58,
+      "ts": "01:53.680 -> 01:58.580",
+      "jp": "まあ嫌なこともあったな少し",
+      "jp_html": "まあ<ruby>嫌な<rt>いやな</rt></ruby>こともあったな<ruby>少し<rt>すこし</rt></ruby>",
+      "zh": "嗯，也有些不愉快的事情，稍微说说吧。",
+      "en": "Well, there were a few unpleasant things, you know."
+    },
+    {
+      "id": 38,
+      "start": 118.58,
+      "end": 123.76,
+      "ts": "01:58.580 -> 02:03.760",
+      "jp": "でも終わってしまえばまあ良かったかな",
+      "jp_html": "でも<ruby>終わ<rt>おわ</rt></ruby>ってしまえばまあ<ruby>良か<rt>よか</rt></ruby>ったかな",
+      "zh": "但结束了也就算了罢",
+      "en": "But maybe it was for the best once it was over."
+    },
+    {
+      "id": 39,
+      "start": 123.76,
+      "end": 127.42,
+      "ts": "02:03.760 -> 02:07.420",
+      "jp": "今年もなんとかねどうかな",
+      "jp_html": "<ruby>今年<rt>こんねん</rt></ruby>もなんとかねどうかな",
+      "zh": "今年也勉强算是好吧？",
+      "en": "This year too, I wonder how we'll manage somehow."
+    },
+    {
+      "id": 40,
+      "start": 127.42,
+      "end": 130.54,
+      "ts": "02:07.420 -> 02:10.540",
+      "jp": "ちょっとわかんないな",
+      "jp_html": "ちょっとわかんないな",
+      "zh": "有点不太明白呢",
+      "en": "I don't quite understand."
+    },
+    {
+      "id": 41,
+      "start": 130.54,
+      "end": 133.04,
+      "ts": "02:10.540 -> 02:13.040",
+      "jp": "ちょっと思い出せないし",
+      "jp_html": "ちょっと<ruby>思い出せ<rt>おもいだせ</rt></ruby>ないし",
+      "zh": "稍微有点记不起来了",
+      "en": "I can't quite remember though."
+    },
+    {
+      "id": 42,
+      "start": 133.04,
+      "end": 136.18,
+      "ts": "02:13.040 -> 02:16.180",
+      "jp": "ちょっと思い出したくないですね",
+      "jp_html": "ちょっと<ruby>思い出し<rt>おもいだし</rt></ruby>たくないですね",
+      "zh": "你大概是不想想起吧",
+      "en": "It seems you don't want to think about it suddenly."
+    },
+    {
+      "id": 43,
+      "start": 136.18,
+      "end": 140.62,
+      "ts": "02:16.180 -> 02:20.620",
+      "jp": "例えば朝起きて",
+      "jp_html": "<ruby>例えば<rt>たとえば</rt></ruby><ruby>朝起き<rt>あさおき</rt></ruby>て",
+      "zh": "例如早上起床",
+      "en": "For example, when you wake up in the morning"
+    },
+    {
+      "id": 44,
+      "start": 140.62,
+      "end": 143.92,
+      "ts": "02:20.620 -> 02:23.920",
+      "jp": "朝起きるでしょ朝目を覚ましますね",
+      "jp_html": "<ruby>朝起き<rt>あさおき</rt></ruby>るでしょ<ruby>朝<rt>あさ</rt></ruby><ruby>目<rt>め</rt></ruby>を<ruby>覚ま<rt>さま</rt></ruby>しますね",
+      "zh": "早上起床吧早上你会醒来吧",
+      "en": "Do you get up in the morning? You wake up in the morning, right?"
+    },
+    {
+      "id": 45,
+      "start": 143.92,
+      "end": 152.16,
+      "ts": "02:23.920 -> 02:32.160",
+      "jp": "そして夢を覚えてますか夢夢について覚えてますか",
+      "jp_html": "そして<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>覚え<rt>おぼえ</rt></ruby>てますか<ruby>夢<rt>ゆめ</rt></ruby><ruby>夢<rt>ゆめ</rt></ruby>について<ruby>覚え<rt>おぼえ</rt></ruby>てますか",
+      "zh": "然后还记得梦吗？关于梦的记忆还在吗？",
+      "en": "Do you remember your dreams? Do you remember about dream dreams?"
+    },
+    {
+      "id": 46,
+      "start": 152.16,
+      "end": 157.34,
+      "ts": "02:32.160 -> 02:37.340",
+      "jp": "夢について思い出したいですか朝起きて",
+      "jp_html": "<ruby>夢<rt>ゆめ</rt></ruby>について<ruby>思い出し<rt>おもいだし</rt></ruby>たいですか<ruby>朝起き<rt>あさおき</rt></ruby>て",
+      "zh": "你想回忆一下早晨做的梦吗",
+      "en": "Do you want to think about your dreams after waking up in the morning?"
+    },
+    {
+      "id": 47,
+      "start": 157.34,
+      "end": 164.86,
+      "ts": "02:37.340 -> 02:44.860",
+      "jp": "あれ俺はどんな夢を見たかなちょっと思い出してみようとか思わないですよね",
+      "jp_html": "あれ<ruby>俺<rt>おれ</rt></ruby>はどんな<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>見た<rt>みた</rt></ruby>かなちょっと<ruby>思い出し<rt>おもいだし</rt></ruby>てみようとか<ruby>思わ<rt>おもわ</rt></ruby>ないですよね",
+      "zh": "那个我想起我做了什么梦了呢，其实根本记不起来吧。",
+      "en": "Well, I was thinking maybe I should try to recall what dream I had, but I don't think I want to."
+    },
+    {
+      "id": 48,
+      "start": 164.86,
+      "end": 168.88,
+      "ts": "02:44.860 -> 02:48.880",
+      "jp": "僕は朝起きたらよしトイレ行こう",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>朝起き<rt>あさおき</rt></ruby>たらよしトイレ<ruby>行こ<rt>いこ</rt></ruby>う",
+      "zh": "我早上一起床就想上厕所",
+      "en": "I got up in the morning and decided to go to the toilet."
+    },
+    {
+      "id": 49,
+      "start": 168.88,
+      "end": 170.84,
+      "ts": "02:48.880 -> 02:50.840",
+      "jp": "トイレに行って",
+      "jp_html": "トイレに<ruby>行って<rt>いって</rt></ruby>",
+      "zh": "去厕所",
+      "en": "I want to go to the toilet."
+    },
+    {
+      "id": 50,
+      "start": 170.84,
+      "end": 173.54,
+      "ts": "02:50.840 -> 02:53.540",
+      "jp": "うーん寒い",
+      "jp_html": "うーん<ruby>寒い<rt>さむい</rt></ruby>",
+      "zh": "嗯好冷",
+      "en": "Hmm it's cold"
+    },
+    {
+      "id": 51,
+      "start": 173.54,
+      "end": 175.86,
+      "ts": "02:53.540 -> 02:55.860",
+      "jp": "ねおしっこして",
+      "jp_html": "ねおしっこして",
+      "zh": "尿床了",
+      "en": "wet the bed"
+    },
+    {
+      "id": 52,
+      "start": 175.86,
+      "end": 179.6,
+      "ts": "02:55.860 -> 02:59.600",
+      "jp": "でその後手を洗って寒いな",
+      "jp_html": "でその<ruby>後手<rt>ごて</rt></ruby>を<ruby>洗っ<rt>あらっ</rt></ruby>て<ruby>寒い<rt>さむい</rt></ruby>な",
+      "zh": "然后把手洗了，觉得好冷啊",
+      "en": "Then after that, wash your hands and it's cold."
+    },
+    {
+      "id": 53,
+      "start": 179.6,
+      "end": 182.94,
+      "ts": "02:59.600 -> 03:02.940",
+      "jp": "顔を洗ってね寒い寒い",
+      "jp_html": "<ruby>顔<rt>かお</rt></ruby>を<ruby>洗っ<rt>あらっ</rt></ruby>てね<ruby>寒い<rt>さむい</rt></ruby><ruby>寒い<rt>さむい</rt></ruby>",
+      "zh": "洗脸吧，好冷好冷",
+      "en": "Wash your face, it's cold, cold outside."
+    },
+    {
+      "id": 54,
+      "start": 182.94,
+      "end": 184.16,
+      "ts": "03:02.940 -> 03:04.160",
+      "jp": "コーヒー飲もう",
+      "jp_html": "コーヒー<ruby>飲も<rt>のも</rt></ruby>う",
+      "zh": "喝咖啡",
+      "en": "Let's drink coffee."
+    },
+    {
+      "id": 55,
+      "start": 184.16,
+      "end": 186.2,
+      "ts": "03:04.160 -> 03:06.200",
+      "jp": "そしてコーヒー作って",
+      "jp_html": "そしてコーヒー<ruby>作っ<rt>つくっ</rt></ruby>て",
+      "zh": "然后去做咖啡",
+      "en": "And I'll make some coffee."
+    },
+    {
+      "id": 56,
+      "start": 186.2,
+      "end": 189.94,
+      "ts": "03:06.200 -> 03:09.940",
+      "jp": "で奥さんにおはよう",
+      "jp_html": "で<ruby>奥さん<rt>おくさん</rt></ruby>におはよう",
+      "zh": "对老婆早上好",
+      "en": "To my wife good morning"
+    },
+    {
+      "id": 57,
+      "start": 189.94,
+      "end": 191.8,
+      "ts": "03:09.940 -> 03:11.800",
+      "jp": "子供におはよう",
+      "jp_html": "<ruby>子供<rt>こども</rt></ruby>におはよう",
+      "zh": "对孩子说早安",
+      "en": "Good morning, child"
+    },
+    {
+      "id": 58,
+      "start": 191.8,
+      "end": 194.34,
+      "ts": "03:11.800 -> 03:14.340",
+      "jp": "おい早く食べろよとか言ってね",
+      "jp_html": "おい<ruby>早く<rt>はやく</rt></ruby><ruby>食べ<rt>たべ</rt></ruby>ろよとか<ruby>言って<rt>いって</rt></ruby>ね",
+      "zh": "你快点吃啦",
+      "en": "Hey, keep it up and eat faster, okay?"
+    },
+    {
+      "id": 59,
+      "start": 194.34,
+      "end": 197.24,
+      "ts": "03:14.340 -> 03:17.240",
+      "jp": "早く準備してねとか言ってね",
+      "jp_html": "<ruby>早く<rt>はやく</rt></ruby><ruby>準備<rt>じゅんび</rt></ruby>してねとか<ruby>言って<rt>いって</rt></ruby>ね",
+      "zh": "说早点准备好啦",
+      "en": "Say \"Get ready quickly,\" ne."
+    },
+    {
+      "id": 60,
+      "start": 197.24,
+      "end": 201.5,
+      "ts": "03:17.240 -> 03:21.500",
+      "jp": "今日雨降るから傘持って行ってよとかね",
+      "jp_html": "<ruby>今日<rt>きょう</rt></ruby><ruby>雨降る<rt>あめふる</rt></ruby>から<ruby>傘<rt>かさ</rt></ruby><ruby>持っ<rt>もっ</rt></ruby>て<ruby>行って<rt>いって</rt></ruby>よとかね",
+      "zh": "今天下雨的话，记得拿伞去哦",
+      "en": "It's going to rain today, so take an umbrella with you, okay?"
+    },
+    {
+      "id": 61,
+      "start": 201.5,
+      "end": 207.8,
+      "ts": "03:21.500 -> 03:27.800",
+      "jp": "いろいろ言ってたらもう夢のことは完全に忘れている",
+      "jp_html": "いろいろ<ruby>言って<rt>いって</rt></ruby>たらもう<ruby>夢<rt>ゆめ</rt></ruby>のことは<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>忘れ<rt>わすれ</rt></ruby>ている",
+      "zh": "说了好多，关于梦的事情已经完全忘了",
+      "en": "After saying all that, I've completely forgotten about the dream."
+    },
+    {
+      "id": 62,
+      "start": 207.8,
+      "end": 212.48,
+      "ts": "03:27.800 -> 03:32.480",
+      "jp": "毎日毎朝そんな感じです",
+      "jp_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>毎朝<rt>まいあさ</rt></ruby>そんな<ruby>感じ<rt>かんじ</rt></ruby>です",
+      "zh": "每天早晨都是这样的感觉",
+      "en": "Every morning it feels like that."
+    },
+    {
+      "id": 63,
+      "start": 212.48,
+      "end": 216.9,
+      "ts": "03:32.480 -> 03:36.900",
+      "jp": "毎朝起きて夢のことなんて考えない",
+      "jp_html": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>起き<rt>おき</rt></ruby>て<ruby>夢<rt>ゆめ</rt></ruby>のことなんて<ruby>考え<rt>かんがえ</rt></ruby>ない",
+      "zh": "每天早上醒来都不想梦的事情",
+      "en": "I don't think about dreams when I wake up every morning."
+    },
+    {
+      "id": 64,
+      "start": 216.9,
+      "end": 219.26,
+      "ts": "03:36.900 -> 03:39.260",
+      "jp": "なぜかというと忙しいから",
+      "jp_html": "なぜかというと<ruby>忙しい<rt>いそがしい</rt></ruby>から",
+      "zh": "之所以是因为忙碌的原因",
+      "en": "Because I'm busy."
+    },
+    {
+      "id": 65,
+      "start": 219.26,
+      "end": 222.72,
+      "ts": "03:39.260 -> 03:42.720",
+      "jp": "なぜかというと朝は忙しいからね",
+      "jp_html": "なぜかというと<ruby>朝<rt>あさ</rt></ruby>は<ruby>忙しい<rt>いそがしい</rt></ruby>からね",
+      "zh": "之所以是因为早上忙着呢",
+      "en": "The reason is that it's busy in the morning."
+    },
+    {
+      "id": 66,
+      "start": 222.72,
+      "end": 226.8,
+      "ts": "03:42.720 -> 03:46.800",
+      "jp": "1日が始まったから忙しいでしょ",
+      "jp_html": "1<ruby>日<rt>にち</rt></ruby>が<ruby>始ま<rt>はじま</rt></ruby>ったから<ruby>忙しい<rt>いそがしい</rt></ruby>でしょ",
+      "zh": "新的一天开始了所以你忙吧",
+      "en": "It's busy since the day started, right?"
+    },
+    {
+      "id": 67,
+      "start": 226.8,
+      "end": 233.3,
+      "ts": "03:46.800 -> 03:53.300",
+      "jp": "同じように2026年何したかなとか",
+      "jp_html": "<ruby>同じ<rt>おなじ</rt></ruby>ように2026<ruby>年<rt>ねん</rt></ruby><ruby>何<rt>なに</rt></ruby>したかなとか",
+      "zh": "同样在2026年做了些什么呢？",
+      "en": "The same as in 2026, what did you do?"
+    },
+    {
+      "id": 68,
+      "start": 233.3,
+      "end": 236.18,
+      "ts": "03:53.300 -> 03:56.180",
+      "jp": "あんまり思い出したくないですね",
+      "jp_html": "あんまり<ruby>思い出し<rt>おもいだし</rt></ruby>たくないですね",
+      "zh": "不想想起那些事情",
+      "en": "I don't really want to think about that."
+    },
+    {
+      "id": 69,
+      "start": 236.18,
+      "end": 239.38,
+      "ts": "03:56.180 -> 03:59.380",
+      "jp": "過去は過去過去は過去です",
+      "jp_html": "<ruby>過去<rt>かこ</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby><ruby>過去<rt>かこ</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby>です",
+      "zh": "过去是过去",
+      "en": "The past is past. The past is gone."
+    },
+    {
+      "id": 70,
+      "start": 239.38,
+      "end": 244.08,
+      "ts": "03:59.380 -> 04:04.080",
+      "jp": "俺は忙しいから僕は忙しいんです",
+      "jp_html": "<ruby>俺<rt>おれ</rt></ruby>は<ruby>忙しい<rt>いそがしい</rt></ruby>から<ruby>僕は<rt>ぼくは</rt></ruby><ruby>忙しい<rt>いそがしい</rt></ruby>んです",
+      "zh": "我忙所以我忙",
+      "en": "I am busy, so I am busy."
+    },
+    {
+      "id": 71,
+      "start": 244.08,
+      "end": 246.14,
+      "ts": "04:04.080 -> 04:06.140",
+      "jp": "僕は結構忙しい",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>結構<rt>けっこう</rt></ruby><ruby>忙しい<rt>いそがしい</rt></ruby>",
+      "zh": "我挺忙的",
+      "en": "I am quite busy."
+    },
+    {
+      "id": 72,
+      "start": 246.14,
+      "end": 250.3,
+      "ts": "04:06.140 -> 04:10.300",
+      "jp": "いつも今のこととか未来のこととかを考えているので",
+      "jp_html": "いつも<ruby>今<rt>いま</rt></ruby>のこととか<ruby>未来<rt>みらい</rt></ruby>のこととかを<ruby>考え<rt>かんがえ</rt></ruby>ているので",
+      "zh": "总是想着现在的事情或者未来的事情",
+      "en": "I always think about the present and the future."
+    },
+    {
+      "id": 73,
+      "start": 250.3,
+      "end": 253.76,
+      "ts": "04:10.300 -> 04:13.760",
+      "jp": "過去のことはもうどうでもいいです",
+      "jp_html": "<ruby>過去<rt>かこ</rt></ruby>のことはもうどうでもいいです",
+      "zh": "过去的事情已经不必再挂在心上了",
+      "en": "Past things don't matter anymore."
+    },
+    {
+      "id": 74,
+      "start": 253.76,
+      "end": 255.84,
+      "ts": "04:13.760 -> 04:15.840",
+      "jp": "どうでもいいとは言わないけど",
+      "jp_html": "どうでもいいとは<ruby>言わ<rt>いわ</rt></ruby>ないけど",
+      "zh": "我不可以说完全不管它",
+      "en": "I wouldn't say it's irrelevant either."
+    },
+    {
+      "id": 75,
+      "start": 255.84,
+      "end": 258.88,
+      "ts": "04:15.840 -> 04:18.880",
+      "jp": "あんまりこう思い出したくない",
+      "jp_html": "あんまりこう<ruby>思い出し<rt>おもいだし</rt></ruby>たくない",
+      "zh": "不想过多回忆",
+      "en": "I don't really want to think about that."
+    },
+    {
+      "id": 76,
+      "start": 258.88,
+      "end": 262.7,
+      "ts": "04:18.880 -> 04:22.700",
+      "jp": "思い出す時間はないですまだね若いから",
+      "jp_html": "<ruby>思い出す<rt>おもいだす</rt></ruby><ruby>時間<rt>じかん</rt></ruby>はないですまだね<ruby>若い<rt>わかい</rt></ruby>から",
+      "zh": "没有时间回忆了你还年轻呢",
+      "en": "There's no time to remember yet, you know? Being young, though."
+    },
+    {
+      "id": 77,
+      "start": 262.7,
+      "end": 266.82,
+      "ts": "04:22.700 -> 04:26.820",
+      "jp": "もし僕が80歳ぐらいになったら",
+      "jp_html": "もし<ruby>僕<rt>ぼく</rt></ruby>が80<ruby>歳<rt>とし</rt></ruby>ぐらいになったら",
+      "zh": "如果我八十岁左右的时候",
+      "en": "If I am about 80 years old,"
+    },
+    {
+      "id": 78,
+      "start": 266.82,
+      "end": 269.76,
+      "ts": "04:26.820 -> 04:29.760",
+      "jp": "ちょっと思い出しますよ昔のこと",
+      "jp_html": "ちょっと<ruby>思い出し<rt>おもいだし</rt></ruby>ますよ<ruby>昔<rt>むかし</rt></ruby>のこと",
+      "zh": "有时候我会想起过去的事情",
+      "en": "It makes me think of things from long ago."
+    },
+    {
+      "id": 79,
+      "start": 269.76,
+      "end": 273.86,
+      "ts": "04:29.760 -> 04:33.860",
+      "jp": "でも今僕はまだ45歳なんで",
+      "jp_html": "でも<ruby>今<rt>いま</rt></ruby><ruby>僕は<rt>ぼくは</rt></ruby>まだ45<ruby>歳<rt>とし</rt></ruby>なんで",
+      "zh": "但是我现在才45岁呢",
+      "en": "But I am still 45 years old now."
+    },
+    {
+      "id": 80,
+      "start": 273.86,
+      "end": 277.24,
+      "ts": "04:33.860 -> 04:37.240",
+      "jp": "まあ今が忙しいからね",
+      "jp_html": "まあ<ruby>今<rt>いま</rt></ruby>が<ruby>忙しい<rt>いそがしい</rt></ruby>からね",
+      "zh": "毕竟现在很忙呢",
+      "en": "Well, it's busy right now, you know."
+    },
+    {
+      "id": 81,
+      "start": 277.24,
+      "end": 279.02,
+      "ts": "04:37.240 -> 04:39.020",
+      "jp": "というわけで",
+      "jp_html": "というわけで",
+      "zh": "因此",
+      "en": "Thus,"
+    },
+    {
+      "id": 82,
+      "start": 279.02,
+      "end": 280.9,
+      "ts": "04:39.020 -> 04:40.900",
+      "jp": "2026年",
+      "jp_html": "2026<ruby>年<rt>ねん</rt></ruby>",
+      "zh": "2026年",
+      "en": "2026 year"
+    },
+    {
+      "id": 83,
+      "start": 280.9,
+      "end": 282.6,
+      "ts": "04:40.900 -> 04:42.600",
+      "jp": "どうでしたか",
+      "jp_html": "どうでしたか",
+      "zh": "您觉得怎么样？",
+      "en": "How was it?"
+    },
+    {
+      "id": 84,
+      "start": 282.6,
+      "end": 284.6,
+      "ts": "04:42.600 -> 04:44.600",
+      "jp": "僕は忘れました",
+      "jp_html": "<ruby>僕は<rt>ぼくは</rt></ruby><ruby>忘れ<rt>わすれ</rt></ruby>ました",
+      "zh": "我忘了。",
+      "en": "I forgot."
+    },
+    {
+      "id": 85,
+      "start": 284.6,
+      "end": 286.66,
+      "ts": "04:44.600 -> 04:46.660",
+      "jp": "というわけで",
+      "jp_html": "というわけで",
+      "zh": "就这样",
+      "en": "Thus,"
+    },
+    {
+      "id": 86,
+      "start": 286.66,
+      "end": 289.18,
+      "ts": "04:46.660 -> 04:49.180",
+      "jp": "2027年に向けて",
+      "jp_html": "2027<ruby>年<rt>ねん</rt></ruby>に<ruby>向け<rt>むけ</rt></ruby>て",
+      "zh": "朝着2027年",
+      "en": "Towards 2027"
+    },
+    {
+      "id": 87,
+      "start": 289.18,
+      "end": 290.68,
+      "ts": "04:49.180 -> 04:50.680",
+      "jp": "準備してます",
+      "jp_html": "<ruby>準備<rt>じゅんび</rt></ruby>してます",
+      "zh": "准备好了",
+      "en": "I am prepared"
+    },
+    {
+      "id": 88,
+      "start": 290.68,
+      "end": 293.56,
+      "ts": "04:50.680 -> 04:53.560",
+      "jp": "2027年めっちゃいい年に",
+      "jp_html": "2027<ruby>年<rt>ねん</rt></ruby>めっちゃいい<ruby>年<rt>ねん</rt></ruby>に",
+      "zh": "2027年真是个超级好的年份",
+      "en": "2027 will be such a great year!"
+    },
+    {
+      "id": 89,
+      "start": 293.56,
+      "end": 294.32,
+      "ts": "04:53.560 -> 04:54.320",
+      "jp": "しましょう",
+      "jp_html": "しましょう",
+      "zh": "让我们做吧",
+      "en": "Let's do it."
+    },
+    {
+      "id": 90,
+      "start": 294.32,
+      "end": 296.16,
+      "ts": "04:54.320 -> 04:56.160",
+      "jp": "それでは元に",
+      "jp_html": "それでは<ruby>元に<rt>もとに</rt></ruby>",
+      "zh": "那就回去吧",
+      "en": "Then back to the original."
+    }
+  ]
+}
